@@ -28,3 +28,5 @@ The goal is to transform these workshops into competitive clothing microenterpri
 | How could the success and effectiveness of the model in improving workshop conditions and user satisfaction be measured? | To establish criteria and metrics for evaluating the success of the proposed model, ensuring that the desired outcomes for both workshops and users are achieved. |
 
 ## Interviews Summaries
+
+* **Interview of Jefferson Hernandez**: Audio Summary Link, Transcription Summary Link.
