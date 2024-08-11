@@ -26,3 +26,5 @@ The goal is to transform these workshops into competitive clothing microenterpri
 | What impact do you think increasing local clothing sales through this model would have on the community? | To determine how the model might positively affect local economic development and community sense, confirming the expected social impact. |
 | What additional support or resources do you think the workshops would need to effectively adopt and use this new business model? | To identify additional support needs to ensure the successful implementation of the model. |
 | How could the success and effectiveness of the model in improving workshop conditions and user satisfaction be measured? | To establish criteria and metrics for evaluating the success of the proposed model, ensuring that the desired outcomes for both workshops and users are achieved. |
+
+## Interviews Summaries
