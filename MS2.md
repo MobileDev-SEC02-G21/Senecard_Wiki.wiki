@@ -4,11 +4,16 @@
 
 The goal is to transform these workshops into competitive clothing microenterprises by implementing a lottery-based business promotion model that aligns with the strong betting culture in Colombia. Users will participate in weekly lotteries through an online, real-time format by making small payments, with these lotteries running throughout the year until December. Winners will receive the full value of their clothing order without further payments, or users can obtain the set of clothes by completing a certain number of weeks played. Additionally, users can check the distance to local points where they can try on the clothing they've seen online, as the platform serves as a virtual showcase for the satellite workshops. This model can improve the income and quality of life for the workers in the satellite workshops, promote local economic development, and support the community's tradition of acquiring new clothing at the end of the year.
 
-**2.**
+**2.** Senecard: Nowadays, the new and even the former students at La Universidad de Los Andes doesn’t know all the stores that are nearby the college and might have products that they are looking for or different food to eat on breaks, and that is not necessarily anybody's fault, but a lack of visibility from the storages to the students, or an economic wall, which means that some prices at some stores might be over a student budget and why is that them lost their interest on buying at or even knowing these stores. To face these situation we are presenting Senecard, which is a virtual card that let you access to only students discounts and accumulate points with each purchase.
 
-**3.**
+**3.** Campus interactive map: New students often struggle to navigate campus. To address this,
+an interactive campus map application is proposed. It will provide building locations,
+dining and study area information, and directions.
 
-**4.**
+**4.** Improper disposal of recyclable and reusable materials is a significant problem on university campuses.
+A platform could help students and faculty identify, dispose, reuse, and repurpose these materials. 
+This platform should also promote waste reduction efforts and connect users with local businesses participating 
+in circular economy initiatives.
 
 ## Interviews Structures
 
