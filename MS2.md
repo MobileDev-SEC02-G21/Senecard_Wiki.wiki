@@ -34,6 +34,18 @@ in circular economy initiatives.
 | What additional support or resources do you think the workshops would need to effectively adopt and use this new business model? | To identify additional support needs to ensure the successful implementation of the model. |
 | How could the success and effectiveness of the model in improving workshop conditions and user satisfaction be measured? | To establish criteria and metrics for evaluating the success of the proposed model, ensuring that the desired outcomes for both workshops and users are achieved. |
 
+**Campus Interactive Map App Interview - Owner of the Interview -** Alejandro Hernández
+
+| Question | Purpose |
+| ----------- | ----------- |
+| What is your name, how old are you, and what is your current role and its responsibilities? | To understand the interviewee's background and role within the campus community, providing context for their perspective on the app. |
+| How long have you been affiliated with the campus, and what has been your experience navigating it? | To gauge the interviewee's familiarity with the campus and their experience in navigating it, which will provide insights into common navigation challenges. |
+| Have you previously used any campus map applications or similar navigation tools? | To determine if the interviewee has experience with existing tools, which could provide valuable insights into what features are effective or lacking. |
+| How would you describe the current challenges students face when trying to navigate the campus? | To identify specific pain points and challenges related to campus navigation, confirming the need for the proposed app. |
+| How do you think access to real-time building locations, dining, and study area information could improve the student experience? | To confirm whether these features would be valuable and beneficial for students, reinforcing the app's potential impact. |
+| What impact do you think this app could have on the overall campus experience, particularly for new students? | What impact do you think this app could have on the overall campus experience, particularly for new students? |
+| How could the success and effectiveness of the app in improving campus navigation and user satisfaction be measured? | To establish criteria and metrics for evaluating the app's success, ensuring that it meets the needs of the campus community and achieves its intended outcomes. |
+
 ## Interviews Summaries
 
 * **Interview of Jefferson Hernandez**: Audio Summary Link, Transcription Summary Link.
