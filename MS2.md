@@ -10,6 +10,14 @@ The goal is to transform these workshops into competitive clothing microenterpri
 an interactive campus map application is proposed. It will provide building locations,
 dining and study area information, and directions.
 
+Enhancing Campus Navigation for New Students: University campuses can be challenging to navigate, especially for new students who are unfamiliar with the layout. The proposed solution is an interactive campus map application designed to ease this transition by offering a comprehensive, user-friendly platform that integrates various features to support students in finding their way around campus efficiently.
+
+This application will serve as a dynamic guide, providing real-time information on building locations, dining options, study areas, and other essential campus facilities. Users will be able to search for specific destinations or services, receive step-by-step directions, and even access live updates on foot traffic to avoid crowded areas. Additionally, the map will highlight important landmarks, such as libraries, administrative offices, and health services, ensuring that students can quickly locate the resources they need.
+
+Beyond just navigation, the app will offer personalized recommendations based on the user’s schedule, helping them discover new places to study, eat, or relax between classes. The app could also feature interactive elements like augmented reality (AR) to overlay directions on the user's live camera view, making it even easier to find their way.
+
+The goal of this application is to improve the campus experience for new students, reduce the stress of navigating an unfamiliar environment, and foster a sense of community by connecting students with the spaces and resources that will enhance their academic journey. By leveraging this technology, universities can support their students more effectively, ultimately contributing to a smoother, more enjoyable transition to campus life.
+
 **4.** Improper disposal of recyclable and reusable materials is a significant problem on university campuses.
 A platform could help students and faculty identify, dispose, reuse, and repurpose these materials. 
 This platform should also promote waste reduction efforts and connect users with local businesses participating 
