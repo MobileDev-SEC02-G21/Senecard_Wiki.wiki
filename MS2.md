@@ -43,8 +43,7 @@ in circular economy initiatives.
 | Have you previously used any campus map applications or similar navigation tools? | To determine if the interviewee has experience with existing tools, which could provide valuable insights into what features are effective or lacking. |
 | How would you describe the current challenges students face when trying to navigate the campus? | To identify specific pain points and challenges related to campus navigation, confirming the need for the proposed app. |
 | How do you think access to real-time building locations, dining, and study area information could improve the student experience? | To confirm whether these features would be valuable and beneficial for students, reinforcing the app's potential impact. |
-| What impact do you think this app could have on the overall campus experience, particularly for new students? | What impact do you think this app could have on the overall campus experience, particularly for new students? |
-| How could the success and effectiveness of the app in improving campus navigation and user satisfaction be measured? | To establish criteria and metrics for evaluating the app's success, ensuring that it meets the needs of the campus community and achieves its intended outcomes. |
+
 
 ## Interviews Summaries
 
