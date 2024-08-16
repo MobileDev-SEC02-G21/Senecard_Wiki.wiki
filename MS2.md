@@ -17,6 +17,10 @@ A platform could help students and faculty identify, dispose, reuse, and repurpo
 This platform should also promote waste reduction efforts and connect users with local businesses participating 
 in circular economy initiatives.
 
+
+
+
+
 ## Interviews Structures
 
 **Improving Local Garments Sales Problem - Owner of the Interview -** Jefferson Hernandez
@@ -62,3 +66,13 @@ in circular economy initiatives.
 ## Interviews Summaries
 
 * **Interview of Jefferson Hernandez**: [Audio Interview Link](https://youtu.be/CmcDENZoUHA), [Transcription Interview Link](https://docs.google.com/document/d/1BverL9Ds_nBIo0-9m1p_5PfzVj9_i-MeCrR1RV1j3Is/edit?usp=sharing).
+
+* **Interview of Alejandro Hernandez**:
+
+* **Interview of Andres Garcia**:
+
+
+
+
+## Interview Situations Identified
+
