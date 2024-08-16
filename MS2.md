@@ -113,7 +113,7 @@ What do you think this application should be? | We ask this open-ended question 
 
 
 
-## Interviews Summaries
+## Interviews
 
 * **Interview of Jefferson Hernandez**: [Audio Interview Link](https://youtu.be/CmcDENZoUHA), [Transcription Interview Link](https://docs.google.com/document/d/1BverL9Ds_nBIo0-9m1p_5PfzVj9_i-MeCrR1RV1j3Is/edit?usp=sharing).
 
@@ -139,3 +139,5 @@ What do you think this application should be? | We ask this open-ended question 
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
+
+## Journey Map
