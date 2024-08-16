@@ -44,7 +44,7 @@ in circular economy initiatives.
 | How would you describe the current challenges students face when trying to navigate the campus? | To identify specific pain points and challenges related to campus navigation, confirming the need for the proposed app. |
 | How do you think access to real-time building locations, dining, and study area information could improve the student experience? | To confirm whether these features would be valuable and beneficial for students, reinforcing the app's potential impact. |
 
-** Improper disposal of recyclable and reusable materials - Owner of the Interview -** Andres Garcia
+**Improper disposal of recyclable and reusable materials - Owner of the Interview -** Andres Garcia
 
 | Question | Purpose |
 | ----------- | ----------- |
