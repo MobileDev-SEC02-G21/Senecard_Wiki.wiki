@@ -73,9 +73,9 @@ in circular economy initiatives.
 * **Interview of Andres Garcia**:
 
 * **Interview of Juan Felipe Serrano**:
-[Entrevista Campus Interactivo.docx](https://github.com/user-attachments/files/16636191/Entrevista.Campus.Interactivo.docx)
+[Entrevista Campus Interactivo.docx](https://github.com/user-attachments/files/16636191/Entrevista.Campus.Interactivo.docx),
 [Audio Complete Interview Link](https://drive.google.com/file/d/1MtvtVANzYLWgZeufN9k8dqq2st87INqU/view?usp=drive_link),
-[Audio 5 Mins Interview Link](https://drive.google.com/file/d/1MtvtVANzYLWgZeufN9k8dqq2st87INqU/view?usp=drive_link)
+[Audio 5 Mins Interview Link]()
 
 
 ## Interviews Situations Identified
