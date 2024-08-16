@@ -48,6 +48,12 @@ in circular economy initiatives.
 | How would you describe the current challenges students face when trying to navigate the campus? | To identify specific pain points and challenges related to campus navigation, confirming the need for the proposed app. |
 | How do you think access to real-time building locations, dining, and study area information could improve the student experience? | To confirm whether these features would be valuable and beneficial for students, reinforcing the app's potential impact. |
 
+**Campus Interactive Map App Interview - Owner of the Interview -** Juan Felipe Serrano
+| Question | Purpose |
+| ----------- | ----------- |
+|  |  |
+
+
 **Improper disposal of recyclable and reusable materials - Owner of the Interview -** Andres Garcia
 
 | Question | Purpose |
@@ -74,6 +80,7 @@ in circular economy initiatives.
 
 * **Interview of Juan Felipe Serrano**:
 [Entrevista Campus Interactivo.docx](https://github.com/user-attachments/files/16636191/Entrevista.Campus.Interactivo.docx),
+[Entrevista Campus Interactivo (Ingles).docx](https://github.com/user-attachments/files/16636298/Entrevista.Campus.Interactivo.Ingles.docx),
 [Audio Complete Interview Link](https://drive.google.com/file/d/1MtvtVANzYLWgZeufN9k8dqq2st87INqU/view?usp=drive_link),
 [Audio 5 Mins Interview Link]()
 
