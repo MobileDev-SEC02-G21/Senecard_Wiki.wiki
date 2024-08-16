@@ -44,6 +44,17 @@ in circular economy initiatives.
 | How would you describe the current challenges students face when trying to navigate the campus? | To identify specific pain points and challenges related to campus navigation, confirming the need for the proposed app. |
 | How do you think access to real-time building locations, dining, and study area information could improve the student experience? | To confirm whether these features would be valuable and beneficial for students, reinforcing the app's potential impact. |
 
+** Improper disposal of recyclable and reusable materials - Owner of the Interview -** Andres Garcia
+
+| Question | Purpose |
+| ----------- | ----------- |
+| What is your name, how old are you, and what is or was your relationship with Andes University? | To understand the interviewee's current position and role at Andes University. |
+| do you know about recyclable and reusable materials on the university campus? | To identify the individual's current knowledge and start explaining according to their response. |
+| What actions do you observe students taking when they encounter a recycling bin on campus? Are they properly sorting their waste, or do they seem confused about what goes where? | to identify how students interact with the recycling facilities available on campus, in order to assess whether they are correctly using the resources or if there are barriers in the process that need to be addressed.|
+| "How do you see students or staff reacting when they realize they've improperly disposed of a recyclable item? Do they seem concerned, indifferent, or frustrated? Does this behavior suggest they are aware of the recycling system's importance, or do they seem to disregard it? |  To understand the emotions and attitudes of users towards recycling, which can reveal their level of commitment and knowledge about the importance of proper waste disposal |
+| Why do you think some students or staff members might choose to throw recyclable materials in the regular trash, even when recycling bins are available? |to explore the possible motivations and beliefs behind users' decisions that affect the effectiveness of recycling efforts, which could help in designing better education and awareness strategies.
+
+
 
 ## Interviews Summaries
 
