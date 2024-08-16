@@ -149,6 +149,15 @@ What do you think this application should be? | We ask this open-ended question 
 | 3 | | | | |
 | 4 | | | | |
 
+** Campus Interactive Map App - Owner of the Interview -** Juan Felipe serrano
+
+| Situation | What? | How? | Why? | Who? |
+| :-------: | ----- | ---- | ---- | ---- |
+| 1 |A first-year student rushes to find their classroom, their watch ticking down the minutes. The building code on their schedule doesn't match any signs, and the campus map seems unhelpful. |The disorientation causes stress and makes them worry about their first day and potentially impacts class attendance and performance. | Lack of clear building identification and a confusing campus layout and no proper preparation by the student |First-year students and new staff members |
+| 2 | An upperclassman searches frantically for the science building, their assignment due soon. Despite being familiar with the campus, inconsistent building names and a complex layout hinder their progress| Wasted time and increased frustration puts them in a bad mood and impact their academic responsibilities and overall campus experience. | The campus is really confusing to navegate and if you are in a hurry you will probably try to figure it out yourself| Experienced students or staff|
+| 3 | A visitor hurries through campus, appointment time rapidly approaching. The provided address doesn't match any visible building signage, and the digital map is difficult to use on the go.| The visitor seems stressed since none of the building label letters are similar to the name he was given | | A visitor to the campus without prior knowledge of the layout and a tight schedule, this may include prospective students, parents, and external stakeholders|
+| 4 |A student explores the campus, seeking hidden gems and interesting spaces. However, confusing building names and a lack of clear pathways hinder their exploration | They seem to be tirelessly checking every corner in the irregular layout of the paths hoping to find hidden paths or buildings |Inadequate wayfinding infrastructure prevents students from engaging with the campus environment making it hard to explore | Students visitors and staff that are interested in exploring more of the campus |
+
 ## Journey Maps
 
 ## Brain Storming
