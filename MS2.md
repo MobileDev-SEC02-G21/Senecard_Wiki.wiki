@@ -59,6 +59,7 @@ in circular economy initiatives.
 | Who are the key groups involved in recycling efforts on campus?  |The purpose of this question is to identify the key stakeholders in waste management on campus, and how their backgrounds and experiences may influence their participation and effectiveness in recycling initiatives, which can be crucial for developing a more inclusive and effective system.|
 |How do you think awareness and participation in waste reduction efforts on campus can be increased?| Explore ideas and features that can be included in the application.|
 |What do you think are the three main challenges, aside from developing the application, in raising awareness and promoting recycling?| Have an idea of what the main problems are that we need to address in order to achieve our objective. |
+|Do you think it is important to have a system that allows users to track and report their recycling and waste reduction efforts, as well as connect with others to exchange or donate items that are still useful but no longer needed?| The purpose of this question is to assess the importance of having a system that enables users to track and report their recycling and waste reduction efforts, as well as connect with others to exchange or donate items that are still useful but no longer needed. This can help identify ways to enhance participation and effectiveness in sustainability initiatives on campus.|
 
 
 
