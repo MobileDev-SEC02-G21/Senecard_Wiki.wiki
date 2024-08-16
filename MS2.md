@@ -135,7 +135,7 @@ What do you think this application should be? | We ask this open-ended question 
 
 | Situation | What? | How? | Why? | Who? |
 | :-------: | ----- | ---- | ---- | ---- |
-| 1 | | | | |
+| 1 | A young man is repairing a sewing machine in a satellite workshop. He is kneeling on the floor, surrounded by tools, trying to fix a mechanical problem that has halted production. | The man appears frustrated but determined, struggling with the complexity of the repair. Every time something doesn’t go as expected, he sighs deeply and rubs his forehead, showing signs of exhaustion. The situation is affecting him negatively, but his sense of urgency keeps him focused. | The man is likely under pressure to repair the machine as quickly as possible since any downtime means a direct loss of income. He could be the son of the workshop owner, someone who has learned to repair the machines out of necessity rather than choice, aware that every minute counts in a business where the profit margin is minimal. | He is a young man who has grown up surrounded by machines and fabric, probably taking on responsibilities in the workshop from a young age. Although it’s not his passion, he feels responsible for keeping the workshop operational, knowing that his family’s livelihood depends on it. |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
