@@ -95,6 +95,7 @@ in circular economy initiatives.
 [Audio Complete Interview Link](https://drive.google.com/file/d/1MtvtVANzYLWgZeufN9k8dqq2st87INqU/view?usp=drive_link),
 [Audio 5 Mins Interview Link]()
 
+* **Interview of Julian Rivera** :
 
 ## Interviews Situations Identified
 
