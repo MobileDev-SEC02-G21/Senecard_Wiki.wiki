@@ -135,7 +135,7 @@ What do you think this application should be? | We ask this open-ended question 
 
 | Situation | What? | How? | Why? | Who? |
 | :-------: | ----- | ---- | ---- | ---- |
-| 1 | A young man is repairing a sewing machine in a satellite workshop. He is kneeling on the floor, surrounded by tools, trying to fix a mechanical problem that has halted production. | The man appears frustrated but determined, struggling with the complexity of the repair. Every time something doesn’t go as expected, he sighs deeply and rubs his forehead, showing signs of exhaustion. | The man is likely under pressure to repair the machine as quickly as possible since any downtime means a direct loss of income. He could be the son of the workshop owner. | He is a young man who has grown up surrounded by machines and fabric, probably taking on responsibilities in the workshop from a young age. |
+| 1 | A young man is repairing a sewing machine in a satellite workshop, kneeling on the floor surrounded by tools. | The man appears frustrated but determined, struggling with the complexity of the repair. Every time something doesn’t go as expected, he sighs deeply and rubs his forehead, showing signs of exhaustion. | The man is likely under pressure to repair the machine as quickly as possible since any downtime means a direct loss of income. He could be the son of the workshop owner. | He is a young man who has grown up surrounded by machines and fabric, probably taking on responsibilities in the workshop from a young age. |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
