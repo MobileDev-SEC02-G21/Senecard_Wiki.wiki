@@ -51,8 +51,15 @@ in circular economy initiatives.
 **Campus Interactive Map App Interview - Owner of the Interview -** Juan Felipe Serrano
 | Question | Purpose |
 | ----------- | ----------- |
+|  Hello, this interview is going to be recorded. I wanted to know if I have your consent to record it?|  This questions is used as the introduction to the interview and also to get consent right away|
+| Before we start, I'd like you to tell me your name, what you're studying, and what semester you're in.  | This question is to have record of who gave the consent and to get a characterization of who the interviwee is |
+| Many first-year students find themselves lost when they don't know where a building is and they get sent to the wrong building. Has that happened to you in your early semesters? | This question is used to set the context of the problem we are trying to get information on, this will also get some information about what the interviewee thinks about the problem and in which context he sees it from.)|
+| Do you have problems finding any specific buildings? | This question will be made to narrow down what the interviewee thinks is the cause of people getting lost, helping us with the hipothesis validations |
+| How do you think not being able to find a building or getting lost makes students feel? | this question will help us identify the state of mind users of our app would arrive on considering this is the situation we want to fix |
 |  |  |
-
+|  |  |
+|  |  |
+|  |  |
 
 **Improper disposal of recyclable and reusable materials - Owner of the Interview -** Andres Garcia
 
