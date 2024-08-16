@@ -82,6 +82,34 @@ in circular economy initiatives.
 |Do you think it is important to have a system that allows users to track and report their recycling and waste reduction efforts, as well as connect with others to exchange or donate items that are still useful but no longer needed?| The purpose of this question is to assess the importance of having a system that enables users to track and report their recycling and waste reduction efforts, as well as connect with others to exchange or donate items that are still useful but no longer needed. This can help identify ways to enhance participation and effectiveness in sustainability initiatives on campus.|
 
 
+Question | Purpose
+-- | --
+May we use the audio of this interview for purely academic purposes? | We ask the person for his/her/them permission  to use the audio for the course deliverable.
+How old are you? | We need to know the age of the person that we are interviewing, preferably the person should be of legal age.
+How are you today? | We ask this to make a more smooth approach to the person, and to not begin the interview with hard questions.
+For Community |  
+Which major are you coursing? | We ask this to get to know better the person that we are interviewing.
+Do you shop here near the university? | We ask this question to make a first approach to the problem and place our interviewee in the situation.
+How often doy you shop near or inside the university? | We ask this question to have a reference of the interviewee's habits in the problem situation.
+What factors influence your choice of a store to buy what you need? | We ask this question to focus on this aspect of the problem and to find out how the interviewee usually deals with it.
+Have the prices ever made you rule out the idea of buying in any store? | We ask this question to bring the interviewee closer to the the problem we presented to him/her.
+Do you use any mobile application that allows you to see discounts in stores near the university? Which ones? | With this question we want to know if there are already alternatives on the market to the solution we are proposing.
+Would you be interested in using a mobile app that allows you to access exclusive discounts for members of the Uniandes community? | We ask this question to ask directly if the solution we are proposing sounds appealing to the interviewee.
+Would you find it attractive if this application allowed you to accumulate points with your purchases? | We are asking this question to obtain feedback on one of the solution's value propositions.
+What do you think this application should be? | We ask this open-ended question to try to elicit ideas from the interviewee.
+For Sellers |  
+What is the name of your shop? | We ask this to know better the business.
+How do you consider the visibility of your business among university students? | We ask this question to find out the interviewee's perception of the current state of business visibility.
+What actions have you taken to attract more students to your store? | We ask this question to learn how the interviewer solves the problem of business visibility.
+Do you offer discounts or promotions? If so, how do you communicate them with students? | We ask this simple question to find out if the interviewee is familiar with the use of discounting and what means he/she uses to disseminate it.
+What impact have these promotions had on your sales? | We ask this question to understand how creating/not creating promotions affects your business sales.
+What do you think of the idea of using an application that allows you to create exclusive promotions that are highly visible to the Uniandes community? | We ask this question to know the interviewee's opinion about the use of technology to increase the visibility of the business through promotions.
+What do you think about students being able to accumulate points for purchases in the store and redeem discounts with them? | With this question we want to know what the interviewee's opinion is about the accumulation and redemption of points.
+How about having to scan a student's QR code in order to give them points for shopping at your store? | We ask this question to find out if the interviewee is willing to take this action or if he/she prefers another alternative.
+What do you think this application should be? | We ask this open-ended question to try to elicit ideas from the interviewee.
+
+
+
 
 
 ## Interviews Summaries
