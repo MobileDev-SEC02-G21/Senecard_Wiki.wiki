@@ -68,10 +68,13 @@ in circular economy initiatives.
 
 * **Interview of Jefferson Hernandez**: [Audio Interview Link](https://youtu.be/CmcDENZoUHA), [Transcription Interview Link](https://docs.google.com/document/d/1BverL9Ds_nBIo0-9m1p_5PfzVj9_i-MeCrR1RV1j3Is/edit?usp=sharing).
 
-* **Interview of Alejandro Hernandez**:
+* **Interview of Alejandro Hernandez**: 
 
 * **Interview of Andres Garcia**:
 
+* **Interview of Juan Felipe Serrano**:
+[Entrevista Campus Interactivo.docx](https://github.com/user-attachments/files/16636191/Entrevista.Campus.Interactivo.docx)
+https://drive.google.com/file/d/1MtvtVANzYLWgZeufN9k8dqq2st87INqU/view?usp=drive_link
 
 
 
