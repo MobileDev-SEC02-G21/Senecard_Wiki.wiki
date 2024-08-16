@@ -102,3 +102,6 @@ in circular economy initiatives.
 
 ## Interviews Situations Identified
 
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| | | | | |
