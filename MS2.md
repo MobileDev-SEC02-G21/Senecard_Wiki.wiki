@@ -105,7 +105,7 @@ in circular economy initiatives.
 **Improving Local Garments Sales Problem - Owner of the Interview -** Jefferson Hernandez
 
 | Situation | What? | How? | Why? | Who? |
-| --------- | ----- | ---- | ---- | ---- |
+| :-------: | ----- | ---- | ---- | ---- |
 | 1 | | | | |
 | 2 | | | | |
 | 3 | | | | |
