@@ -58,4 +58,4 @@ in circular economy initiatives.
 
 ## Interviews Summaries
 
-* **Interview of Jefferson Hernandez**: Audio Summary Link, Transcription Summary Link.
+* **Interview of Jefferson Hernandez**: Audio Interview Link, Transcription Interview Link.
