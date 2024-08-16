@@ -140,4 +140,13 @@ What do you think this application should be? | We ask this open-ended question 
 | 3 | | | | |
 | 4 | | | | |
 
-## Journey Map
+**Senecard - Owner of the Interview -** Julián Rivera and Andrés Guerrero
+
+| Situation | What? | How? | Why? | Who? |
+| :-------: | ----- | ---- | ---- | ---- |
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+
+## Journey Maps
