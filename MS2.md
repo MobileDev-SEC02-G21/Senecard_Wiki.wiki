@@ -61,4 +61,4 @@ in circular economy initiatives.
 
 ## Interviews Summaries
 
-* **Interview of Jefferson Hernandez**: Audio Interview Link, Transcription Interview Link.
+* **Interview of Jefferson Hernandez**: [Audio Interview Link](https://youtu.be/CmcDENZoUHA), [Transcription Interview Link](https://docs.google.com/document/d/1BverL9Ds_nBIo0-9m1p_5PfzVj9_i-MeCrR1RV1j3Is/edit?usp=sharing).
