@@ -150,3 +150,6 @@ What do you think this application should be? | We ask this open-ended question 
 | 4 | | | | |
 
 ## Journey Maps
+
+## Brain Storming
+![BrainStorming](https://github.com/user-attachments/assets/9851b438-657a-45f8-b21a-25f1229bbacc)
