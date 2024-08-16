@@ -55,11 +55,15 @@ in circular economy initiatives.
 | Before we start, I'd like you to tell me your name, what you're studying, and what semester you're in.  | This question is to have record of who gave the consent and to get a characterization of who the interviwee is |
 | Many first-year students find themselves lost when they don't know where a building is and they get sent to the wrong building. Has that happened to you in your early semesters? | This question is used to set the context of the problem we are trying to get information on, this will also get some information about what the interviewee thinks about the problem and in which context he sees it from.)|
 | Do you have problems finding any specific buildings? | This question will be made to narrow down what the interviewee thinks is the cause of people getting lost, helping us with the hipothesis validations |
-| How do you think not being able to find a building or getting lost makes students feel? | this question will help us identify the state of mind users of our app would arrive on considering this is the situation we want to fix |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| How do you think not being able to find a building or getting lost makes students feel? | this question will help us identify the state of mind users of our app would arrive on considering this is the situation we want to fix, it will also be quite useful for the journey map |
+| How long does the current solution students use take in finding the route to the building they are looking for? | We will use this question to understand a bit better how the competition for the app would work and make it an important requirement in order to deploy the final version |
+| What other tools have students used to solve the problem of being lost in campus | This will give us an insight on current solutions and what makes them useful and valuable to users |
+| Did you try using other tools besides the one you sued mainly | This would be used to know the fidelity of users to the current solution and also understand other existing solutions that arent as popular and even maybe understand what makes them not be the best in comparison |
+| Do you think this is an important problem that affects alot of people? | Mainly to get an opinion on the importance of the problem and see if it would have a worth while impact |
+| What do you think makes a builidng hard to find? | Asking this would give us an insight into the main points we would focus when designing the app so that we are able to target the main difficulties for the users |
+| Would you use an app as a solution? | We would ask this in order to see how flexible are users to the idea of solving the problem with an app |
+| Would you recommend the app to others as a solution? | This is asked to get a bit further information on how much the users values the solution for them and others |
+
 
 **Improper disposal of recyclable and reusable materials - Owner of the Interview -** Andres Garcia
 
