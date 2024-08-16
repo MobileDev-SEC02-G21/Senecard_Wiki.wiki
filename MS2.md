@@ -149,7 +149,7 @@ What do you think this application should be? | We ask this open-ended question 
 | 3 | | | | |
 | 4 | | | | |
 
-** Campus Interactive Map App - Owner of the Interview -** Juan Felipe serrano
+**Campus Interactive Map App - Owner of the Interview -** Juan Felipe serrano
 
 | Situation | What? | How? | Why? | Who? |
 | :-------: | ----- | ---- | ---- | ---- |
