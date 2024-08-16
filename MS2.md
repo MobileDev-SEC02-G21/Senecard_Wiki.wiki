@@ -53,6 +53,9 @@ in circular economy initiatives.
 | What actions do you observe students taking when they encounter a recycling bin on campus? Are they properly sorting their waste, or do they seem confused about what goes where? | to identify how students interact with the recycling facilities available on campus, in order to assess whether they are correctly using the resources or if there are barriers in the process that need to be addressed.|
 | "How do you see students or staff reacting when they realize they've improperly disposed of a recyclable item? Do they seem concerned, indifferent, or frustrated? Does this behavior suggest they are aware of the recycling system's importance, or do they seem to disregard it? |  To understand the emotions and attitudes of users towards recycling, which can reveal their level of commitment and knowledge about the importance of proper waste disposal |
 | Who are the key groups involved in recycling efforts on campus?  |The purpose of this question is to identify the key stakeholders in waste management on campus, and how their backgrounds and experiences may influence their participation and effectiveness in recycling initiatives, which can be crucial for developing a more inclusive and effective system.|
+|How do you think awareness and participation in waste reduction efforts on campus can be increased?| Explore ideas and features that can be included in the application.|
+|What do you think are the three main challenges, aside from developing the application, in raising awareness and promoting recycling?| Have an idea of what the main problems are that we need to address in order to achieve our objective. 
+
 
 
 
