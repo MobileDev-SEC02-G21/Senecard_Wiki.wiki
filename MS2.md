@@ -81,7 +81,7 @@ in circular economy initiatives.
 |What do you think are the three main challenges, aside from developing the application, in raising awareness and promoting recycling?| Have an idea of what the main problems are that we need to address in order to achieve our objective. |
 |Do you think it is important to have a system that allows users to track and report their recycling and waste reduction efforts, as well as connect with others to exchange or donate items that are still useful but no longer needed?| The purpose of this question is to assess the importance of having a system that enables users to track and report their recycling and waste reduction efforts, as well as connect with others to exchange or donate items that are still useful but no longer needed. This can help identify ways to enhance participation and effectiveness in sustainability initiatives on campus.|
 
-Senecard- a virtual card that offers exclusive discounts and allows Universidad de Los Andes students to accumulate points for redemption at associated stores.- Owner of the Interview -** Andres Guerrero and Julian Rivera
+**Senecard- a virtual card that offers exclusive discounts and allows Universidad de Los Andes students to accumulate points for redemption at associated stores.- Owner of the Interview -** Andres Guerrero and Julian Rivera
 
 Question | Purpose
 -- | --
