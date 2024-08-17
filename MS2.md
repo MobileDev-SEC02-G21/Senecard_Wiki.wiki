@@ -139,7 +139,9 @@ What do you think this application should be? | We ask this open-ended question 
 
 * **Interview of Andres Garcia**:
 [Interview on the improper disposal of recyclable and reusable materials](https://drive.google.com/file/d/19bJG0iUTDBmRjIUbipgKYSG1383PLHtc/view?usp=sharing),
-[consentimiento informado](https://drive.google.com/file/d/1hwXJDi6pX4GDySJ5GBpEBIPA7WcsNONX/view?usp=sharing)
+[informed consent](https://drive.google.com/file/d/1hwXJDi6pX4GDySJ5GBpEBIPA7WcsNONX/view?usp=sharing)
+[Transcription interview (English) .pdf](https://drive.google.com/file/d/1sYf-HIhjuT9V_zdsaZbh1CmSaAIDVcFC/view?usp=sharing)
+[Transcription interview (Spanish) .pdf](https://drive.google.com/file/d/1_wVchxHdoCmtwsuxbBjWV32ElA4JJj3r/view?usp=sharing)
 
 * **Interview of Juan Felipe Serrano**:
 [Entrevista Campus Interactivo.docx](https://github.com/user-attachments/files/16636191/Entrevista.Campus.Interactivo.docx),
