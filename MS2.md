@@ -125,7 +125,7 @@ What do you think this application should be? | We ask this open-ended question 
 [Entrevista Campus Interactivo.docx](https://github.com/user-attachments/files/16636191/Entrevista.Campus.Interactivo.docx),
 [Entrevista Campus Interactivo (Ingles).docx](https://github.com/user-attachments/files/16636298/Entrevista.Campus.Interactivo.Ingles.docx),
 [Audio Complete Interview Link](https://drive.google.com/file/d/1MtvtVANzYLWgZeufN9k8dqq2st87INqU/view?usp=drive_link),
-[Audio 5 Mins Interview Link]()
+[Audio 5 Mins Interview Link](https://drive.google.com/file/d/1J5zboWVJ10G7BmdptUr0csfpu-OI2vIo/view?usp=sharing)
 
 * **Interview of Julian Rivera**:
 [Interview Senecard](https://drive.google.com/file/d/1RKTwYCVrSQ_k4eLiXxokV9VXWGh9Q4Go/view?usp=drive_link),
