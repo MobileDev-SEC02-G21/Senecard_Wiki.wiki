@@ -127,7 +127,10 @@ What do you think this application should be? | We ask this open-ended question 
 [Audio Complete Interview Link](https://drive.google.com/file/d/1MtvtVANzYLWgZeufN9k8dqq2st87INqU/view?usp=drive_link),
 [Audio 5 Mins Interview Link]()
 
-* **Interview of Julian Rivera** :
+* **Interview of Julian Rivera**:
+[Interview Senecard] (https://docs.google.com/document/d/1QYjGy0Rk0F2wIOliZxsiSVuqEC4Y0e0-/edit?usp=drive_link&ouid=113613821871842148565&rtpof=true&sd=true),
+[Interview Senecard Transcription (english)] (https://docs.google.com/document/d/1PTze84FfH-jW7tpqW04wHA0h0U_bFP_m4PAtaudNqro/edit?usp=drive_link),
+[Interview Summary]
 
 ## Interviews Situations Identified
 
