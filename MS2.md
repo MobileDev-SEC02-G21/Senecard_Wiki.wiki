@@ -234,6 +234,10 @@ What do you think this application should be? | We ask this open-ended question 
 ## Journey Maps
 ![Customer Journey Map Brainstorm Whiteboard in Blue Pink Green Grey Spaced Color Blocks Style](https://github.com/user-attachments/assets/2152cf2e-c1c0-43e9-8c46-9242eb3f03fc)
 
+![Customer Journey Map Brainstorm Whiteboard in Blue Pink Green Grey Spaced Color Blocks Style](https://github.com/user-attachments/assets/2152cf2e-c1c0-43e9-8c46-9242eb3f03fc)
+
+
+
 
 ## Brain Storming
 The brainstorming session was a dynamic and collaborative effort to generate innovative solutions for enhancing customer experience and business growth for the senecard idea. Employing the brainstorming technique, we freely shared ideas, creating a vibrant and open atmosphere which allowed our ideas to diverge and converge until we had the final picture bellow. The focus was on developing a comprehensive platform that integrates customer service, loyalty programs, payment solutions, and business promotion, we concluded that these were the most important aspects to keep in mind when designing our solution because those were the main aspects we found to matter to the users in the Journey maps and interviews. By visually mapping out these concepts, the team identified potential synergies and opportunities for creating a holistic ecosystem that benefits both customers and businesses within our app. The session took place in a classroom where the team worked together physically, which fostered even more effective collaboration.
