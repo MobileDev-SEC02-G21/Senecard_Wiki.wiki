@@ -234,7 +234,7 @@ What do you think this application should be? | We ask this open-ended question 
 ## Journey Maps
 ![Customer Journey Map Brainstorm Whiteboard in Blue Pink Green Grey Spaced Color Blocks Style](https://github.com/user-attachments/assets/2152cf2e-c1c0-43e9-8c46-9242eb3f03fc)
 
-![Customer Journey Map Brainstorm Whiteboard in Blue Pink Green Grey Spaced Color Blocks Style](https://github.com/user-attachments/assets/2152cf2e-c1c0-43e9-8c46-9242eb3f03fc)
+![Customer Journey Map ](https://github.com/MobileDev-SEC02-G21/Wiki/blob/main/Customer%20Journey%20Map%20Brainstorm%20Whiteboard%20in%20Blue%20Pink%20Green%20Grey%20Spaced%20Color%20Blocks%20Style%20(1).png)
 
 
 
