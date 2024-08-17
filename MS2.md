@@ -138,7 +138,7 @@ What do you think this application should be? | We ask this open-ended question 
 [Interview Summary Audio](https://youtu.be/lLdiDK8ggIU)
 
 * **Interview of Andres Garcia**:
-[Interview Improper disposal of recyclable and reusable materials] (link de al entrevista https://uniandes-my.sharepoint.com/:u:/g/personal/af_garciab_uniandes_edu_co/EU2oTlWgkFtFpddWdfgJtM4BDj1qXwK9gwP6DiyPK23i-Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MC8C1p)
+"Interview on the improper disposal of recyclable and reusable materials" (link to the interview: https://uniandes-my.sharepoint.com/:u:/g/personal/af_garciab_uniandes_edu_co/EU2oTlWgkFtFpddWdfgJtM4BDj1qXwK9gwP6DiyPK23i-Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MC8C1p.**
 
 * **Interview of Juan Felipe Serrano**:
 [Entrevista Campus Interactivo.docx](https://github.com/user-attachments/files/16636191/Entrevista.Campus.Interactivo.docx),
