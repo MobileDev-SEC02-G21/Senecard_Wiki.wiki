@@ -190,7 +190,7 @@ What do you think this application should be? | We ask this open-ended question 
 | 3 | A visitor hurries through campus, appointment time rapidly approaching. The provided address doesn't match any visible building signage, and the digital map is difficult to use on the go.| The visitor seems stressed since none of the building label letters are similar to the name he was given | Ineffective wayfinding systems and lack of clear signage for visitors create significant challenges| A visitor to the campus without prior knowledge of the layout and a tight schedule, this may include prospective students, parents, and external stakeholders|
 | 4 |A student explores the campus, seeking hidden gems and interesting spaces. However, confusing building names and a lack of clear pathways hinder their exploration | They seem to be tirelessly checking every corner in the irregular layout of the paths hoping to find hidden paths or buildings |Inadequate wayfinding infrastructure prevents students from engaging with the campus environment making it hard to explore | Students, visitors and staff that are interested in exploring more of the campus |
 
-**Campus Interactive Map App - Owner of the Interview -** Andres Felipe Garcia
+**Improper disposal of recyclable and reusable materials -** Andres Felipe Garcia
 
 | Situation | What? | How? | Why? | Who? |
 | :-------: | ----- | ---- | ---- | ---- |
