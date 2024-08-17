@@ -151,14 +151,10 @@ What do you think this application should be? | We ask this open-ended question 
 [Audio 5 Mins Interview Link](https://drive.google.com/file/d/1J5zboWVJ10G7BmdptUr0csfpu-OI2vIo/view?usp=sharing)
 
 * **Interview of Andres Guerrero**:
-[Interview Senecard for customer #1](https://drive.google.com/file/d/1RKTwYCVrSQ_k4eLiXxokV9VXWGh9Q4Go/view?usp=drive_link),
-[Interview Senecard Transcription (english)](https://docs.google.com/document/d/1PTze84FfH-jW7tpqW04wHA0h0U_bFP_m4PAtaudNqro/edit?usp=drive_link),
-[Interview Summary](https://drive.google.com/file/d/1-4AW3uiPknIPc89aP2Vr0I6cMOWfPny5/view?usp=drive_link),
-[Interview Summary Transcription](https://docs.google.com/document/d/1ZHlhUqLvJ9vnLwGnZ2RCBzPDk3ddxZwmB51WrsSD9Sw/edit?usp=sharing),
-[Interview Senecard for customer #2](https://drive.google.com/file/d/1RKTwYCVrSQ_k4eLiXxokV9VXWGh9Q4Go/view?usp=drive_link),
-[Interview Senecard Transcription (english)](https://docs.google.com/document/d/1PTze84FfH-jW7tpqW04wHA0h0U_bFP_m4PAtaudNqro/edit?usp=drive_link),
-[Interview Summary](https://drive.google.com/file/d/1-4AW3uiPknIPc89aP2Vr0I6cMOWfPny5/view?usp=drive_link),
-[Interview Summary Transcription](https://docs.google.com/document/d/1ZHlhUqLvJ9vnLwGnZ2RCBzPDk3ddxZwmB51WrsSD9Sw/edit?usp=sharing),
+[Interview Senecard for customer #1](https://drive.google.com/file/d/1c97sR6QRxtGZyGaFgv8j3gvtEbiApI7T/view?usp=sharing),
+[SUMMARY Interview Senecard for customer #1](https://drive.google.com/file/d/1asI5PefCIyQ9JOcPVMye6Ztae7vFj9K2/view?usp=sharing),
+[Interview Senecard for customer #2](https://drive.google.com/file/d/1ZUUp_85gYpNQd_uWHtJkx4ZYyPDHwW40/view?usp=sharing),
+[SUMMARY Interview Senecard for customer #2](https://drive.google.com/file/d/1PnGcWojoZlJuPHZ1niN-wespIovEGhB-/view?usp=sharing),
 
 
 
@@ -179,6 +175,23 @@ What do you think this application should be? | We ask this open-ended question 
 | 2 | A woman receives a reduced payment for a large number of garments she has sewn throughout the week. | She counts the money with a look of frustration and disappointment. Despite working long hours, the payment is significantly less than expected, leaving her visibly affected and worried. | The low payment is due to the prices set by wholesalers per garment, which do not compensate for the effort and costs involved. This creates a feeling of helplessness, as she relies on this income to support her family. | A middle-aged woman who runs a satellite workshop, likely with few resources and a heavy workload. She struggles to balance the need to produce in volume with the low income she receives. |
 | 3 | A woman, the owner of a satellite workshop, celebrates after closing a deal to sell 500 garments directly to a local school. | She is visibly excited and relieved as she counts the money she earned, which is significantly more than she would have received working for a wholesaler. Her attitude reflects pride and satisfaction in securing a fair deal that values her work. | By selling directly to the school, she avoided intermediaries and was able to negotiate a fair price, resulting in a much higher profit. This experience has shown her that she can earn better income by seeking independent clients. | An entrepreneurial woman who, despite market challenges, has found a way to maximize her earnings and improve the economic situation of her satellite workshop. |
 | 4 | Workers in a satellite workshop are sewing garments late into the night, trying to meet the daily production target. | They are exhausted, working in silence with slow but steady movements. Their faces show fatigue and resignation, knowing they cannot stop until the required number of garments for the day is completed. | The pressure to meet deadlines and the quantity of garments demanded by wholesalers forces the workers to extend their workday, sacrificing rest to ensure the workshop can stay operational. | They are operators, possibly members of the same family, working together to reach the daily goal. Although they know the pay is unfair, they keep going because they need the income to survive. |
+
+**Senecard Customer  -** Andres Guerrero
+
+---
+
+**Ana Sofía Padilla - Student Customer - Interview Owner**
+
+| Situation | What? | How? | Why? | Who? |
+| :-------: | ----- | ---- | ---- | ---- |
+| 1 | Ana prefers to shop at stores near the university to make the most of her time between classes. | She values the proximity of stores and the ease of accessing them without having to travel far. Ana usually opts for places she can walk to and return quickly to the university. | She aims to maximize her free time between classes and avoid wasting time on long commutes. | A ninth-semester student who values convenience and efficiency in her daily shopping activities. |
+| 2 | Ana is interested in an app that offers exclusive discounts and allows her to accumulate points with each purchase. | She prefers stores with digital loyalty programs, where she can use an app to manage her purchases and discounts. She mentioned that an app like SeneCard would be ideal for taking advantage of exclusive discounts. | Ana seeks to maximize her savings and gain additional benefits from her regular purchases, which is crucial for her student budget. | A budget-conscious student who is open to using digital tools to get better deals and manage her personal finances. |
+| 3 | Ana emphasizes the importance of good customer service when choosing a store to shop at. | She evaluates her shopping experience based on the quality of service, the speed of the transaction, and the willingness of staff to assist her. She considers good service to be a decisive factor in returning to a store. | Good customer service enhances her shopping experience, making her feel valued and increasing the likelihood of becoming a repeat customer. | A student who values human interaction and service quality, which significantly influences her purchasing decisions. |
+| 4 | Ana would be interested in an app that shows the stores she has visited and their new discounts. | She would like to see a history of the stores she has visited and receive notifications about new promotions and discounts at those stores. This would help her stay informed about offers and plan future purchases. | Ana wants to be updated on the best available deals at places she already knows and likes, to make the most of her budget. | A student who seeks to optimize her shopping experience by using technology to access the most relevant information and make informed decisions. |
+
+---
+
+
 
 **Senecard Business Owner - Owner of the Interview -** Julián Rivera
 
