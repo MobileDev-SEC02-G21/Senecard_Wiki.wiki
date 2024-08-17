@@ -135,6 +135,7 @@ What do you think this application should be? | We ask this open-ended question 
 * **Interview of Alejandro Hernandez**: 
 [Interview Audio](https://youtu.be/wA7xN1UBHdA)
 [Interview Transcription](https://docs.google.com/document/d/1WHVvJblHe6kIElXEyRX5dd2Z7ipFohxeM5UnHoLoLE8/edit?usp=sharing)
+[Interview Summary Audio](https://youtu.be/lLdiDK8ggIU)
 
 * **Interview of Andres Garcia**:
 
