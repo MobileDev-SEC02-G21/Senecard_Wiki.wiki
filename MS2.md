@@ -48,11 +48,23 @@ in circular economy initiatives.
 
 | Question | Purpose |
 | ----------- | ----------- |
-| What is your name, how old are you, and what is your current role and its responsibilities? | To understand the interviewee's background and role within the campus community, providing context for their perspective on the app. |
-| How long have you been affiliated with the campus, and what has been your experience navigating it? | To gauge the interviewee's familiarity with the campus and their experience in navigating it, which will provide insights into common navigation challenges. |
-| Have you previously used any campus map applications or similar navigation tools? | To determine if the interviewee has experience with existing tools, which could provide valuable insights into what features are effective or lacking. |
-| How would you describe the current challenges students face when trying to navigate the campus? | To identify specific pain points and challenges related to campus navigation, confirming the need for the proposed app. |
-| How do you think access to real-time building locations, dining, and study area information could improve the student experience? | To confirm whether these features would be valuable and beneficial for students, reinforcing the app's potential impact. |
+| How do you currently navigate the campus, especially when visiting new or unfamiliar buildings? | This question will help you understand the user's current methods and challenges in navigating the campus. |
+| Have you ever had difficulty finding specific locations or services on campus? Can you share an example? | This will give you insight into common pain points or areas where the app could be particularly useful. |
+| How would you feel about using an app that provides real-time directions and building locations on campus? | This question gauges the user's openness and interest in using such an application. |
+| What features would you find most useful in an interactive campus map? | This allows users to directly tell you what they value, helping prioritize features in development. |
+| Would real-time foot traffic updates to avoid crowded areas be something you would use? Why or why not? | This will help determine the appeal and potential usage of the real-time foot traffic feature. |
+| How important is it for you to have accessibility features, such as routes for individuals with disabilities, in a campus map app? | This question assesses the need for accessibility features and their importance to potential users. |
+| Do you think you would use the app more during certain times of the year, like the start of a semester, or do you see it being useful year-round? | This helps understand when the app would be most beneficial to users. |
+| Would you prefer receiving step-by-step directions on your phone, or do you think a simpler map overview would be enough? | This question helps you understand user preferences in navigation assistance. |
+| If the app could highlight important landmarks, like libraries and health services, how likely are you to use this feature? | This will reveal whether highlighting landmarks is a desired feature. |
+| How often do you need to locate services like dining halls, administrative offices, or study areas on campus? | This question helps determine how frequently certain features of the app might be used. |
+| Would you be willing to provide feedback on the app’s usability and features after using it? | This question assesses the willingness of users to participate in improving the app post-launch. |
+| How concerned are you about privacy when using an app that tracks your location for navigation purposes? | This will help you understand any privacy concerns users might have. |
+| What are your expectations in terms of the app’s accuracy in providing directions and locations? | This question sets the stage for understanding user expectations regarding the app's performance. |
+| If the app could integrate with other campus services, such as transportation or event notifications, how useful would that be for you? | This explores the potential for integrating additional services into the app. |
+| What other features or improvements would you like to see in an app designed to help you navigate campus more easily? | This final question is open-ended, allowing users to suggest features you might not have considered. |
+
+
 
 **Campus Interactive Map App Interview - Owner of the Interview -** Juan Felipe Serrano
 | Question | Purpose |
