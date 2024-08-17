@@ -133,7 +133,8 @@ What do you think this application should be? | We ask this open-ended question 
 * **Interview of Julian Rivera**:
 [Interview Senecard](https://drive.google.com/file/d/1RKTwYCVrSQ_k4eLiXxokV9VXWGh9Q4Go/view?usp=drive_link),
 [Interview Senecard Transcription (english)](https://docs.google.com/document/d/1PTze84FfH-jW7tpqW04wHA0h0U_bFP_m4PAtaudNqro/edit?usp=drive_link),
-[Interview Summary]
+[Interview Summary](https://drive.google.com/file/d/1-4AW3uiPknIPc89aP2Vr0I6cMOWfPny5/view?usp=drive_link),
+[Interview Summary Transcription](https://docs.google.com/document/d/1ZHlhUqLvJ9vnLwGnZ2RCBzPDk3ddxZwmB51WrsSD9Sw/edit?usp=sharing),
 
 ## Interviews Situations Identified
 
