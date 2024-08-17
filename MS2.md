@@ -245,5 +245,5 @@ The brainstorming session was a dynamic and collaborative effort to generate inn
 
 ## video of the solution prototype (blueprint)
 
-![Prototype video of SeneCard](https://drive.google.com/file/d/1zkFXmgXjBs2lQ01yqd0wmGP2d_YJk0wN/view?usp=sharing)
+[Prototype video of SeneCard](https://drive.google.com/file/d/1zkFXmgXjBs2lQ01yqd0wmGP2d_YJk0wN/view?usp=sharing)
 
