@@ -1,3 +1,5 @@
+# MicroSprint 2
+
 ## List of Selected Problems
 
 **1. Improving Local Garments Sales**: In Colombia, "satellite workshops" are small family-run businesses that operate from homes, using textile machinery to assemble clothing. These workshops are paid per garment by wholesalers, leading to long working hours and financial strain, as they must produce a significant quantity of garments to reach minimum wage. Many of these families have found it more profitable to sell directly themselves.
