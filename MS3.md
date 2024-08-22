@@ -15,6 +15,9 @@ Aqui argumentamos cual de las 4 soluciones concretas escogimos basandonos en pro
 Empathy Map Student that needs to buy electronics components for a project (Juan Felipe Serrano): 
 [Link to the Mural](https://app.mural.co/t/juanserrano8248/m/juanserrano8248/1724171805413/36a77a5ca965ab2d7ca097ae9e6830f68f109ca1?sender=u71d976cfc354b26e27411212)
 
+Empathy Map  Business owner near at the university who wants to attract more students/clients to their store (Jefferson Alberto Hernandez): [Link to the Mural](https://app.mural.co/t/empathyjeffersonhernandez0170/m/empathyjeffersonhernandez0170/1724361855527/6c3ab6078a397f4604e58fc258b3780759a0819a?sender=uacabe232130a8160b5d93681)
+ 
+
 ## Personas Artifacts
 
 ## Description of the solution
