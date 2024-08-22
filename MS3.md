@@ -8,7 +8,7 @@ The final list of ideas we derived from the process:
 
 
 ## Decision process to select the Idea
-Aqui argumentamos cual de las 4 soluciones concretas 
+Aqui argumentamos cual de las 4 soluciones concretas escogimos basandonos en pros y cons de las 4 categorias
 
 ## Empathy Maps
 
@@ -18,3 +18,4 @@ Empathy Map Student that needs to buy electronics components for a project (Juan
 ## Personas Artifacts
 
 ## Description of the solution
+Y aqui explicamos como va a funcionar en mucho mas detalle al solucion
