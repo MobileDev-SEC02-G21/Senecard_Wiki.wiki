@@ -247,7 +247,7 @@ The brainstorming session was a dynamic and collaborative effort to generate inn
 ![BrainStorming](https://github.com/user-attachments/assets/9851b438-657a-45f8-b21a-25f1229bbacc)
 
 
-## video of the solution prototype (blueprint)
+## Video of the solution prototype (blueprint)
 
 [Prototype video of SeneCard](https://drive.google.com/file/d/1zkFXmgXjBs2lQ01yqd0wmGP2d_YJk0wN/view?usp=sharing)
 
