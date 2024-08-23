@@ -12,6 +12,7 @@ The final list of ideas we derived from the process:
 ### The darling
 
 ### The long shot
+An application capable of advertising businesses by allowing them to have a page with their products, discounts and prices, as well as the management of a virtual loyalty card; and that allows users interested in buying to see reviews about the businesses, to be notified of each new discount from their favorite stores, to be allowed to scan their purchase receipt, as well as to receive a shopper rank for purchases made. For both cases, a QR and NFC reading system would be used to manage the virtual loyalty card stamps.
 
 
 ## Decision process to select the Idea
