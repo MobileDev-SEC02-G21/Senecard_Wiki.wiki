@@ -8,10 +8,13 @@ The final list of ideas we derived from the process:
 ![PHOTO-2024-08-16-11-27-20](https://github.com/user-attachments/assets/8fbfbd35-2b86-458d-aa58-0ac54924208a)
 
 ### The rational choice
+An application capable of advertising businesses by allowing them to have a page with their discounts and basic advertising; and that allows interested users to easily know what the stores publish.
 
 ### The most likely to delight
+An application capable of advertising businesses by allowing them to have a page with their discounts and basic advertising, as well as the management of a virtual loyalty card and the rating that people have given to the store; and that allows interested users to easily know what the stores publish and how to get to the respective store. For both cases, a QR and NFC reading system would be used to manage the virtual loyalty card stamps.
 
-### The darling
+### The darling (The one we chose)
+An application capable of advertising businesses by allowing them to have a page with their discounts and basic advertising, as well as the management of a virtual loyalty card; and that allows interested users to easily know what the stores publish and how to get to the respective store. For both cases, a QR reading system would be used to manage the virtual loyalty card stamps.
 
 ### The long shot
 An application capable of advertising businesses by allowing them to have a page with their products, discounts and prices, as well as the management of a virtual loyalty card; and that allows users interested in buying to see reviews about the businesses, to be notified of each new discount from their favorite stores, to be allowed to scan their purchase receipt, as well as to receive a shopper rank for purchases made. For both cases, a QR and NFC reading system would be used to manage the virtual loyalty card stamps.
