@@ -30,7 +30,7 @@ Empathy Map Student that needs to buy electronics components for a project (Juan
 
 Empathy Map  Business owner near at the university who wants to attract more students/clients to their store (Jefferson Alberto Hernandez): [Link to the Mural](https://app.mural.co/t/empathyjeffersonhernandez0170/m/empathyjeffersonhernandez0170/1724361855527/6c3ab6078a397f4604e58fc258b3780759a0819a?sender=uacabe232130a8160b5d93681)
 
-Empathy Map  Business owner near at the university who wants to integrate a loyalty system and thus retain more customers (Andres Guerrero): [Link to the Mural](https://app.mural.co/template/cb6d6482-f3ad-48b2-82d8-1401840022eb/a288d791-ca49-4486-ac30-071df1c5be26)
+Empathy Map  Business owner near at the university who wants to integrate a loyalty system and thus retain more customers (Andres Guerrero): [Link to the Mural](https://app.mural.co/t/workspacechill6492/m/workspacechill6492/1724454959094/743fc205a0226b79fa864b637d72cee0d734cfa2?sender=u5de1857584ece3b0799a0960)
 
  
 
