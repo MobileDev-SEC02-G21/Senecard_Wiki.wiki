@@ -20,5 +20,8 @@ Empathy Map  Business owner near at the university who wants to attract more stu
 
 ## Personas Artifacts
 
+### Business Owner
+![image](https://github.com/user-attachments/assets/4b795f2e-558d-4060-856b-f32710fc79e0)
+
 ## Description of the solution
 Y aqui explicamos como va a funcionar en mucho mas detalle al solucion
