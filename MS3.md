@@ -2,9 +2,15 @@
 
 ## Explanation and evidence of Brain Storming
 
-Necesitamos hacer otra brainstorming con soluciones concretas que cubran estos aspectos:The rational choice, The most likely to delight, The darling, The long shot)
-
 The final list of ideas we derived from the process:
+
+### The rational choice
+
+### The most likely to delight
+
+### The darling
+
+### The long shot
 
 
 ## Decision process to select the Idea
