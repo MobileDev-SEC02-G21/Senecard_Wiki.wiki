@@ -3,6 +3,7 @@
 ## Explanation and evidence of Brain Storming
 
 The final list of ideas we derived from the process:
+![PHOTO-2024-08-16-11-27-20](https://github.com/user-attachments/assets/8fbfbd35-2b86-458d-aa58-0ac54924208a)
 
 ### The rational choice
 
