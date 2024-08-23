@@ -36,5 +36,8 @@ Empathy Map  Business owner near at the university who wants to attract more stu
 ### Business Owner
 ![image](https://github.com/user-attachments/assets/4b795f2e-558d-4060-856b-f32710fc79e0)
 
+### High income student
+![EstudianteGomelo](https://github.com/user-attachments/assets/ee99535a-50d1-4834-b093-175c525526c8)
+
 ## Description of the solution
 Y aqui explicamos como va a funcionar en mucho mas detalle al solucion
