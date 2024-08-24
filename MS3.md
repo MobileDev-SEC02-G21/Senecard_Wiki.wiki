@@ -27,11 +27,11 @@ An application capable of advertising businesses by allowing them to have a page
 
 The main process for determining which of the four ideas to select was based on several factors:
 
-Type of Application: The idea of a recycling app was discarded because the University of Los Andes is already committed to recycling, as evidenced by the campus’s 100% renewable energy consumption. Therefore, it is more relevant to focus on educating people about how and why to recycle through direct interaction mechanisms, rather than a digital solution.
+**Type of Application:** The idea of a recycling app was discarded because the University of Los Andes is already committed to recycling, as evidenced by the campus’s 100% renewable energy consumption. Therefore, it is more relevant to focus on educating people about how and why to recycle through direct interaction mechanisms, rather than a digital solution.
 
-Type of Problem: We chose to address problems that are not easily solved through individual experience but rather those that, despite being constant, do not have simple manual solutions. For this reason, the idea of a digital campus app was discarded, as students will eventually learn the locations of significant classrooms during their studies.
+**Type of Problem:** We chose to address problems that are not easily solved through individual experience but rather those that, despite being constant, do not have simple manual solutions. For this reason, the idea of a digital campus app was discarded, as students will eventually learn the locations of significant classrooms during their studies.
 
-Scope and Mobile Component: Finally, we decided to discard the option of improving local clothing sales, as the proposed approach did not significantly impact the university community, and the mobile component of the app was less significant compared to the chosen project (Senecard), which makes greater use of sensors, GPS, and scanners.
+**Scope and Mobile Component: **Finally, we decided to discard the option of improving local clothing sales, as the proposed approach did not significantly impact the university community, and the mobile component of the app was less significant compared to the chosen project (Senecard), which makes greater use of sensors, GPS, and scanners.
 
 After selecting the idea to develop, we used convergence and divergence strategies to define the features the app should or could have. During the mobile app development class on 08/16/2024, a board was used to record all the information generated from the brainstorming process.
 
