@@ -6,7 +6,7 @@ The brainstorming session was a dynamic and collaborative effort to generate inn
 
 The focus was on developing a comprehensive platform that integrates customer service, loyalty programs, payment solutions, and business promotion, as these were the main aspects identified through journey maps and interviews as most important to our users. By visually mapping out these concepts, the team identified potential synergies and opportunities for creating a holistic ecosystem that benefits both customers and businesses within our app. Conducting the session in a classroom, where the team worked together physically, further fostered effective collaboration and allowed us to generate a well-rounded, innovative solution.
 
-The final list of ideas we derived from the process:
+Evidence of the final ideas:
 ![PHOTO-2024-08-16-11-27-20](https://github.com/user-attachments/assets/8fbfbd35-2b86-458d-aa58-0ac54924208a)
 
 ### The rational choice
