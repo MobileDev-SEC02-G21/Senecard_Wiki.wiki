@@ -29,7 +29,7 @@ Empathy Map Student that wants to save some money at lunch o breakfast every day
 [Link to the Mural](https://app.mural.co/t/vjorkspeize4696/m/vjorkspeize4696/1724384637350/69ce1e79ea1a29408d7be08ecf1f4f1337308c09?sender=u7d01b0c8598003426b4a5060)
 
 Empathy Map Student that needs to buy electronics components for a project (Juan Felipe Serrano): 
-[Link download el PDF](https://github.com/user-attachments/files/16734572/Empathy.Map.Estudiante.Busca.Mats_2024-08-24_00-05-37.pdf)
+[Link to download the PDF](https://github.com/user-attachments/files/16734572/Empathy.Map.Estudiante.Busca.Mats_2024-08-24_00-05-37.pdf)
 
 
 Empathy Map  Business owner near at the university who wants to attract more students/clients to their store (Jefferson Alberto Hernandez): [Link to the Mural](https://app.mural.co/t/empathyjeffersonhernandez0170/m/empathyjeffersonhernandez0170/1724361855527/6c3ab6078a397f4604e58fc258b3780759a0819a?sender=uacabe232130a8160b5d93681)
