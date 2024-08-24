@@ -54,4 +54,8 @@ Empathy Map of a student who wants to explore the culinary offerings through the
 ![Law Faculty Coordinator at the university](https://github.com/MobileDev-SEC02-G21/Wiki/blob/main/Diagrama%20sin%20t%C3%ADtulo.drawio.png)
 
 ## Description of the solution
-Y aqui explicamos como va a funcionar en mucho mas detalle al solucion
+The main problem that our solution seeks to solve is the low visibility of the stores for anyone at the University of the Andes who does not know them previously. The solution we propose is called Senecard, it is a mobile application whose main Personas are business owners, students and professors (uniandina community in general). 
+
+In the case of business owners we want to focus on pain points such as lack of visibility, lack of sales and lack of regular customers (loyalty).
+
+In the case of the Universidad de los Andes community we focus on pain points such as economic need, the difficulty of knowing all the commercial variety (gastronomy, stationery, electronics, etc) around the university and the difficulty of locating businesses only by word of mouth without a real and detailed guide.
