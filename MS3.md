@@ -8,6 +8,7 @@ The focus was on developing a comprehensive platform that integrates customer se
 
 Evidence of the final ideas:
 ![PHOTO-2024-08-16-11-27-20](https://github.com/user-attachments/assets/8fbfbd35-2b86-458d-aa58-0ac54924208a)
+![image](https://github.com/user-attachments/assets/94e2cedd-a292-4570-b74c-db9ee3acb4b9)
 
 ### The rational choice
 An application capable of advertising businesses by allowing them to have a page with their discounts and basic advertising; and that allows interested users to easily know what the stores publish.
