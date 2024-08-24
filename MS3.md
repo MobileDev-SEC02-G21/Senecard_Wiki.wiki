@@ -24,6 +24,8 @@ An application capable of advertising businesses by allowing them to have a page
 
 
 ## Decision process to select the Idea
+
+![image](https://github.com/user-attachments/assets/94e2cedd-a292-4570-b74c-db9ee3acb4b9)
 Aqui argumentamos cual de las 4 soluciones concretas escogimos basandonos en pros y cons de las 4 categorias
 
 ## Empathy Maps
