@@ -29,7 +29,8 @@ Empathy Map Student that wants to save some money at lunch o breakfast every day
 [Link to the Mural](https://app.mural.co/t/vjorkspeize4696/m/vjorkspeize4696/1724384637350/69ce1e79ea1a29408d7be08ecf1f4f1337308c09?sender=u7d01b0c8598003426b4a5060)
 
 Empathy Map Student that needs to buy electronics components for a project (Juan Felipe Serrano): 
-[Link to the Mural](https://app.mural.co/t/juanserrano8248/m/juanserrano8248/1724171805413/36a77a5ca965ab2d7ca097ae9e6830f68f109ca1?sender=u71d976cfc354b26e27411212)
+[Empathy Map Estudiante Busca Mats_2024-08-24_00-05-37.pdf](https://github.com/user-attachments/files/16734572/Empathy.Map.Estudiante.Busca.Mats_2024-08-24_00-05-37.pdf)
+
 
 Empathy Map  Business owner near at the university who wants to attract more students/clients to their store (Jefferson Alberto Hernandez): [Link to the Mural](https://app.mural.co/t/empathyjeffersonhernandez0170/m/empathyjeffersonhernandez0170/1724361855527/6c3ab6078a397f4604e58fc258b3780759a0819a?sender=uacabe232130a8160b5d93681)
 
@@ -45,7 +46,7 @@ Empathy Map  Business owner near at the university who wants to integrate a loya
 ### High income student
 ![EstudianteGomelo](https://github.com/user-attachments/assets/ee99535a-50d1-4834-b093-175c525526c8)
 
-### Business man that works at university / by Andres Guerrero
+### Business man that works at university
 ![Law Faculty Coordinator at the university](https://github.com/MobileDev-SEC02-G21/Wiki/blob/main/Diagrama%20sin%20t%C3%ADtulo.drawio.png)
 
 ## Description of the solution
