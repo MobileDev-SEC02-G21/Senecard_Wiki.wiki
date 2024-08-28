@@ -2,7 +2,18 @@
 
 ## Problem Selected
 
+The main problem that our solution seeks to solve is the low visibility of the stores for anyone at the Universidad de Los Andes who does not know them previously. 
+
+In the case of business owners this is a problem due to lack of visibility, lack of sales and lack of regular customers (loyalty) if their businesses are not already well known.
+
+In the case of the Universidad de los Andes community is a problem due to not knowing all the purchase options that may have more affordable options if the people suffer from economic need. In addition, it is quite difficult to know all the commercial variety (gastronomy, stationery, electronics, etc) around the university. Finally, it is diffcult to locate businesses only by word of mouth, without a guide or reference.
+
+
 ## Proposed Solution
+
+The solution we propose is called Senecard, it is a mobile application whose main Personas are business owners, students and professors (uniandina community in general).
+
+The application seeks to provide a virtual space in which stores can publish their advertising and/or special discounts and that these publications can be easily seen by members of the University community, so that they can learn about the commercial offerings nearby and take advantage of discounts published in this space. For each store will be given the option to manage a virtual loyalty card in which “stamps” are accumulated for each purchase, each person belonging to the uniandina community can access a special discount defined by each store to reach a certain amount of stamps on their virtual loyalty card. In order to acquire these stamps when making a purchase, the seller must scan a QR code or that each member of the community has on their virtual Senecard or give the customer an only one use code to redeem the loyalty stamp. Additionally, the application will support the location of the stores by adding their address in each publication they make and putting the stores in the stores-list than can be consulted by the community to know what stores are associated with the app and its benefits.
 
 ## Analytics Persona
 
