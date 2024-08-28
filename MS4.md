@@ -17,7 +17,7 @@ The application seeks to provide a virtual space in which stores can publish the
 
 ## Analytics Persona
 
-## BQs
+## Business Questions
 
 ### Type 3:
 - What do business owners prefer to give the loyalty stamp: with QR, or a temporary code?
