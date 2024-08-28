@@ -21,10 +21,14 @@ The application seeks to provide a virtual space in which stores can publish the
 
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
+| BQ4 | 2 | How long does a new user take to understand the layout and effectively make their first search? | his measures the learning curve for new users, assessing how intuitive the app’s layout is and how quickly users can perform basic tasks. Tracking this can help identify areas where the design may need improvement for a smoother onboarding experience. |
+| BQ5 | 2 | How often do users change the default configuration (IE: Text size, language) of the app? | This tracks user engagement with customizable settings, indicating how many users adjust the app to fit their personal preferences. Frequent changes might suggest that the default settings are not optimal for a broad user base or that personalization options are highly valued. |
 | BQ6 | 3 | What do business owners prefer to give the loyalty stamp: with QR, or a temporary code? |  |
 | BQ7 | 3 | How effective is the virtual loyalty card in increasing visits and sales for businesses in the Universidad de Los Andes area? | This question helps analyze whether the virtual loyalty card, which allows customers to accumulate "stamps" for each purchase, is driving customer loyalty and increasing sales. Data on repeat visits, the frequency of stamp usage, and redemption rates can help determine whether the feature is valuable to both users and businesses. If the feature is underutilized, it might need to be updated or replaced with a more engaging alternative. |
 | BQ8 | 2/3/* | How long does a user take to review/rating when making a purchase with Senecard? | Seeks to understand how user-friendly and efficient the review process is within the app. By measuring the average time it takes for users to leave a review or rating after a purchase, we can gauge whether the process is quick and seamless or whether it might be a barrier to user engagement. If the time is too long, it could indicate a cumbersome process that discourages users from leaving feedback, which is critical for the store rating system's effectiveness. Understanding this metric can help identify areas for streamlining the process, such as simplifying the review interface or reducing the number of steps. |
 | BQ9 | 4 | What are the most and the least consulted stores in the app? |  |
+
+
 
 
 ## PAS Diagram
