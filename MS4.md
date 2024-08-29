@@ -28,7 +28,7 @@ Lo hacemos en grupo
 
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
-| BQ2 | 2 | How long does it take an user to effectively use (read/scan) a QR code? | his measures the learning curve for new users, assessing how intuitive the app’s layout is and how quickly users can perform basic tasks. Tracking this can help identify areas where the design may need improvement for a smoother onboarding experience. |
+| BQ2 | 2 | How long does it take an user to effectively use (read/scan) a QR code? | It's important that users have access to the QR festure of the application quickly enough or else they will become annoyed by it. |
 | BQ3 | 2 | which are the most used tabs in the application? | his measures the learning curve for new users, assessing how intuitive the app’s layout is and how quickly users can perform basic tasks. Tracking this can help identify areas where the design may need improvement for a smoother onboarding experience. |
 | BQ4 | 2 | How long does a new user take to understand the layout and effectively make their first search? | his measures the learning curve for new users, assessing how intuitive the app’s layout is and how quickly users can perform basic tasks. Tracking this can help identify areas where the design may need improvement for a smoother onboarding experience. |
 | BQ5 | 2 | How often do users change the default configuration (IE: Text size, language) of the app? | This tracks user engagement with customizable settings, indicating how many users adjust the app to fit their personal preferences. Frequent changes might suggest that the default settings are not optimal for a broad user base or that personalization options are highly valued. |
