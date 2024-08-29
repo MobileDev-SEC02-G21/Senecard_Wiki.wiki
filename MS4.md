@@ -16,6 +16,13 @@ The solution we propose is called Senecard, it is a mobile application whose mai
 The application seeks to provide a virtual space in which stores can publish their advertising and/or special discounts and that these publications can be easily seen by members of the University community, so that they can learn about the commercial offerings nearby and take advantage of discounts published in this space. For each store will be given the option to manage a virtual loyalty card in which “stamps” are accumulated for each purchase, each person belonging to the uniandina community can access a special discount defined by each store to reach a certain amount of stamps on their virtual loyalty card. In order to acquire these stamps when making a purchase, the seller must scan a QR code or that each member of the community has on their virtual Senecard or give the customer an only one use code to redeem the loyalty stamp. Additionally, the application will support the location of the stores by adding their address in each publication they make and putting the stores in the stores-list than can be consulted by the community to know what stores are associated with the app and its benefits.
 
 ## Analytics Persona
+Lo hace ???
+
+## Context Canvas
+Lo hace ???
+
+## PAS Diagram
+Lo hacemos en grupo
 
 ## Business Questions
 
@@ -29,8 +36,5 @@ The application seeks to provide a virtual space in which stores can publish the
 | BQ9 | 4 | What are the most and the least consulted stores in the app? |  |
 
 
-
-
-## PAS Diagram
-
 ## VD Map
+Lo hace Juan
