@@ -19,7 +19,7 @@ The application seeks to provide a virtual space in which stores can publish the
 Lo hace Julián y Andres Guerrero
 
 ## Context Canvas
-Lo hace ???
+Lo hace Andrés García y Jeff
 
 ## PAS Diagram
 Lo hacemos en grupo
