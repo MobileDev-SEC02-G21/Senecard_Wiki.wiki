@@ -18,11 +18,11 @@ The application seeks to provide a virtual space in which stores can publish the
 ## Analytics Persona
 Lo hace Julián y Andres Guerrero
 
-## Context Canvas
-Lo hace Andrés García y Jeff
-
 ## PAS Diagram
 Lo hacemos en grupo
+
+## Context Canvas
+Lo hace Andrés García y Jeff
 
 ## Business Questions
 
