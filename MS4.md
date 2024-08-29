@@ -28,6 +28,7 @@ Lo hacemos en grupo
 
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
+| BQ1 | 1 | Which features or functions of the application exceed the expected average time? |  This question aims to identify which features or functions of the application are taking longer than the expected average time to execute. Understanding which functions exceed the average expected time can help identify problem areas in the application that may be negatively impacting user experience. This allows developers to focus on optimizing those functions to improve efficiency and user satisfaction.|
 | BQ2 | 2 | What is the average QR code access time? | It's important that users have access to the QR festure of the application quickly enough or else they will become annoyed by it. |
 | BQ3 | 2 | which are the most used tabs in the application? | This measurement is useful in order to know which tabs are to be made more accesible for the user i.e putting them closer to the user's area of reachability or putting them in certain order. |
 | BQ4 | 2 | What are the most common user journeys when searching for nearby stores? | This measurement would describe the most common user journeys inside the app and match them with personas so that we can make the best changes in the interface thus making all personas able to find their most used paths easily|
