@@ -19,7 +19,12 @@ The application seeks to provide a virtual space in which stores can publish the
 Lo hace Julián y Andres Guerrero
 
 ## PAS Diagram
-Lo hacemos en grupo
+| **Problem**                                                              | **Alternative**                                                                                                                                                 | **Solution**                                                                                                                                                                                                                  |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Difficulty in Finding Stores with Special Offers and Discounts           | Users could rely on word-of-mouth or ask friends for recommendations about stores with special offers and discounts instead of using a centralized platform.     | Develop a feature in the loyalty card app that provides a real-time map and search function. This would allow users to easily find stores with active special offers and discounts, helping them discover deals independently.   |
+| Poor Visibility for New or Less Known Stores                             | New or less-known stores could focus on traditional marketing strategies, like handing out flyers or posters, to increase visibility instead of using the app.   | Implement a "Featured Stores" section in the app where new or less-known stores can be promoted. This would provide a digital platform for these stores to reach a broader audience without relying solely on traditional marketing methods. |
+| Students and Faculty Miss Out on Seasonal Offers or Limited-Time Deals    | Users could regularly check store websites or visit the stores in person to inquire about seasonal offers or limited-time deals.                                 | Set up a notification system within the app to alert users about seasonal offers, limited-time deals, or special events at their favorite or nearby stores. This ensures that users are informed promptly without needing to check multiple sources manually.          |
+
 
 ## Context Canvas
 Lo hace Andrés García y Jeff
