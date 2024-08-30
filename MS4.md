@@ -59,4 +59,6 @@ Lo hace Andrés García y Jeff
 
 
 ## VD Map
-Lo hace Juan
+![VD map](https://github.com/user-attachments/assets/54a1745e-20fa-4e48-bce0-e2371ab0a965)
+
+We decided to use 3 databases, primarily separated by the domain of the data they will manage. The telemetry database will focus solely on aspects related to bugs and performance, while the general User interactions database will handle data related to the overall quality of the user experience. Lastly, the Preferences and feature engagement database will be responsible for obtaining data related to insights we could get from the content within the application and interaction with specific features
