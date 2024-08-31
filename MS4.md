@@ -42,7 +42,8 @@ The application seeks to provide a virtual space in which stores can publish the
 
 
 ## Context Canvas
-Lo hace Andrés García y Jeff
+![Context Canvas drawio](https://github.com/user-attachments/assets/053273c6-98c3-464f-adff-3f85d73c4c36)
+
 
 ## Business Questions
 
