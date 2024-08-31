@@ -42,7 +42,7 @@ The application seeks to provide a virtual space in which stores can publish the
 
 
 ## Context Canvas
-![Context Canvas drawio](https://github.com/user-attachments/assets/053273c6-98c3-464f-adff-3f85d73c4c36)
+![Context Canvas drawio (1)](https://github.com/user-attachments/assets/cffd6526-d7e1-4a8d-8d54-7bba30846c59)
 
 
 ## Business Questions
