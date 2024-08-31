@@ -64,6 +64,6 @@ The application seeks to provide a virtual space in which stores can publish the
 
 
 ## VD Map
-![VD map (1)](https://github.com/user-attachments/assets/be17a9a5-de3b-4107-8489-77d2a9f770b8)
+![VD map (2)](https://github.com/user-attachments/assets/43b75957-9eb1-4e4c-8562-9bb018d400bd)
 
 We decided to use 3 databases, primarily separated by the domain of the data they will manage. The telemetry database will focus solely on aspects related to bugs and performance, while the general User interactions database will handle data related to the overall quality of the user experience. Lastly, the Preferences and feature engagement database will be responsible for obtaining data related to insights we could get from the content within the application and interaction with specific features
