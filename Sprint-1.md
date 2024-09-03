@@ -6,4 +6,4 @@ aqui vamos a hacer cosas magicas 📦 📟
 | As a business owner I want to view a summary of loyalty stamps issued and the loyalty card discount redeemed so that I can easily monitor customer engagement. |
 | As a student I want to search for store nearby the campus and see their current promotions so I can use dicounts that interest me. |
 | As a professor I want to easily access and manage my digital loyalty cards so I can know when I am elegible for discounts. |
-| As a Uniandina community member I want to receive notifications when my favourite stores publish discounts. | 
+| As a Uniandina community member I want to receive notifications when my favourite stores publish discounts.| | 
