@@ -52,3 +52,6 @@ aqui vamos a hacer cosas magicas 📦 📟
 |**App Status And Context**     | A user is launching the app for the first time after a significant update.|
 |**Changes in the context**     | The user experencies a dealy during the app's startup process. |
 |**System Reaction**            | The app should display a progress indicator during startup  and provide informative messages about the loading process. It should also launch as quickly as possible by optimizing initialization to reduce wait times for the user.  |
+
+## Updated VD Map
+![VD map (1)](https://github.com/user-attachments/assets/4d43e523-29f3-4bf0-9e7a-60e5081e425d)
