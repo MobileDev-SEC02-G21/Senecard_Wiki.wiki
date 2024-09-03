@@ -14,7 +14,7 @@ aqui vamos a hacer cosas magicas 📦 📟
 | **Scenario Name**             | Low Memory Scenario                   |
 |-------------------------------|---------------------------------------|
 |**Quality Attributes Involved**| Performance, Resilience |
-|**App Status And Context**     |The app is running on a user's phone with multiple other apps open, and the device is low on memory.|
+|**App Status And Context**     | The app is running on a user's phone with multiple other apps open, and the device is low on memory.|
 |**Changes in the context**     | The user attempts to open the loyalty card feature to see their stamps. |
 |**System Reaction**            | The app should handle low memmory by freeing up non-essential resources so it can maintain resposiveness without crashing or significantly slowing down. |
 
@@ -28,26 +28,26 @@ aqui vamos a hacer cosas magicas 📦 📟
 | **Scenario Name**             | High data load scenario.              |
 |-------------------------------|---------------------------------------|
 |**Quality Attributes Involved**| Scalability, Performance |
-|**App Status And Context**     |The app is synchronizing a large amount of data, such as loyalty card updates and promotional offers, during peak usage hours.|
+|**App Status And Context**     | The app is synchronizing a large amount of data, such as loyalty card updates and promotional offers, during peak usage hours.|
 |**Changes in the context**     | A large amount of users upload their loyalty card activity at the same time, resulting on a heavy load on the server. |
 |**System Reaction**            | The app should implement efficent data batching and queuing mechanisms to manage high loads of data, and ensure that data synchronization is smooth without causing the server to overload or to have delays. |
 
-| **Scenario Name**             | Eventual Connectivity scenario        |
-|-------------------------------|---------------------------------------|
+| **Scenario Name**             | Eventual Connectivity scenario          |
+|-------------------------------|-----------------------------------------|
 |**Quality Attributes Involved**| Availability, Usablity, Resilience. |
-|**App Status And Context**     |Users are in locations with intermitent internet connectivity.|
-|**Changes in the context**     |The user attempts to view available discounts while the connections is unstable. |
+|**App Status And Context**     | Users are in locations with intermitent internet connectivity.|
+|**Changes in the context**     | The user attempts to view available discounts while the connections is unstable. |
 |**System Reaction**            | The app should cache recent data and allow the user to perform basic functions offline. Once connected again, the app should automatically sync data with the server.|
 
-| **Scenario Name**             |Security Scenario of User Authentication|
-|-------------------------------|---------------------------------------|
+| **Scenario Name**             |Security Scenario of User Authentication |
+|-------------------------------|-----------------------------------------|
 |**Quality Attributes Involved**| Security, Usability. |
 |**App Status And Context**     | A user is logging into the app from a public Wi-Fi network.|
 |**Changes in the context**     | The user enters their credentials to access their account. |
 |**System Reaction**            | The app should ensure secure communication over public networks by using HTTPS and additional encryption for sensitive data.  |
 
-| **Scenario Name**             |App startup delay|
-|-------------------------------|---------------------------------------|
+| **Scenario Name**             |App startup delay                       |
+|-------------------------------|----------------------------------------|
 |**Quality Attributes Involved**| Performance, usability |
 |**App Status And Context**     | A user is launching the app for the first time after a significant update.|
 |**Changes in the context**     | The user experencies a dealy during the app's startup process. |
