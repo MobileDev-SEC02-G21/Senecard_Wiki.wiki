@@ -1,5 +1,5 @@
 aqui vamos a hacer cosas magicas 📦 📟 
-# Functional scenarios
+## Functional scenarios
 |**Role**                    |**Scenario**                               |
 |----------------------------|-------------------------------------------|
 | Business Owner | As a business owner I want to create and publish promotions or dicounts on Senecard so that I can reach more people and attract more customers from the Uniandina community.|
@@ -9,7 +9,7 @@ aqui vamos a hacer cosas magicas 📦 📟
 | Professor | As a professor I want to easily access and manage my digital loyalty cards so I can know when I am elegible for discounts. |
 | Uniandina Community Member | As a Uniandina community member I want to receive notifications when my favourite stores publish discounts.|
 
-# Quality Scenarios
+## Quality Scenarios
 
 | **Scenario Name**             | Low Memory Scenario                   |
 |-------------------------------|---------------------------------------|
