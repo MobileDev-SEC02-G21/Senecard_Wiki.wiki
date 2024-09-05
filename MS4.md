@@ -18,12 +18,6 @@ The application seeks to provide a virtual space in which stores can publish the
 ## Analytics Persona
 ![image](https://github.com/user-attachments/assets/369c2ab4-7979-40df-ac5a-7143e6f6d28c)
 
-
-
-
-
-
-
 ## PAS Diagram
 
 
@@ -41,8 +35,6 @@ The application seeks to provide a virtual space in which stores can publish the
 | Lack of Immediate Feedback from Customers | Stores could wait for customers to provide feedback through traditional channels like suggestion boxes or infrequent surveys, which may delay the process of receiving and acting on feedback. | Senecard enables instant feedback and review options, allowing customers to provide immediate feedback, which store owners can use to make real-time improvements to their services. |
 | Limited awareness of the stores around campus by the university community. | Community members could walk around the entire area to see all the stores there. | *Senecard* will feature a map view of all associated stores around the university. Users can easily locate stores, see their specialties, and check out their promotions, making store discovery more efficient and comprehensive.|
 |Lack of centralized information about promotions and services from stores around Los Andes campus.| Members of the uniandina community could visit each store one by one, as well as each social network or web page to learn about the different promotions and services that they have. | *Senecard* provides a categorized listing of all nearby stores and their promotions y services, allowing users to browse by category (e.g., restaurants, bookstores, electronics) and discover new options, centralizing all information in one easy-to-access platform. |
-
-
 
 
 ## Context Canvas
