@@ -5,7 +5,7 @@
 
 ## Context Canvas
 
-[Link to Micro Sprint 4 - PAS Diagram](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS4#pas-diagram)
+[Link to Micro Sprint 4 - Context Canvas](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS4#context-canvas)
 
 ## Functional scenarios
 |**Role**                    |**Scenario**                               |
