@@ -134,6 +134,47 @@ The application seeks to provide a virtual space in which stores can publish the
 |**Changes in the context**     | The user experencies a dealy during the app's startup process. |
 |**System Reaction**            | The app should display a progress indicator during startup  and provide informative messages about the loading process. It should also launch as quickly as possible by optimizing initialization to reduce wait times for the user.  |
 
+| **Scenario Name**             | Battery Saver Mode Scenario           |
+|-------------------------------|---------------------------------------|
+|**Quality Attributes Involved**| Power Efficiency, Performance |
+|**App Status And Context**     | The app is being used on a phone in battery saver mode, which limits background activities and reduces power consumption. |
+|**Changes in the context**     | The user attempts to use location services to find nearby stores while the phone is in power-saving mode. |
+|**System Reaction**            | The app should optimize power usage by reducing non-essential background processes and only using location services when necessary, without draining the battery further. |
+
+| **Scenario Name**             | Store Owner Notification Scenario      |
+|-------------------------------|---------------------------------------|
+|**Quality Attributes Involved**| Performance, Usability |
+|**App Status And Context**     | A store owner has created a new promotion and wants to track its impact in real-time. |
+|**Changes in the context**     | The owner receives multiple customer interactions, such as loyalty stamp updates and discount redemptions, and expects instant notifications. |
+|**System Reaction**            | The app should send real-time notifications to store owners about customer interactions without delays, ensuring that the system remains responsive even during high activity periods. |
+
+| **Scenario Name**             | App Update Compatibility Scenario      |
+|-------------------------------|---------------------------------------|
+|**Quality Attributes Involved**| Maintainability, Usability |
+|**App Status And Context**     | The app has been updated to a new version, but users with older phone models still need access. |
+|**Changes in the context**     | The user tries to open the app on an older device running an outdated OS version. |
+|**System Reaction**            | The app should be backward compatible or provide a graceful degradation of features, ensuring basic functionality even on older devices. |
+
+| **Scenario Name**             | Night Mode Scenario                    |
+|-------------------------------|---------------------------------------|
+|**Quality Attributes Involved**| Accessibility, Usability |
+|**App Status And Context**     | The app is being used at night or in a dark environment, and the user prefers a dark-themed UI. |
+|**Changes in the context**     | The user opens the app and the screen brightness is uncomfortable for prolonged use in low-light conditions. |
+|**System Reaction**            | The app should automatically detect or allow manual switching to a night mode with dark themes, reducing eye strain in low-light environments. |
+
+| **Scenario Name**             | Multi-Language Support Scenario        |
+|-------------------------------|---------------------------------------|
+|**Quality Attributes Involved**| Usability, Accessibility |
+|**App Status And Context**     | A non-Spanish-speaking user tries to use the app to find promotions and manage loyalty cards. |
+|**Changes in the context**     | The user navigates through the app but struggles to understand the content, which is in Spanish. |
+|**System Reaction**            | The app should detect the user's device language settings and automatically display content in the appropriate language, supporting multiple languages for a diverse user base. |
+
+| **Scenario Name**             | Offline Stamp Redemption Scenario      |
+|-------------------------------|---------------------------------------|
+|**Quality Attributes Involved**| Availability, Resilience |
+|**App Status And Context**     | A store is located in an area with poor connectivity, but customers still want to redeem loyalty stamps. |
+|**Changes in the context**     | The user attempts to redeem a loyalty stamp when the internet connection is unavailable. |
+|**System Reaction**            | The app should support offline functionality for stamp redemption, storing the transaction locally and syncing it with the server when the connection is restored. |
 
 
 ## Business Model Canvas
