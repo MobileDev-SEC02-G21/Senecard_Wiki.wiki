@@ -67,9 +67,12 @@ The application seeks to provide a virtual space in which stores can publish the
 | BQ9 | 3 | Which core functionalities are not being used? | The metrics provided by this question allow us to recognize which features of the application are not used and eliminate or improve them to make them more attractive to users. |
 | BQ10 | 3 | Which approach is better for guiding users to the store: redirecting them to Google Maps, or developing an interactive map within the app or website? | This question is important because it allows us to compare which functionalities are easiest for users to understand and use |
 | BQ11 | 4 | What are the most and the least consulted stores in the app? | The information provided by this question is valuable for the businesses that are associated with the application; since the most frequented ones can be kept informed so that they can make decisions that make the most of the situation; and the less consulted stores can be more active within the application and make decisions that make the uniandina community more interested in their businesses. These two options deal with a monetary exchange for information. |
-| BQ12 | 4 | What is the average number of people who shop in the stores on each day of the week? |This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app.|
-| BQ13 | 5 | What is  the average app usage time? | The reason behind doing this question is to determine if the app is working correctly and if the user is satisfied with it.  This is a Type 5 question because it includes components of both Type 1 and Type 2 questions| |
-| BQ14 | 5 | What are the users' buying patterns? |The purpose of this business question is to determine if there is a trending type of product that can be showcased in multiple stores. The goal is to provide valuable information so these businesses can offer products that are currently in demand, thereby enhancing the app's importance for them| |
+| BQ12 | 4 | What is the average number of people who shop in the stores on each day of the week? |This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
+| BQ13 | 5 | What is  the average app usage time? | The reason behind doing this question is to determine if the app is working correctly and if the user is satisfied with it.  This is a Type 5 question because it includes components of both Type 1 and Type 2 questions |
+| BQ14 | 5 | What are the users' buying patterns? |The purpose of this business question is to determine if there is a trending type of product that can be showcased in multiple stores. The goal is to provide valuable information so these businesses can offer products that are currently in demand, thereby enhancing the app's importance for them | 
+
+## Updated VD Map
+![VD map (1)](https://github.com/user-attachments/assets/4d43e523-29f3-4bf0-9e7a-60e5081e425d)
 
 ## Functional scenarios
 |**Role**                    |**Scenario**                               |
@@ -125,8 +128,7 @@ The application seeks to provide a virtual space in which stores can publish the
 |**Changes in the context**     | The user experencies a dealy during the app's startup process. |
 |**System Reaction**            | The app should display a progress indicator during startup  and provide informative messages about the loading process. It should also launch as quickly as possible by optimizing initialization to reduce wait times for the user.  |
 
-## Updated VD Map
-![VD map (1)](https://github.com/user-attachments/assets/4d43e523-29f3-4bf0-9e7a-60e5081e425d)
+
 
 ## Business Model Canvas
 
