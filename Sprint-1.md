@@ -1,4 +1,8 @@
-aqui vamos a hacer cosas magicas 📦 📟 
+
+## PAS Structure
+
+[Link](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS4#pas-diagram)
+
 ## Functional scenarios
 |**Role**                    |**Scenario**                               |
 |----------------------------|-------------------------------------------|
