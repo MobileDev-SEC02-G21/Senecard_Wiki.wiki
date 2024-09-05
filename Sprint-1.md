@@ -73,6 +73,8 @@
 | BQ13 | 5 | What is  the average app usage time? | The reason behind doing this question is to determine if the app is working correctly and if the user is satisfied with it.  This is a Type 5 question because it includes components of both Type 1 and Type 2 questions| |
 | BQ14 | 5 | What are the users' buying patterns? |The purpose of this business question is to determine if there is a trending type of product that can be showcased in multiple stores. The goal is to provide valuable information so these businesses can offer products that are currently in demand, thereby enhancing the app's importance for them| |
 
+## Business Model Canvas
+
 ## Contributions
 
 * Jefferson Hernandez's contributions.
