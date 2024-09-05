@@ -33,6 +33,20 @@ The application seeks to provide a virtual space in which stores can publish the
 ## Context Canvas
 ![Context Canvas drawio (1)](https://github.com/user-attachments/assets/cffd6526-d7e1-4a8d-8d54-7bba30846c59)
 
+## Personas Artifacts
+
+**Business Owner**
+![image](https://github.com/user-attachments/assets/4b795f2e-558d-4060-856b-f32710fc79e0)
+
+**High income student**
+![EstudianteGomelo](https://github.com/user-attachments/assets/ee99535a-50d1-4834-b093-175c525526c8)
+
+**Business man that works at university**
+![Law Faculty Coordinator at the university](https://github.com/MobileDev-SEC02-G21/Wiki/blob/main/Diagrama%20sin%20t%C3%ADtulo.drawio.png)
+
+**Analytics Persona**
+![image](https://github.com/user-attachments/assets/369c2ab4-7979-40df-ac5a-7143e6f6d28c)
+
 ## Functional scenarios
 |**Role**                    |**Scenario**                               |
 |----------------------------|-------------------------------------------|
