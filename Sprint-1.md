@@ -49,6 +49,7 @@ The application seeks to provide a virtual space in which stores can publish the
 
 ## Empathy Maps
 
+**First Empathy Map**
 ![image](https://github.com/user-attachments/assets/549887bc-3379-4f91-9a5f-81597121ce22)
 
 ## Functional scenarios
