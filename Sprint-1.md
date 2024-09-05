@@ -47,6 +47,10 @@ The application seeks to provide a virtual space in which stores can publish the
 **Analytics Persona**
 ![image](https://github.com/user-attachments/assets/369c2ab4-7979-40df-ac5a-7143e6f6d28c)
 
+## Empathy Maps
+
+![image](https://github.com/user-attachments/assets/549887bc-3379-4f91-9a5f-81597121ce22)
+
 ## Functional scenarios
 |**Role**                    |**Scenario**                               |
 |----------------------------|-------------------------------------------|
