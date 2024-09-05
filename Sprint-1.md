@@ -1,3 +1,6 @@
+## Context Canvas
+![Context Canvas drawio (1)](https://github.com/user-attachments/assets/cffd6526-d7e1-4a8d-8d54-7bba30846c59)
+
 ## Functional scenarios
 |**Role**                    |**Scenario**                               |
 |----------------------------|-------------------------------------------|
