@@ -82,7 +82,13 @@ The application seeks to provide a virtual space in which stores can publish the
 | Business Owner | As a business owner I want to view a summary of loyalty stamps issued and the loyalty card discount redeemed so that I can easily monitor customer engagement. |
 | Student | As a student I want to search for store nearby the campus and see their current promotions so I can use dicounts that interest me. |
 | Professor | As a professor I want to easily access and manage my digital loyalty cards so I can know when I am elegible for discounts. |
-| Uniandina Community Member | As a Uniandina community member I want to receive notifications when my favourite stores publish discounts.|
+| Uniandes Community Member | As a Uniandina community member I want to receive notifications when my favourite stores publish discounts.|
+| Business Owner | As a business owner, I want to set up an expiration date for my discounts or promotions so that I can better manage time-limited offers.|
+| Uniandes Community Member | As a Uniandina community member, I want to access my loyalty stamp history so that I can keep track of my purchases and rewards. |
+| Professor | As a professor, I want to be able to share a store’s promotion with colleagues or students. |
+| Student | As a student, I want to receive a reminder notification when I am close to earning a discount through my loyalty card so that I can plan to make a purchase. |
+| Student | As a student, I want to filter restaurants by category (e.g., fast food, italian, mexican) so that I can quickly find restaurant that meet my needs. |
+| Student | As a student, I want to see user reviews and ratings for stores so that I can choose where to shop based on other people’s experiences. |
 
 ## Quality Scenarios
 
