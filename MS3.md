@@ -42,6 +42,8 @@ Initially, we proposed innovative and disruptive ideas, such as “buyer range�
 ## Empathy Maps
 
 Empathy Map Student that wants to save some money at lunch o breakfast every day (Alejandro Hernández):
+![image](https://github.com/user-attachments/assets/385dace7-a892-44a6-91de-32fc89a72a7a)
+
 [Link to the Mural](https://app.mural.co/t/vjorkspeize4696/m/vjorkspeize4696/1724384637350/69ce1e79ea1a29408d7be08ecf1f4f1337308c09?sender=u7d01b0c8598003426b4a5060)
 
 Empathy Map Student that needs to buy electronics components for a project (Juan Felipe Serrano): 
