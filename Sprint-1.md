@@ -177,7 +177,9 @@ The application seeks to provide a virtual space in which stores can publish the
 |**System Reaction**            | The app should support offline functionality for stamp redemption, storing the transaction locally and syncing it with the server when the connection is restored. |
 
 
-## Business Model Canvas
+## Business Model and Value Proposition
+
+The Senecard app will be monetized through a freemium model with paid options for local merchants. Businesses can register for free and obtain a basic presence on the app, but they will be offered premium plans to access additional features, such as prominent promotion of their offers and discounts, user interaction analytics, and advanced customization of their advertising space. Additionally, a transaction fee will be charged each time direct sales or discount redemptions are made through the app, generating revenue from both subscriptions and commercial activity.
 
 ## Contributions
 
