@@ -13,10 +13,25 @@ The solution we propose is called Senecard, it is a mobile application whose mai
 
 The application seeks to provide a virtual space in which stores can publish their advertising and/or special discounts and that these publications can be easily seen by members of the University community, so that they can learn about the commercial offerings nearby and take advantage of discounts published in this space. For each store will be given the option to manage a virtual loyalty card in which “stamps” are accumulated for each purchase, each person belonging to the uniandina community can access a special discount defined by each store to reach a certain amount of stamps on their virtual loyalty card. In order to acquire these stamps when making a purchase, the seller must scan a QR code or that each member of the community has on their virtual Senecard or give the customer an only one use code to redeem the loyalty stamp. Additionally, the application will support the location of the stores by adding their address in each publication they make and putting the stores in the stores-list than can be consulted by the community to know what stores are associated with the app and its benefits.
 
-## Business Model and Value Proposition
+## Business Model
 The Senecard app will be monetized through a freemium model with paid options for local merchants. Businesses can register for free and obtain a basic presence on the app, but they will be offered premium plans to access additional features, such as prominent promotion of their offers and discounts, user interaction analytics, and advanced customization of their advertising space. Additionally, a transaction fee will be charged each time direct sales or discount redemptions are made through the app, generating revenue from both subscriptions and commercial activity.
 
 ## Value Proposition
+
+**Senecard** is an innovative solution that connects the student community of Universidad de los Andes with local businesses through a virtual card that facilitates access to exclusive discounts and promotes customer loyalty. This platform aims to solve the visibility issue of stores and services around the campus while offering tangible benefits to both students and merchants.
+
+**For students:** Senecard provides a more accessible and convenient shopping experience, allowing students to discover new stores and take advantage of exclusive discounts on essential products and services. Additionally, students earn loyalty points with every purchase, which they can redeem for future rewards, maximizing the value of their spending in a tight economic context.
+
+**For merchants:** Senecard offers a unique opportunity to increase visibility and attract new customers. By allowing businesses to publish personalized discounts and promotions, this digital platform helps strengthen relationships with both current and potential customers. Merchants can access a broader audience, improve their sales flow, and build a loyal customer base that returns thanks to the exclusive benefits available only with the virtual card.
+
+**Key differentiators:**
+- Exclusive discounts available only to Senecard users.
+- Accumulation of loyalty points that students can redeem for additional benefits.
+- Easy-to-use digital platform with an integrated QR system for verifying discounts and accumulating points.
+- An accessible catalog of local businesses with clear information about products, prices, and locations.
+- Increased visibility for merchants, expanding the loyal customer base and boosting sales.
+
+**Key benefit:** Senecard makes it easier to access local products and services at more affordable prices, enhancing the students' shopping experience while strengthening the commercial ecosystem around the university, driving economic growth, and creating a more interconnected community.
 
 ## PAS Diagram
 
