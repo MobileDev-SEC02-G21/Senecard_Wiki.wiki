@@ -204,13 +204,6 @@ The Senecard app will be monetized through a freemium model with paid options fo
 |**System Reaction**            | The app should support offline functionality for stamp redemption, storing the transaction locally and syncing it with the server when the connection is restored. |
 
 
-
-## Contributions
-
-* Jefferson Hernandez's contributions.
-   * hola
-   * hola2
-
 ## Video of Reflection
 
 Link to Youtube Video:
