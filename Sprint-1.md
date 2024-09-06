@@ -72,6 +72,9 @@ The Senecard app will be monetized through a freemium model with paid options fo
 **First Empathy Map**
 ![image](https://github.com/user-attachments/assets/549887bc-3379-4f91-9a5f-81597121ce22)
 
+**Empathy Map Business owner near at the university who wants to integrate a loyalty system and thus retain more customers (Andres Guerrero):**
+![image](https://github.com/MobileDev-SEC02-G21/Wiki/blob/main/Untitled_2024-09-06_19-21-34.png)
+
 ## Business Questions
 
 | BQ Number | Type | Question | Explanation |
