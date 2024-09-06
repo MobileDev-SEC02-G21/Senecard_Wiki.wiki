@@ -13,6 +13,11 @@ The solution we propose is called Senecard, it is a mobile application whose mai
 
 The application seeks to provide a virtual space in which stores can publish their advertising and/or special discounts and that these publications can be easily seen by members of the University community, so that they can learn about the commercial offerings nearby and take advantage of discounts published in this space. For each store will be given the option to manage a virtual loyalty card in which “stamps” are accumulated for each purchase, each person belonging to the uniandina community can access a special discount defined by each store to reach a certain amount of stamps on their virtual loyalty card. In order to acquire these stamps when making a purchase, the seller must scan a QR code or that each member of the community has on their virtual Senecard or give the customer an only one use code to redeem the loyalty stamp. Additionally, the application will support the location of the stores by adding their address in each publication they make and putting the stores in the stores-list than can be consulted by the community to know what stores are associated with the app and its benefits.
 
+## Business Model and Value Proposition
+The Senecard app will be monetized through a freemium model with paid options for local merchants. Businesses can register for free and obtain a basic presence on the app, but they will be offered premium plans to access additional features, such as prominent promotion of their offers and discounts, user interaction analytics, and advanced customization of their advertising space. Additionally, a transaction fee will be charged each time direct sales or discount redemptions are made through the app, generating revenue from both subscriptions and commercial activity.
+
+## Value Proposition
+
 ## PAS Diagram
 
 | **Problem** | **Alternative** | **Solution** |                                                                                                                                                                                                                                                                                                                        
@@ -177,9 +182,6 @@ The application seeks to provide a virtual space in which stores can publish the
 |**System Reaction**            | The app should support offline functionality for stamp redemption, storing the transaction locally and syncing it with the server when the connection is restored. |
 
 
-## Business Model and Value Proposition
-
-The Senecard app will be monetized through a freemium model with paid options for local merchants. Businesses can register for free and obtain a basic presence on the app, but they will be offered premium plans to access additional features, such as prominent promotion of their offers and discounts, user interaction analytics, and advanced customization of their advertising space. Additionally, a transaction fee will be charged each time direct sales or discount redemptions are made through the app, generating revenue from both subscriptions and commercial activity.
 
 ## Contributions
 
