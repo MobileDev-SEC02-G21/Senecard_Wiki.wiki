@@ -207,3 +207,4 @@ The Senecard app will be monetized through a freemium model with paid options fo
 ## Video of Reflection
 
 Link to Youtube Video:
+https://youtu.be/OQzpsIS2ckM
