@@ -78,7 +78,7 @@ The Senecard app will be monetized through a freemium model with paid options fo
 [Link to the Mural](https://app.mural.co/t/andesuniversity6386/m/andesuniversity6386/1724459099717/406357545ce0d956be7ae302bf19920a4c8dc3a8?sender=ufd2a4277f9478cc5b1027246) 
 ![image](https://github.com/user-attachments/assets/0ab97939-149d-4a6c-a2fb-47aefa375175)
 
-**Empathy map of student looking for materials**
+**Empathy map of student looking for materials (Juan Felipe Serrano)**
 ![image](https://github.com/user-attachments/assets/ea48c8ea-438b-43f5-a58e-043e0de4bbd7)
 
 
