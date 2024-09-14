@@ -5,3 +5,5 @@ Here in this wiki you will find the deliverables for the Mobiles Development cou
 [MicroSprint 3 - Defining a solution](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS3)
 
 [MicroSprint 4 - Defining business analytics](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS4)
+
+[MicroSprint 6 - Defining UI/UX components](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS6)
