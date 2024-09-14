@@ -1,5 +1,20 @@
 ## Value Proposal
 
+**Senecard** is an innovative solution that connects the student community of Universidad de los Andes with local businesses through a virtual card that facilitates access to exclusive discounts and promotes customer loyalty. This platform aims to solve the visibility issue of stores and services around the campus while offering tangible benefits to both students and merchants.
+
+**For students:** Senecard provides a more accessible and convenient shopping experience, allowing students to discover new stores and take advantage of exclusive discounts on essential products and services. Additionally, students earn loyalty points with every purchase, which they can redeem for future rewards, maximizing the value of their spending in a tight economic context.
+
+**For merchants:** Senecard offers a unique opportunity to increase visibility and attract new customers. By allowing businesses to publish personalized discounts and promotions, this digital platform helps strengthen relationships with both current and potential customers. Merchants can access a broader audience, improve their sales flow, and build a loyal customer base that returns thanks to the exclusive benefits available only with the virtual card.
+
+**Key differentiators:**
+- Exclusive discounts available only to Senecard users.
+- Accumulation of loyalty points that students can redeem for additional benefits.
+- Easy-to-use digital platform with an integrated QR system for verifying discounts and accumulating points.
+- An accessible catalog of local businesses with clear information about products, prices, and locations.
+- Increased visibility for merchants, expanding the loyal customer base and boosting sales.
+
+**Key benefit:** Senecard makes it easier to access local products and services at more affordable prices, enhancing the students' shopping experience while strengthening the commercial ecosystem around the university, driving economic growth, and creating a more interconnected community.
+
 ## Colour Palette
 
 We chose the following color palette because the warm orange (FFBD69) adds energy and attracts attention, making it perfect for highlighting key features like discounts or loyalty points. The neutral gray (98A8B8) creates a professional and balanced look, adding a sense of trustworthiness, while the light background (F0F5FA) offers a clean, modern feel that enhances readability and user experience. Together, they create a harmonious palette that appeals to both business owners and the university community.
