@@ -35,4 +35,4 @@ These icons are minimalistic and straightforward, ensuring easy recognition and 
 
 ## UI Prototype
 
-Figma Prototype
+[Figma Prototype](https://www.figma.com/design/2eUdNFYxryrylYEBNEd5em/senecard-2.0-figma?node-id=0-1&t=u4plfqdba3OpHM5g-1)
