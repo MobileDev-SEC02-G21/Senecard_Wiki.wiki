@@ -8,4 +8,8 @@ We chose the following color palette because the warm orange (FFBD69) adds energ
 
 ## Fonts
 
+Whe chose the following fonts because the Sen typeface is bold and modern, making it highly legible and perfect for an app like Senecard, which needs clarity in both headings and body text. Its clean lines and varied weights (ExtraBold, Bold, and Regular) provide flexibility, ensuring visual hierarchy and a seamless user experience. Additionally, the rounded forms of the typeface give it an approachable and friendly feel, which will resonate well with the Uniandina community.
+
+![image](https://github.com/user-attachments/assets/d43da213-6506-4aa6-b7a4-859699b03a44)
+
 
