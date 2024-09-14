@@ -18,3 +18,6 @@ These icons are minimalistic and straightforward, ensuring easy recognition and 
 
 ![image](https://github.com/user-attachments/assets/495c8a16-dd6f-4c5e-b8a5-955b434f63bb)
 
+## UI Prototype
+
+Figma Prototype
