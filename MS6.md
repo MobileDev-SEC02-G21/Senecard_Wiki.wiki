@@ -14,4 +14,7 @@ Whe chose the following fonts because the Sen typeface is bold and modern, makin
 
 ## Icons and Images
 
+These icons are minimalistic and straightforward, ensuring easy recognition and usability for your app's users. The use of the orange color aligns with the energetic tone set by your color palette, helping key actions stand out and guiding users intuitively through the interface. Additionally, the consistency in style and line thickness across all icons enhances the overall visual coherence, contributing to a polished and professional user experience.
+
+![image](https://github.com/user-attachments/assets/495c8a16-dd6f-4c5e-b8a5-955b434f63bb)
 
