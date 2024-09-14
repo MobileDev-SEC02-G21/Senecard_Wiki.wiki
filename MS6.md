@@ -12,5 +12,6 @@ Whe chose the following fonts because the Sen typeface is bold and modern, makin
 
 ![image](https://github.com/user-attachments/assets/ec8b42cc-3ae1-443c-a0cc-d8cc43dcfe98)
 
+## Icons and Images
 
 
