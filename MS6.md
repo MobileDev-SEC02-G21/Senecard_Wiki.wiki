@@ -1,1 +1,3 @@
-new apge
+## Value Proposal
+
+## Colour Palette
