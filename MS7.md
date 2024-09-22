@@ -62,4 +62,7 @@ These icons are minimalistic and straightforward, ensuring easy recognition and 
 
 ## UI Prototype
 
-[Figma Prototype](https://www.figma.com/proto/2eUdNFYxryrylYEBNEd5em/senecard-2.0-figma?node-id=154-23&node-type=canvas&t=JqcUNyAVDtY8z1Kb-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=154%3A23&show-proto-sidebar=1)
+
+[Figma ](https://www.figma.com/design/2eUdNFYxryrylYEBNEd5em/senecard-2.0-figma?node-id=0-1&t=iBBYSNYFOv7Z9LpW-1)
+
+[Navigation](https://www.figma.com/proto/2eUdNFYxryrylYEBNEd5em/senecard-2.0-figma?node-id=154-23&node-type=canvas&t=JqcUNyAVDtY8z1Kb-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=154%3A23&show-proto-sidebar=1)
