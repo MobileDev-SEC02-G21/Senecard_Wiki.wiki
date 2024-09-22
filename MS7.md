@@ -1,19 +1,46 @@
-## Value Proposal
+## Value Proposition
 
-**Senecard** is an innovative solution that connects the student community of Universidad de los Andes with local businesses through a virtual card that facilitates access to exclusive discounts and promotes customer loyalty. This platform aims to solve the visibility issue of stores and services around the campus while offering tangible benefits to both students and merchants.
+**Senecard** is an innovative solution that connects the student community of Universidad de los Andes with local businesses through a virtual card that provides access to exclusive discounts and promotes customer loyalty. This platform aims to solve the visibility issue of stores and services around the campus, offering tangible benefits to both students and merchants.
 
-**For students:** Senecard provides a more accessible and convenient shopping experience, allowing students to discover new stores and take advantage of exclusive discounts on essential products and services. Additionally, students earn loyalty points with every purchase, which they can redeem for future rewards, maximizing the value of their spending in a tight economic context.
+**For students:** Senecard offers a more accessible and convenient shopping experience, allowing students to discover new stores and take advantage of exclusive discounts on essential products and services. Additionally, students accumulate loyalty points with each purchase, which they can redeem for future rewards, maximizing the value of their spending in a tight economic context.
 
-**For merchants:** Senecard offers a unique opportunity to increase visibility and attract new customers. By allowing businesses to publish personalized discounts and promotions, this digital platform helps strengthen relationships with both current and potential customers. Merchants can access a broader audience, improve their sales flow, and build a loyal customer base that returns thanks to the exclusive benefits available only with the virtual card.
+**For merchants:** Senecard provides a unique opportunity to increase visibility and attract new customers. By enabling businesses to publish personalized discounts and promotions, this digital platform helps strengthen relationships with both current and potential customers. Merchants can access a broader audience, improve their sales flow, and build a loyal customer base that returns thanks to the exclusive benefits available only with the virtual card.
 
-**Key differentiators:**
-- Exclusive discounts available only to Senecard users.
-- Accumulation of loyalty points that students can redeem for additional benefits.
-- Easy-to-use digital platform with an integrated QR system for verifying discounts and accumulating points.
-- An accessible catalog of local businesses with clear information about products, prices, and locations.
-- Increased visibility for merchants, expanding the loyal customer base and boosting sales.
+### How do the Smart Features Generate Value?
 
-**Key benefit:** Senecard makes it easier to access local products and services at more affordable prices, enhancing the students' shopping experience while strengthening the commercial ecosystem around the university, driving economic growth, and creating a more interconnected community.
+- **Dynamic Discounts:**  
+  Senecard can assist merchants in setting dynamic discounts based on real-time data, such as stock levels, demand fluctuations, and buying patterns. These dynamic discounts can optimize sales and ensure better inventory management.
+
+- **Customer Engagement Analytics:**  
+  Senecard provides merchants with detailed analytics about customer behavior and engagement, helping them refine their marketing strategies and offerings to better cater to the student segment.
+
+### How do CAS (Complex Adaptive Systems) Features Generate Value?
+
+**Adaptability and Scalability:**
+- **System Flexibility:**  
+  The Senecard platform is designed to adapt to the changing preferences and behaviors of students and local businesses. By continuously learning from interactions within the ecosystem, Senecard can evolve its features and offerings, ensuring sustained relevance and utility.
+
+**Decentralized Decision-making:**
+- **Merchant Autonomy:**  
+  Local businesses have the autonomy to design and publish their own discounts and promotions. This decentralized approach allows each business to tailor their offers to their specific customer base and operational needs, fostering a more responsive and dynamic commercial environment.
+
+**Emergent Behavior:**
+- **Collaborative Growth:**  
+  As more students and merchants join Senecard, emergent patterns of loyalty and engagement will naturally evolve. This community-driven growth boosts not only individual business revenue but also the overall economic health of the local ecosystem around the university.
+
+**Feedback Loops:**
+- **Continuous Improvement:**  
+  Feedback loops are integral to CAS, and Senecard leverages this through constant feedback collection from both students and merchants. This feedback is analyzed and used to make iterative improvements to the platform, continually enhancing user experience and satisfaction.
+
+### Key Differentiators:
+- **Exclusive discounts** available only to Senecard users.
+- **Accumulation of loyalty points** that students can redeem for additional benefits.
+- **Easy-to-use digital platform** with an integrated QR system for verifying discounts and accumulating points.
+- An **accessible catalog of local businesses** with clear information about products, prices, and locations.
+- **Increased visibility** for merchants, expanding the loyal customer base and boosting sales.
+
+### Key Benefit:
+Senecard makes it easier to access local products and services at more affordable prices, enhancing the students' shopping experience while strengthening the commercial ecosystem around the university. By incorporating smart features and CAS characteristics, Senecard drives economic growth, facilitates continuous adaptation, and fosters a more interconnected and resilient community.
 
 ## Colour Palette
 
