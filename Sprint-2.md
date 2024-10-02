@@ -5,3 +5,5 @@
 ## Architectural Design
 
 ## List of Implemented Features
+
+## Ethical Video
