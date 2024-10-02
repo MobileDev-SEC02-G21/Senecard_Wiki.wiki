@@ -10,6 +10,8 @@ Here in this wiki you will find the deliverables for the Mobiles Development cou
 
 [MicroSprint 6 - Defining UI/UX components](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS6)
 
+[MicroSprint 7 - Defining UI/UX components Version 2](https://github.com/MobileDev-SEC02-G21/Wiki/wiki/MS7)
+
 ### Sprints
 
 [Sprint 1](https://github.com/MobileDev-SEC02-G21/Senecard_Wiki/wiki/Sprint-1)
