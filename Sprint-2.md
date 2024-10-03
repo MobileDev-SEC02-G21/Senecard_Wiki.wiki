@@ -111,7 +111,8 @@ In our project, we can implement the Adapter pattern to create an abstraction la
 For example, we could create an interface like `DatabaseService` that defines common methods like `getUserById` or `savePurchase`. The `FirebaseAdapter` would implement this interface, encapsulating the logic for interacting with Firebase, such as handling Firestore queries and authentication. This way, the repositories (e.g., `RepositoryUser`, `RepositoryStore`) would interact with `DatabaseService` instead of Firebase directly, making the code more modular and adaptable to future changes, such as switching to another database service without affecting the entire system.
 
 
-Architecture Diagram:
+**Architecture Diagram**
+
 ![Movile Arquitecture Sprint2 drawio (1)](https://github.com/user-attachments/assets/2941f4b7-8f61-42d2-9af3-12f6e79048fb)
 
 
