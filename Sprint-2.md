@@ -3,6 +3,8 @@
 |:---------:|:----:|----------|-------------|
 | BQ1 | 2 | What is the average QR code access time? | It's important that users have access to the QR festure of the application quickly enough or else they will become annoyed by it. |
 | BQ11 | 4 | What are the most and the least consulted stores in the app? | The information provided by this question is valuable for the businesses that are associated with the application. |
+| BQ?? | 4 | What is the distribution of clicked advertisements and which are the most clicked? |  |
+
 
 ## Analytics Pipeline
 Kotlin team analytics pipeline notebook:(Question 1: Juan Serrano, Question 2: Andres Garcia, Question 3: Jefferson Hernandez)
