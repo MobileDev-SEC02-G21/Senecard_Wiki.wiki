@@ -20,6 +20,33 @@ The Model represents the data layer of the application. This layer is responsibl
 
 In our case, we use differents Repositorys could fetch store data from a Firebase Firestore database.
 
+**View**
+
+The View represents the UI (User Interface) part of the architecture. It’s responsible for displaying the data and responding to user inputs.
+
+Responsibilities:
+
+* Subscribes to changes in the ViewModel (through LiveData, for example).
+* Displays the data to the user (in TextViews, RecyclerViews, etc.).
+* Sends user actions (like button clicks) to the ViewModel for processing.
+
+![image](https://github.com/user-attachments/assets/99872bb6-5110-4235-a51a-828c5c83432b)
+
+In out case, for each view we have one Activity that represents the View with a .xml file. and each activity have one viewModel that use to make de logic presentation.
+
+**ViewModel**
+
+The ViewModel acts as a mediator between the View and the Model. It holds the logic to prepare and transform the data for the View and responds to UI events, but it does not directly reference the View (promoting separation of concerns).
+
+Responsibilities:
+
+* Exposes data to the View via LiveData or StateFlow, which automatically updates the UI when the data changes.
+* Handles user interactions by processing UI events and passing them to the Model when necessary.
+* Contains the logic of how to fetch or update the data but doesn’t contain UI logic.
+* Maintains UI-related data even during configuration changes like screen rotations.
+
+As I mentioned before each activity have their ViewModel class.
+
 
 **Pattern Singleton**
 
