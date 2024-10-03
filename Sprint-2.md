@@ -35,5 +35,13 @@ The way the folders are arranged gives the team a most organized way to separate
 The architecture can be seen better in this diagram:
 
 ## List of Implemented Features
+| **Functionality**                                           | **Description**                                                                                                    |
+|-------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| a.1 Functionality that uses at least one sensor in the phone | A feature that leverages the phone’s sensor (e.g., GPS, camera, etc.) to enhance user interaction.                  |
+| b.1 Functionality that answers type 2 questions              | A feature designed to answer Type 2 business questions, focusing on direct user experience improvements.            |
+| c.1 Functionality that is context-aware                      | A feature that adapts based on the user’s context, such as location or time, to provide relevant information.       |
+| d.1 Functionality considered a smart feature                 | A smart feature that offers predictive or adaptive behaviors, making user experience more seamless or intuitive.     |
+| e.1 Functionality that allows user authentication            | A feature that securely authenticates users, allowing them to log in or access personal features.                   |
+| f.1 Functionality that uses external services                | A feature that interacts with external services, such as accessing APIs, cloud services, or back-end connections.    |
 
 ## Ethical Video
