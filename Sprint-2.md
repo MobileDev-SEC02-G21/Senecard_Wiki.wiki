@@ -9,8 +9,12 @@
 | BQ6 | 4 | Which are the stores have the best ranking in the app and which is the distribution of the store ranking | To identify the stores with the best ranking in the app and their distribution, we will analyze user ratings and reviews. This will help us determine the top-performing stores based on customer satisfaction and loyalty. Understanding the ranking distribution will reveal how many stores fall into different performance categories, guiding marketing strategies and supporting improvements for lower-ranked stores. |
 
 ## Analytics Pipeline
-Kotlin team analytics pipeline notebook:(Question 1: Juan Serrano, Question 2: Andres Garcia, Question 3: Jefferson Hernandez)
+Analytics pipeline notebook:(Question 1: Juan Serrano, Question 2: Andres Garcia, Question 3: Jefferson Hernandez)
 https://github.com/MobileDev-SEC02-G21/Senecard_Analytics/blob/main/Analytics_Senecard/Analytics_Senecard/Analytics_Senecard.ipynb
+
+![pipelineDiagram](https://github.com/user-attachments/assets/4de62129-b7b8-461b-b0b5-35e9e2e26778)
+
+This analytics pipeline aims to connect to a Firebase Firestore database and analyze data related to the advertisements of the Senecard app. The process begins by installing and configuring the Firebase connection using the firebase-admin library. Then, the application is authenticated using a credentials file (key.json), and the Firestore client is initialized to interact with the database. Once connected, a query is made to obtain the distribution of clicks on the advertisements, identifying which ads received the most clicks. Finally, the retrieved data is processed for visualization, providing better insight into the performance of the ads in terms of user interactions.
 
 ## Architectural Design Kotlin Team
 
