@@ -6,6 +6,8 @@
 | BQ3 | 4 | What is the distribution of clicked advertisements and which are the most clicked? |  |
 | BQ4 | 3 | Which core functionalities are not being used? | The metrics provided by this question allow us to recognize which features of the application are not used and eliminate or improve them to make them more attractive to users. |
 | BQ?? | 4 | What is the distribution of clicked advertisements and which are the most clicked? |This question focuses on analyzing user interaction with advertisements in the app, particularly how often they are clicked. The distribution of clicks across different ads will help businesses understand which ads are performing better in terms of user engagement.   |
+| BQ5 | 1 | Which are the schedules of opening and closing of the stores of the app
+ |Preguntas que buscan datos descriptivos o información básica. En este caso, se trata de obtener información sobre los horarios de operación, lo cual es fundamental para entender el funcionamiento del negocio y cómo se relaciona con los usuarios de la aplicación.   |
 
 ## Analytics Pipeline
 Kotlin team analytics pipeline notebook:(Question 1: Juan Serrano, Question 2: Andres Garcia, Question 3: Jefferson Hernandez)
