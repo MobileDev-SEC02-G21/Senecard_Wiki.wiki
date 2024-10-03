@@ -61,8 +61,15 @@ In the context of our apps the each entity have a repository class, the Reposito
 
 **Pattern DTO**
 
+In our project, we have implemented the DTO (Data Transfer Object) pattern to streamline the interaction between the different layers of the application, specifically between the backend services and the user interface. Let me explain how it works in our app and why we chose this approach.
 
+Our app handles various entities such as Advertisement, Store, and User, each of which holds important information stored in Firebase. While these entities are rich in detail and include all the necessary data to fully represent an object in the system, exposing this entire structure to the user interface or external clients is neither efficient nor secure.
 
+For example, an Advertisement entity in our app might contain references to other entities like Store, with additional business logic that we don't want to expose directly. Sending these entities as-is to the UI would lead to several issues, such as:
+
+* Security risks: Exposing sensitive or unnecessary data.
+* Performance overhead: Transferring more data than required, leading to higher network and resource consumption.
+* Tight coupling: Directly exposing domain models to the UI would make it harder to change the system over time.
 
 ## Architectural Design Flutter Team
 
