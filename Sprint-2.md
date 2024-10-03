@@ -103,6 +103,11 @@ For example, an Advertisement entity in our app might contain references to othe
 * Performance overhead: Transferring more data than required, leading to higher network and resource consumption.
 * Tight coupling: Directly exposing domain models to the UI would make it harder to change the system over time.
 
+**Adapter Pattern**
+
+In our project, we can implement the Adapter pattern to create an abstraction layer between Firebase and the rest of the application. The goal of this pattern is to convert Firebase's specific APIs and data formats into a general interface that can be easily consumed by our repositories and view models without worrying about Firebase-specific details.
+
+For example, we could create an interface like `DatabaseService` that defines common methods like `getUserById` or `savePurchase`. The `FirebaseAdapter` would implement this interface, encapsulating the logic for interacting with Firebase, such as handling Firestore queries and authentication. This way, the repositories (e.g., `RepositoryUser`, `RepositoryStore`) would interact with `DatabaseService` instead of Firebase directly, making the code more modular and adaptable to future changes, such as switching to another database service without affecting the entire system.
 Architecture Diagram:
 ![Movile Arquitecture Sprint2 drawio (1)](https://github.com/user-attachments/assets/2941f4b7-8f61-42d2-9af3-12f6e79048fb)
 
