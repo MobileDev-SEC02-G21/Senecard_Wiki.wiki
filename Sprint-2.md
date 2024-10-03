@@ -5,7 +5,7 @@
 | BQ2 | 4 | What are the most and the least consulted stores in the app? | The information provided by this question is valuable for the businesses that are associated with the application. |
 | BQ3 | 4 | What is the distribution of clicked advertisements and which are the most clicked? |  |
 | BQ4 | 3 | Which core functionalities are not being used? | The metrics provided by this question allow us to recognize which features of the application are not used and eliminate or improve them to make them more attractive to users. |
-
+| BQ?? | 4 | What is the distribution of clicked advertisements and which are the most clicked? |This question focuses on analyzing user interaction with advertisements in the app, particularly how often they are clicked. The distribution of clicks across different ads will help businesses understand which ads are performing better in terms of user engagement.   |
 
 ## Analytics Pipeline
 Kotlin team analytics pipeline notebook:(Question 1: Juan Serrano, Question 2: Andres Garcia, Question 3: Jefferson Hernandez)
