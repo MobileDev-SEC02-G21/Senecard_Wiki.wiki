@@ -43,6 +43,14 @@ In the context of Firebase services, using the Singleton pattern is a good idea 
 
 **Pattern Observer**
 
+The Observer pattern is a key part of the MVVM (Model-View-ViewModel) architecture, particularly in the interaction between the View and ViewModel layers. This pattern ensures that changes in the state of the ViewModel are automatically reflected in the View, making it ideal for implementing dynamic and responsive user interfaces.
+
+The Observer pattern is a behavioral design pattern in which an object (called the subject) maintains a list of observers (or listeners) that are automatically notified of any state changes in the subject. The goal is to enable a one-to-many dependency between objects so that when the subject changes, all observers are updated without the need for explicit method calls.
+
+In the context of MVVM:
+
+* The ViewModel is the subject that holds the data and business logic.
+* The View is the observer that reacts to changes in the ViewModel.
 
 
 ## Architectural Design Flutter Team
