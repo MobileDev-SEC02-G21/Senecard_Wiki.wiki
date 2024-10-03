@@ -1,7 +1,7 @@
 ## Business Questions to Implemented
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
-| BQ1 | 2 | What is the average QR code access time? | It's important that users have access to the QR feature of the application quickly enough or else they will become annoyed by it.|
+| BQ1 | 2 | What is the average QR code access time? | It's important that users have access to the QR feature of the application quickly enough or else they will become annoyed by it. Jefferson Hernandez|
 | BQ2 | 4 | What are the most and the least consulted stores in the app? | The information provided by this question is valuable for the businesses that are associated with the application. Alejandro Hernández|
 | BQ13 | 5 | What is  the average app usage time? | The reason behind doing this question is to determine if the app is working correctly and if the user is satisfied with it.  This is a Type 5 question because it includes components of both Type 1 and Type 2 questions AG|
 | BQ?? | 4 | What is the distribution of the clicked advertisements and which are the most clicked? |This question focuses on analyzing user interaction with advertisements in the app, particularly how often they are clicked. The distribution of clicks across different ads will help businesses understand which ads are performing better in terms of user engagement. Note: This is a new business question we formulated to tackle a new indetified need. Juan Serrano|
