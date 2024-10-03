@@ -3,6 +3,7 @@
 |:---------:|:----:|----------|-------------|
 | BQ1 | 2 | What is the average QR code access time? | It's important that users have access to the QR festure of the application quickly enough or else they will become annoyed by it. |
 ## Analytics Pipeline
+https://github.com/MobileDev-SEC02-G21/Senecard_Analytics/blob/main/Analytics_Senecard/Analytics_Senecard/Analytics_Senecard.ipynb
 
 ## Architectural Design Kotlin Team
 
