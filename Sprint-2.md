@@ -34,6 +34,10 @@ The way the folders are arranged gives the team a most organized way to separate
 
 The architecture can be seen better in this diagram:
 
+
+![Architecture diagram](https://github.com/user-attachments/assets/69589462-0a15-4a47-bf4d-8088c128650a)
+
+
 ## List of Implemented Features
 | **Functionality**                                           | **Description**                                                                                                    |
 |-------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
