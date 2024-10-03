@@ -41,6 +41,8 @@ In the context of Firebase services, using the Singleton pattern is a good idea 
 
 * Ease of Use: The Singleton pattern simplifies the process of accessing Firebase services by providing a single, global point of access (FirebaseClient.instance).
 
+**Pattern Observer**
+
 
 
 ## Architectural Design Flutter Team
