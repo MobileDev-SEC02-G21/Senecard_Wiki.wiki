@@ -48,6 +48,11 @@ Responsibilities:
 As I mentioned before each activity have their ViewModel class.
 
 
+***
+
+
+**The patterns that we use:**
+
 **Pattern Singleton**
 
 The Singleton pattern is a design pattern that ensures a class has only one instance throughout the lifetime of the application and provides a global point of access to this instance. It's commonly used in cases where exactly one instance of a class is needed to coordinate actions or manage resources.
