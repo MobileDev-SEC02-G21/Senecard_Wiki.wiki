@@ -71,6 +71,10 @@ For example, an Advertisement entity in our app might contain references to othe
 * Performance overhead: Transferring more data than required, leading to higher network and resource consumption.
 * Tight coupling: Directly exposing domain models to the UI would make it harder to change the system over time.
 
+Architecture Diagram:
+![Movile Arquitecture Sprint2 drawio (1)](https://github.com/user-attachments/assets/2941f4b7-8f61-42d2-9af3-12f6e79048fb)
+
+
 ## Architectural Design Flutter Team
 
 The flutter team implemented the MVVM architectural pattern. The main purpose of using this pattern is to allow the team to make changes on business logic, database connection and interaction without having to makes changes (or at least not big changes) on the app views.
