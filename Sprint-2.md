@@ -33,6 +33,13 @@ In the proyecto, FirebaseClient is implemented using the Singleton pattern. In t
 
 * Whenever we need to access Firebase services, we can do so via FirebaseClient.instance, and the same instance will be used globally throughout the app.
 
+In the context of Firebase services, using the Singleton pattern is a good idea because:
+
+* Single Point of Access: You want to ensure that there is only one instance of Firebase services being used across the application, avoiding unnecessary resource consumption and improving performance.
+
+* Consistency: By having a single instance of FirebaseAuth, FirebaseFirestore, and FirebaseStorage, you ensure that all parts of the app are using the same Firebase services, which avoids potential issues with multiple connections or inconsistent states.
+
+* Ease of Use: The Singleton pattern simplifies the process of accessing Firebase services by providing a single, global point of access (FirebaseClient.instance).
 
 
 
