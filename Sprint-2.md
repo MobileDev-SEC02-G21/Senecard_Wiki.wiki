@@ -20,7 +20,24 @@ The Model represents the data layer of the application. This layer is responsibl
 
 In our case, we use differents Repositorys could fetch store data from a Firebase Firestore database.
 
+
+**Pattern Singleton**
+
+The Singleton pattern is a design pattern that ensures a class has only one instance throughout the lifetime of the application and provides a global point of access to this instance. It's commonly used in cases where exactly one instance of a class is needed to coordinate actions or manage resources.
+
+In the proyecto, FirebaseClient is implemented using the Singleton pattern. In the FirebaseClient class:
+
+* The class provides access to Firebase services (FirebaseAuth, FirebaseFirestore, and FirebaseStorage) through its auth, firestore, and storage properties.
+
+* Since the class follows the Singleton pattern, only one instance of FirebaseClient exists during the entire app's lifecycle.
+
+* Whenever we need to access Firebase services, we can do so via FirebaseClient.instance, and the same instance will be used globally throughout the app.
+
+
+
+
 ## Architectural Design Flutter Team
+
 The flutter team implemented the MVVM architectural pattern. The main purpose of using this pattern is to allow the team to make changes on business logic, database connection and interaction without having to makes changes (or at least not big changes) on the app views.
 
 The folder organization ended up like this:
