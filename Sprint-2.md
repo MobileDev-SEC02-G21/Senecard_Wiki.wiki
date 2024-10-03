@@ -182,3 +182,5 @@ The architecture can be seen better in this diagram:
 | f.1 Functionality that uses external services                | To enhance communication with the users of our application, we will implement Firebase Cloud Messaging (FCM). This tool will allow us to send push notifications efficiently and effectively, ensuring that our users receive important updates, promotional messages, and reminders directly on their devices. FCM facilitates real-time message delivery, improving user interaction and engagement with our platform.  |To enhance communication with the users of our application, we will implement Firebase Cloud Messaging (FCM). This tool will allow us to send push notifications efficiently and effectively, ensuring that our users receive important updates, promotional messages, and reminders directly on their devices. FCM facilitates real-time message delivery, improving user interaction and engagement with our platform.
 
 ## Ethical Video
+
+[video Ethics ](https://www.youtube.com/watch?v=gwVatBJ5zEw&t=59s&ab_channel=Andr%C3%A9sGuerrero)
