@@ -23,7 +23,11 @@ In our case, we use differents Repositorys could fetch store data from a Firebas
 The flutter team implemented the MVVM architectural pattern. The main purpose of using this pattern is to allow the team to make changes on business logic, database connection and interaction without having to makes changes (or at least not big changes) on the app views.
 
 The folder organization ended up like this:
+
+
 ![image](https://github.com/user-attachments/assets/8c7eeee3-878c-4715-ba15-6a4c95661a8c)
+
+
 
 The way the folders are arranged gives the team a most organized way to separate the different components and their responsibilities. Inside the "models" folder we have the components that define data classes directly related to the database, and where the data is transformed if needed. Also, in the "services" folder we are using a singleton to compact all the CRUD actions (get, put, update, delete) to interact with the database and its collections. Next, the "view_models" folder is where the data that is coming from the database is passed to the views. Finally, in the "views" folder is where we have all the components related to the UI/UX. 
 
