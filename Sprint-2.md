@@ -39,8 +39,8 @@ The architecture can be seen better in this diagram:
 
 
 ## List of Implemented Features
-| **Functionality**                                           | **Description**                                                                                                    |
-|-------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| **Functionality**                                           | **Description Kotlin**                                                                                                    |**Description Flutter**                                                                                                    |
+|-------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
 | a.1 Functionality that uses at least one sensor in the phone | Kotlin: We decide to use the phone camera as the sensor and implemented it in the QR scanner functionality   |
 | b.1 Functionality that answers type 2 questions              | Kotlin: We developed the Business Question related to average time required to scan a QR  code and implemented it with the success and failure result screens of the QR scanner code |
 | c.1 Functionality that is context-aware                      |  |
