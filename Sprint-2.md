@@ -2,8 +2,9 @@
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
 | BQ1 | 2 | What is the average QR code access time? | It's important that users have access to the QR festure of the application quickly enough or else they will become annoyed by it. |
-| BQ11 | 4 | What are the most and the least consulted stores in the app? | The information provided by this question is valuable for the businesses that are associated with the application. |
-| BQ?? | 4 | What is the distribution of clicked advertisements and which are the most clicked? |  |
+| BQ2 | 4 | What are the most and the least consulted stores in the app? | The information provided by this question is valuable for the businesses that are associated with the application. |
+| BQ3 | 4 | What is the distribution of clicked advertisements and which are the most clicked? |  |
+| BQ4 | 3 | Which core functionalities are not being used? | The metrics provided by this question allow us to recognize which features of the application are not used and eliminate or improve them to make them more attractive to users. |
 
 
 ## Analytics Pipeline
