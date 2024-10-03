@@ -137,7 +137,26 @@ The folder organization ended up like this:
 
 The way the folders are arranged gives the team a most organized way to separate the different components and their responsibilities. Inside the "models" folder we have the components that define data classes directly related to the database, and where the data is transformed if needed. Also, in the "services" folder we are using a singleton to compact all the CRUD actions (get, put, update, delete) to interact with the database and its collections. Next, the "view_models" folder is where the data that is coming from the database is passed to the views. Finally, in the "views" folder is where we have all the components related to the UI/UX. 
 
-The ViewModel also follows the Observer pattern, so it is informed of every change in the fetch data so it can pass the most up-to-date data to the View.
+The ViewModel also follows the Observer pattern, so it is informed of every change in the fetch data so it can pass the most up-to-date data to the View. Also, the model files follows the repository pattern.
+
+
+**Pattern Observer**
+
+The Observer pattern is a key part of the MVVM (Model-View-ViewModel) architecture, particularly in the interaction between the View and ViewModel layers. This pattern ensures that changes in the state of the ViewModel are automatically reflected in the View, making it ideal for implementing dynamic and responsive user interfaces.
+
+The Observer pattern is a behavioral design pattern in which an object (called the subject) maintains a list of observers (or listeners) that are automatically notified of any state changes in the subject. The goal is to enable a one-to-many dependency between objects so that when the subject changes, all observers are updated without the need for explicit method calls.
+
+In the context of MVVM:
+
+* The ViewModel is the subject that holds the data and business logic.
+* The View is the observer that reacts to changes in the ViewModel.
+
+
+**Pattern Repository**
+
+The Repository pattern is a design pattern that mediates between the domain logic (business logic) and data access layers of an application by providing a collection-like interface to access data. In simpler terms, it acts as a middle layer responsible for abstracting the logic required to interact with a data source (e.g., databases, APIs) and provides a clean interface for the business logic to retrieve or manipulate data.
+
+How the Repository Pattern Works In the context of our apps the each entity have a repository class, the Repository pattern is implemented to handle interactions with Firebase Firestore. The pattern abstracts away the underlying data access logic (such as querying, adding, or updating documents) so that other layers of the application (like the ViewModel or Use Cases) don't need to know about the specifics of how the data is stored or retrieved.
 
 In the context of Firebase services, using the Singleton pattern is a good idea because:
 
