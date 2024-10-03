@@ -52,6 +52,17 @@ In the context of MVVM:
 * The ViewModel is the subject that holds the data and business logic.
 * The View is the observer that reacts to changes in the ViewModel.
 
+**Pattern Repository**
+
+The Repository pattern is a design pattern that mediates between the domain logic (business logic) and data access layers of an application by providing a collection-like interface to access data. In simpler terms, it acts as a middle layer responsible for abstracting the logic required to interact with a data source (e.g., databases, APIs) and provides a clean interface for the business logic to retrieve or manipulate data.
+
+How the Repository Pattern Works
+In the context of our apps the each entity have a repository class, the Repository pattern is implemented to handle interactions with Firebase Firestore. The pattern abstracts away the underlying data access logic (such as querying, adding, or updating documents) so that other layers of the application (like the ViewModel or Use Cases) don't need to know about the specifics of how the data is stored or retrieved.
+
+**Pattern DTO**
+
+
+
 
 ## Architectural Design Flutter Team
 
