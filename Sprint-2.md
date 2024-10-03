@@ -12,7 +12,8 @@
 Analytics pipeline notebook:(Question 1: Juan Serrano, Question 2: Andres Garcia, Question 3: Jefferson Hernandez)
 https://github.com/MobileDev-SEC02-G21/Senecard_Analytics/blob/main/Analytics_Senecard/Analytics_Senecard/Analytics_Senecard.ipynb
 
-![pipelineDiagram](https://github.com/user-attachments/assets/4de62129-b7b8-461b-b0b5-35e9e2e26778)
+![pipelineDiagram](https://github.com/user-attachments/assets/d5f6d9f4-7ccf-4727-a697-c9284537ce32)
+
 
 This analytics pipeline aims to connect to a Firebase Firestore database and analyze data related to the advertisements of the Senecard app. The process begins by installing and configuring the Firebase connection using the firebase-admin library. Then, the application is authenticated using a credentials file (key.json), and the Firestore client is initialized to interact with the database. Once connected, a query is made to obtain the distribution of clicks on the advertisements, identifying which ads received the most clicks. Finally, the retrieved data is processed for visualization, providing better insight into the performance of the ads in terms of user interactions.
 
