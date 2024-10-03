@@ -9,6 +9,7 @@
 The MVVM (Model-View-ViewModel) architecture pattern is widely used in Android development to separate concerns and create maintainable, testable, and modular applications. Here’s an explanation of how it’s implemented:
 
 **Model**
+
 The Model represents the data layer of the application. This layer is responsible for managing the app’s data and handling business logic. It typically interacts with databases, network services, and APIs.
 
  * Provides data to the ViewModel, usually via repositories.
