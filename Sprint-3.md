@@ -1,6 +1,16 @@
 # Wiki Sprint 3
 ## a. List all the features that you will delivering this sprint(including those that you already had in Sprint 2).
 
+| Functionality                                           |
+|---------------------------------------------------------|
+| a.1 Functionality that uses at least one sensor in the phone |
+| b.1 Functionality that answers type 2 questions              |
+| c.1 Functionality that is context-aware                      |
+| d.1 Functionality considered a smart feature                 |
+| e.1 Functionality that allows user authentication            |
+| f.1 Functionality that uses external services                |
+
+
 ## b. Specify whatare your BQs for this sprint.
 
 ## c. Specify what is your eventual connectivity strategy(ies).
