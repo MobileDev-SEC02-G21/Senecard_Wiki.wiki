@@ -13,6 +13,11 @@
 
 
 ## b. Specify whatare your BQs for this sprint.
+| BQ Number | Type | Question | Explanation |
+|:---------:|:----:|----------|-------------|
+| BQ12(JUAN) | 4 | What is the average number of people who shop in the stores on each day of the week? |This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
+
+
 
 ## c. Specify what is your eventual connectivity strategy(ies).
 ### Eventual Connectivity Scenario 1 and Strategy.
