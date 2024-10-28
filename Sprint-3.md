@@ -4,6 +4,10 @@
 ## b. Specify whatare your BQs for this sprint.
 
 ## c. Specify what is your eventual connectivity strategy(ies).
+### Scenario 1 and Strategy.
+The first scenario we will handle is the Network falling back to cache, this is described as always trying to get the most recent information from backend but in case this is not posible the app defaults to an older version of the information until connectivy resumes.
+
+The strategy we decided to use to fulfill this scenario is the Pull (on user demand). This is becasue we want to make as few calls to back end as possible during launch in order for users to not get frustrated.
 
 ## d. Specify what is your local storage strategy(ies).
 
