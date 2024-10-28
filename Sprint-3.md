@@ -16,7 +16,7 @@
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
 | BQ6(JUAN) | 2 | What is the average number of people who shop in the stores on each day of the week? | This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
-| BQ1(ALEJANDRO) | 4 | What are the most popular loyalty programs among users?	 |This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
+| BQ1(ALEJANDRO) | 4 | What are the most popular loyalty programs among users?	 |This BQ helps us identify which loyalty programs are most valued by users, allowing us to focus on the most effective advertisements so that each owner can take correctives if they want to do better. |
 
 
 
