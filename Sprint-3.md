@@ -9,7 +9,7 @@
 |  Functionality considered a smart feature                 | Implements a QR code generator to improve user interaction and facilitate access to business information and campaigns.        |
 | Functionality that allows user authentication            | Implements Firebase authentication with multiple providers (email/password, Google, Facebook, Microsoft) for secure access.    |
 | Functionality that uses external services                | Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep users informed and engaged.                   |
-| Advertaisments management BusinessOwner                | This functionality will be implemented in the business Owner role and it will mainly allow to see al current advertaisements for the businees and the posibility of creating new ones                   |
+| Advertaisments management BusinessOwner                | This functionality will be implemented in the business Owner role and it will allow to see al current advertaisements for the businees and the posibility of creating new ones                   |
 
 
 ## b. Specify whatare your BQs for this sprint.
