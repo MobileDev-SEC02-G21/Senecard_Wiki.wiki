@@ -52,6 +52,19 @@
 
 ## Multi-Threading/Concurrency Strategy
 
+### Kotlin
+
+The kotlin app uses 2 concurrency strategies, multithreading and coroutines. Coroutines are blocks of code that run concurrently, which avoids blocking the main thread. However, they are also not bound to any thread, which allows developers to delegate them or parts of them to other threads and take advantage of the benefits of multithreading. Android/Kotlin has 3 threads where coroutines can be delegated, the Main thread which is in charge of painting the UI and managing user and external events, the IO thread which is optimized for actions such as network calls or retrieving information from the disk, and the Default thread which is a heavy thread for long running tasks. We can change coroutines from threads by using the Dispatchers class in the coroutine creator launch function. By using all this previously mentioned concepts, we can improve performance significantly and develop tasks concurrently.
+
+/ TO DO
+
+### Flutter
+
+The Flutter application uses Futures as its multithreading/concurrency strategy. Futures allow the app to continue its main process while another process happens simultaneously.
+
+/ TO DO
+
+
 ## Caching Strategy
 
 As mentioned before in the section a, we created a new functionality apart from the ones we already had in sprint 2 for this requirement. This new functionality is the advertaismentes view for business Owners. The benefits of implementing cache in this functionality comes mainly from loading the business owner profile image and the advertaismentes iamges into the cache so that if they are needed again during a session the app is capable of retrieving it without going to the backend and thus making it faster
