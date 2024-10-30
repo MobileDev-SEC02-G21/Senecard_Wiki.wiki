@@ -1,4 +1,4 @@
-## List all the implemented features from Sprint 2.
+## List of all the implemented features from Sprint 2
 
 | Functionality | Summary Description |
 |---------------|---------------------|
