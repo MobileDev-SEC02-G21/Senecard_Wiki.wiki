@@ -18,7 +18,7 @@
 
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
-| BQ6(JUAN) | 2 Si es tipo 2? | What is the average number of people who shop in the stores on each day of the week? | This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
+| BQ12(JUAN) | 4 | What is the average number of people who shop in the stores on each day of the week? | This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
 | BQ1(ALEJANDRO) | 4 | What are the most popular loyalty programs among users? | This BQ helps us identify which loyalty programs are most valued by users, allowing us to focus on the most effective advertisements so that each owner can take correctives if they want to do better. |
 | BQ8(JEFFERSON) | 3 | What is the average number of app entries triggered by notifications of new discounts and promotions? | By analyzing how often users open the app after receiving a notification about new discounts or promotions, we can understand how well these notifications capture users' attention and prompt them to interact with the app. A high average could indicate that notifications are well-targeted and relevant, motivating users to explore deals and engage with the app regularly. Conversely, a low average might suggest the need for more personalized or compelling notifications to enhance their impact and increase user retention. |
 
