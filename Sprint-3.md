@@ -30,7 +30,23 @@
 
 ---
 
+| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app.|
+| **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #6 Generic fallback |
+| **Storage Type** | App's stored files with texts and icons. |
+| **Stored Data Type** | Strings and XML |
 
+---
+
+| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
+|:---------------------:|-|
+| **System Response** | The system will reload the screen when detecting connectivity. |
+| **Possible Antipatterns** | #7 Unavailable functionality after connection recovery |
+| **Caching/Retrieving Strategy** | #2 Network only |
+| **Storage Type** | Firestore NoSQL Document DB, Firebase Storage file system |
+| **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
 
 ## d. Specify what is your local storage strategy(ies).
 
