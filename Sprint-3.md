@@ -1,4 +1,4 @@
-## List of all the implemented features
+## List of all the implemented Features
 
 | Functionality | Summary Description |
 |---------------|---------------------|
