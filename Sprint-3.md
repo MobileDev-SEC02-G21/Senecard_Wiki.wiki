@@ -52,18 +52,6 @@
 
 ---
 
-### QR Code View
-
-| **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
-|:---------------------:|-|
-| **System Response** | The system will still show the QR Code using locally saved data. |
-| **Possible Antipatterns** | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message |
-| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
-| **Storage Type** |  |
-| **Stored Data Type** | User Document |
-
----
-
 ### Sign Up Views
 
 | **Event Description** | The user wants to create a uniandes member or business owner account and has fill the form with their information but has no internet connection, a generic fallback is shown |
@@ -74,7 +62,25 @@
 | **Storage Type** | Caching |
 | **Stored Data Type** | User Sign Up Document |
 
+| **Event Description** | The user wants to create a uniandes member or business owner account and has fill the form with their information but has no internet connection, a generic fallback is shown but then the device recovers connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that the registration was successful. |
+| **Possible Antipatterns** | #7 Unavailable functionality after connection recovery |
+| **Caching/Retrieving Strategy** | #2 Network only |
+| **Storage Type** | Firestore NoSQL Document DB, Firebase Storage file system |
+| **Stored Data Type** | Restaurant Documents, User Document, Image files |
+
 ---
+
+### QR Code View
+
+| **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will still show the QR Code using locally saved data. |
+| **Possible Antipatterns** | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** |  |
+| **Stored Data Type** | User Document |
 
 ## Local Storage Strategy
 
