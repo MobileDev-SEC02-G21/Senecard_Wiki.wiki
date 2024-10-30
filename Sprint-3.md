@@ -20,6 +20,8 @@
 
 ## List of all the implemented Eventual Connectivity Strategies
 
+### Home Uniandes Member Views
+
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the restaurant lists but using old locally saved data. |
@@ -27,8 +29,6 @@
 | **Caching/Retrieving Strategy** | #3 Network falling back to cache |
 | **Storage Type** |  |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
-
----
 
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection. |
 |:---------------------:|-|
@@ -38,8 +38,6 @@
 | **Storage Type** | App's stored files with texts and icons. |
 | **Stored Data Type** | Strings and XML |
 
----
-
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
 |:---------------------:|-|
 | **System Response** | The system will reload the screen when detecting connectivity. |
@@ -47,6 +45,34 @@
 | **Caching/Retrieving Strategy** | #2 Network only |
 | **Storage Type** | Firestore NoSQL Document DB, Firebase Storage file system |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
+
+---
+
+### QR Code View
+
+| **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will still show the QR Code using locally saved data. |
+| **Possible Antipatterns** | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** |  |
+| **Stored Data Type** | User Document |
+
+---
+
+### Sign Up Views
+
+| **Event Description** | The user wants to create a uniandes member or business owner account and fill the form with their information but has no internet connection, a generic fallback is shown |
+|:---------------------:|-|
+| **System Response** |  The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
+| **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #6 Generic fallback |
+| **Storage Type** | Caching |
+| **Stored Data Type** | User Sign Up Document |
+
+---
+
+### The 
 
 ## Local Storage Strategy
 
