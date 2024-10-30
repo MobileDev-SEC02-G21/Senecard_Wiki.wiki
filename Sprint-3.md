@@ -20,6 +20,14 @@
 
 ## List of all the implemented Eventual Connectivity Strategies
 
+| **Event Description** | The uniandes Member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will still show the restaurant lists but using old locally saved data. |
+| **Possible Antipatterns** | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** |  |
+| **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
+
 ### Eventual Connectivity Scenario 1 and Strategy.
 The first scenario we will handle is the Network falling back to cache, this is described as always trying to get the most recent information from backend but in case this is not posible the app defaults to an older version of the information until connectivy resumes.
 
