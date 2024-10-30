@@ -10,7 +10,7 @@
 | Functionality that uses external services | Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep users informed and engaged. |
 | Advertaisments management BusinessOwner | This functionality will be implemented in the business Owner role and it will allow to see al current advertaisements for the businees and the posibility of creating new ones |
 
-## List of all the implemented Business
+## List of all the implemented Business Questions
 
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
