@@ -72,8 +72,6 @@
 
 ---
 
-### The 
-
 ## Local Storage Strategy
 
 ## Multi-Threading/Concurrency Strategy
