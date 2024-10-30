@@ -48,9 +48,14 @@
 | **Storage Type** | Firestore NoSQL Document DB, Firebase Storage file system |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
 
-## d. Specify what is your local storage strategy(ies).
+## Local Storage Strategy
 
-## e. Specify what is your multi-threading strategy(ies).
+## Multi-Threading/Concurrency Strategy
 
-## f. Specify what is your caching strategy(ies)
+## Caching Strategy
+
 As mentioned before in the section a, we created a new functionality apart from the ones we already had in sprint 2 for this requirement. This new functionality is the advertaismentes view for business Owners. The benefits of implementing cache in this functionality comes mainly from loading the business owner profile image and the advertaismentes iamges into the cache so that if they are needed again during a session the app is capable of retrieving it without going to the backend and thus making it faster
+
+## Ethics Video
+
+The video was upload in the next link: [Ethics Video Link](www.google.com)
