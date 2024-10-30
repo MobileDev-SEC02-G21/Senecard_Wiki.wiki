@@ -58,4 +58,4 @@ As mentioned before in the section a, we created a new functionality apart from 
 
 ## Ethics Video
 
-The video was upload in the next link: [Ethics Video Link](www.google.com)
+The video was uploaded in the next link: [Ethics Video Link](www.google.com)
