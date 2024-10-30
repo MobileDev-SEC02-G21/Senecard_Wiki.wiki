@@ -1,15 +1,14 @@
-# Wiki Sprint 3
-## a. List all the features that you will delivering this sprint(including those that you already had in Sprint 2).
+## List all the implemented features from Sprint 2.
 
-| Functionality                                           | Summary Description                                                                                                           |
-|---------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| Functionality that uses at least one sensor in the phone | Uses the phone's camera as a sensor for the QR scanner functionality.                                                          |
-| Functionality that answers type 2 questions              | Measures time taken to scan or generate QR codes, storing data in the database for analysis.                                   |
-| Functionality that is context-aware                      | Displays store information in color or grayscale based on whether the store is open or closed at the current time.             |
-|  Functionality considered a smart feature                 | Implements a QR code generator to improve user interaction and facilitate access to business information and campaigns.        |
-| Functionality that allows user authentication            | Implements Firebase authentication with multiple providers (email/password, Google, Facebook, Microsoft) for secure access.    |
-| Functionality that uses external services                | Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep users informed and engaged.                   |
-| Advertaisments management BusinessOwner                | This functionality will be implemented in the business Owner role and it will allow to see al current advertaisements for the businees and the posibility of creating new ones                   |
+| Functionality | Summary Description |
+|---------------|---------------------|
+| Functionality that uses at least one sensor in the phone | Uses the phone's camera as a sensor for the QR scanner functionality. |                                                     
+| Functionality that answers type 2 questions | Measures time taken to scan or generate QR codes, storing data in the database for analysis. |                                  
+| Functionality that is context-aware | Displays store information in color or grayscale based on whether the store is open or closed at the current time. |            
+| Functionality considered a smart feature | Implements a QR code generator to improve user interaction and facilitate access to business information and campaigns. |
+| Functionality that allows user authentication | Implements Firebase authentication with multiple providers (email/password, Google, Facebook, Microsoft) for secure access. |
+| Functionality that uses external services | Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep users informed and engaged. |
+| Advertaisments management BusinessOwner | This functionality will be implemented in the business Owner role and it will allow to see al current advertaisements for the businees and the posibility of creating new ones |
 
 
 ## b. Specify whatare your BQs for this sprint.
