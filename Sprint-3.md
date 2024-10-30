@@ -1,4 +1,4 @@
-## List of all the implemented features from Sprint 2
+## List of all the implemented features
 
 | Functionality | Summary Description |
 |---------------|---------------------|
@@ -10,8 +10,8 @@
 | Functionality that uses external services | Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep users informed and engaged. |
 | Advertaisments management BusinessOwner | This functionality will be implemented in the business Owner role and it will allow to see al current advertaisements for the businees and the posibility of creating new ones |
 
+## List of all the implemented Business
 
-## b. Specify whatare your BQs for this sprint.
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
 | BQ6(JUAN) | 2 | What is the average number of people who shop in the stores on each day of the week? | This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
