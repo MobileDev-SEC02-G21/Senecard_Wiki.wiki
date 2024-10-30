@@ -66,7 +66,7 @@
 
 ### Sign Up Views
 
-| **Event Description** | The user wants to create a uniandes member or business owner account and fill the form with their information but has no internet connection, a generic fallback is shown |
+| **Event Description** | The user wants to create a uniandes member or business owner account and has fill the form with their information but has no internet connection, a generic fallback is shown |
 |:---------------------:|-|
 | **System Response** |  The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
 | **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
