@@ -20,7 +20,7 @@
 
 ## List of all the implemented Eventual Connectivity Strategies
 
-| **Event Description** | The uniandes Member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
+| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the restaurant lists but using old locally saved data. |
 | **Possible Antipatterns** | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message |
