@@ -18,9 +18,8 @@
 | BQ1(ALEJANDRO) | 4 | What are the most popular loyalty programs among users? | This BQ helps us identify which loyalty programs are most valued by users, allowing us to focus on the most effective advertisements so that each owner can take correctives if they want to do better. |
 | BQ8(JEFFERSON) | 3 | What is the average number of app entries triggered by notifications of new discounts and promotions? | By analyzing how often users open the app after receiving a notification about new discounts or promotions, we can understand how well these notifications capture users' attention and prompt them to interact with the app. A high average could indicate that notifications are well-targeted and relevant, motivating users to explore deals and engage with the app regularly. Conversely, a low average might suggest the need for more personalized or compelling notifications to enhance their impact and increase user retention. |
 
+## List of all the implemented Eventual Connectivity Strategies
 
-
-## c. Specify what is your eventual connectivity strategy(ies).
 ### Eventual Connectivity Scenario 1 and Strategy.
 The first scenario we will handle is the Network falling back to cache, this is described as always trying to get the most recent information from backend but in case this is not posible the app defaults to an older version of the information until connectivy resumes.
 
