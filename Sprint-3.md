@@ -34,8 +34,6 @@
 | **Storage Type** | Caching |
 | **Stored Data Type** | User Sign Up Document |
 
----
-
 | **Event Description** | The user wants to create a uniandes member or business owner account and has fill the form with their information but has no internet connection, a generic fallback is shown but then the device recovers connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that the registration was successful. |
@@ -43,8 +41,6 @@
 | **Caching/Retrieving Strategy** | #2 Network only |
 | **Storage Type** | Firestore NoSQL Document DB, Firebase Storage file system |
 | **Stored Data Type** | Restaurant Documents, User Document, Image files |
-
----
 
 | **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
 |:---------------------:|-|
@@ -54,6 +50,7 @@
 | **Storage Type** |  |
 | **Stored Data Type** | User Document |
 
+---
 
 ### Flutter
 
@@ -65,8 +62,6 @@
 | **Storage Type** |  |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
 
----
-
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app.|
@@ -75,8 +70,6 @@
 | **Storage Type** | App's stored files with texts and icons. |
 | **Stored Data Type** | Strings and XML |
 
----
-
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
 |:---------------------:|-|
 | **System Response** | The system will reload the screen when detecting connectivity. |
@@ -84,8 +77,6 @@
 | **Caching/Retrieving Strategy** | #2 Network only |
 | **Storage Type** | Firestore NoSQL Document DB, Firebase Storage file system |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
-
----
 
 | **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
 |:---------------------:|-|
