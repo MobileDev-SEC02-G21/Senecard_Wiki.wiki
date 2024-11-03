@@ -33,7 +33,7 @@
 | **Event Description** | The user wants to log in but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that to log in they must connect to the internet. |
-| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification |
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | N/A |
 | **Stored Data Type** | N/A |
@@ -44,7 +44,7 @@
 | **Event Description** | The user wants to register but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that to register they must connect to the internet. |
-| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification |
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | N/A |
 | **Stored Data Type** | N/A |
