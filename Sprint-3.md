@@ -4,13 +4,15 @@
 
 * Implements two different roles, uniandes member and business owner.
 
-* Displays stores/advertisements information for the uniandesm member and display in color or grayscale based on whether the store is open or closed at the current time.
+* Displays stores/advertisements information for the uniandes member and display in color or grayscale based on whether the store is open or closed at the current time.
 
 * Display the loyalty cards information for the uniandes member depending of their purchases with the app.
 
 * Implements a QR code generator to improve user interaction and facilitate access to uniandes member information.
 
 * Uses the phone's camera of business owner as a sensor for the QR scanner functionality.
+
+* Displays advertisements information for the business owner of their store.
 
 * Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores.
 
