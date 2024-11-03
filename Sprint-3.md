@@ -138,6 +138,17 @@
 | **Storage Type** | N/A |
 | **Stored Data Type** | N/A |
 
+**Scenario 7**
+
+| **Event Description** | The store owner wants to see his/hers restaurant's advertisements list in the homescreen but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will still show the restaurant lists but using old locally saved data. |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** | Firebase cache |
+| **Stored Data Type** | Advertisement Document |
+
+
 ## Local Storage Strategy
 
 ## Multi-Threading/Concurrency Strategy
