@@ -124,9 +124,12 @@
 
 ### Kotlin
 
-The kotlin app uses 2 concurrency strategies, multithreading and coroutines. Coroutines are blocks of code that run concurrently, which avoids blocking the main thread. However, they are also not bound to any thread, which allows developers to delegate them or parts of them to other threads and take advantage of the benefits of multithreading. Android/Kotlin has 3 threads where coroutines can be delegated, the Main thread which is in charge of painting the UI and managing user and external events, the IO thread which is optimized for actions such as network calls or retrieving information from the disk, and the Default thread which is a heavy thread for long running tasks. We can change coroutines from threads by using the Dispatchers class in the coroutine creator launch function. By using all this previously mentioned concepts, we can improve performance significantly and develop tasks concurrently.
+The kotlin app uses 1 concurrency strategy, coroutines. Coroutines are blocks of code that run concurrently, which avoids blocking the main thread. However, they are also not bound to any thread, which allows developers to delegate them or parts of them to other threads and take advantage of the benefits of multithreading. Android/Kotlin has 3 threads where coroutines can be delegated, the Main thread which is in charge of painting the UI and managing user and external events, the IO thread which is optimized for actions such as network calls or retrieving information from the disk, and the Default thread which is a heavy thread for long running tasks. We can change coroutines from threads by using the Dispatchers class in the coroutine creator launch function. By using all these previously mentioned concepts, we can improve performance significantly and develop tasks concurrently.
 
-/ TO DO
+We only use Dispatchers.IO because we use the coroutines to access the data from the network, specify, the firebase database. In the following image, the functions create a coroutine in the IO thread and is use in the home uniandes member screen.
+
+![image](https://github.com/user-attachments/assets/c391fb44-f52e-4995-b629-e506f80c114e)
+
 
 ### Flutter
 
