@@ -124,11 +124,11 @@
 
 ### Kotlin
 
-The Kotlin app utilizes a single concurrency strategy: coroutines. Coroutines are code segments that execute concurrently, which prevents blocking the main thread. They aren’t tied to any particular thread, giving developers the flexibility to assign them, or portions of them, to other threads, thereby leveraging multithreading benefits. Android/Kotlin offers three primary threads for coroutine delegation: the Main thread, responsible for rendering the UI and managing user interactions and external events; the IO thread, optimized for tasks like network requests and disk data retrieval; and the Default thread, intended for resource-intensive, long-running operations. We can switch coroutine execution between threads by using the Dispatchers class in the coroutine launch function. Applying these strategies can significantly boost performance by enabling concurrent task execution.
+The Kotlin app relies on a single concurrency strategy: coroutines. Coroutines allow code to run concurrently without blocking the main thread, making it possible to handle tasks in the background seamlessly. Coroutines aren’t bound to any specific thread, giving developers the flexibility to run them on different threads as needed to optimize performance. In Android/Kotlin, coroutines can be assigned to one of three main dispatchers: the Main thread, which manages the UI and user interactions; the IO thread, optimized for tasks like network requests and disk data operations; and the Default thread, designed for CPU-intensive, long-running operations.
 
-In this app, only Dispatchers.IO is used, as coroutines handle data retrieval from the network, specifically from the Firebase database. In the accompanying image, functions initiate a coroutine on the IO thread for use in the home Uniandes member screen. The viewModelScope object is also shown, which ensures that all coroutines are tied to the view model's lifecycle.
+In this app, only Dispatchers.Default is used, as coroutines handle compute-heavy tasks that require considerable processing power. This approach helps ensure that long-running tasks are handled efficiently without overloading the main thread. The viewModelScope object is also used here, binding all coroutines to the lifecycle of the view model, so they are automatically canceled when the view model is cleared. This keeps the app’s resource use efficient while allowing concurrent task execution for better performance.
 
-![image](https://github.com/user-attachments/assets/c391fb44-f52e-4995-b629-e506f80c114e)
+![image](https://github.com/user-attachments/assets/b43dda47-7b7a-4e1c-bf54-e4791f462fef)
 
 
 ### Flutter
