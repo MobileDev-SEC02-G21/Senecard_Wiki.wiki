@@ -1,18 +1,18 @@
 ## List of all the implemented Features
 
-* Uses the phone's camera as a sensor for the QR scanner functionality.
+* Implements Firebase authentication with email/password providers for secure access.
 
-* Measures time taken to scan or generate QR codes, storing data in the database for analysis.
+* Implements two different roles, uniandes member and business owner.
 
-* Displays store information in color or grayscale based on whether the store is open or closed at the current time.
+* Displays stores/advertisements information for the uniandesm member and display in color or grayscale based on whether the store is open or closed at the current time.
 
-* Implements a QR code generator to improve user interaction and facilitate access to business information and campaigns.
+* Display the loyalty cards information for the uniandes member depending of their purchases with the app.
 
-* Implements Firebase authentication with multiple providers (email/password, Google, Facebook, Microsoft) for secure access.
+* Implements a QR code generator to improve user interaction and facilitate access to uniandes member information.
 
-* Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep users informed and engaged.
+* Uses the phone's camera of business owner as a sensor for the QR scanner functionality.
 
-* This functionality will be implemented in the business Owner role and it will allow to see al current advertaisements for the businees and the posibility of creating new ones.
+* Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores.
 
 ## List of all the implemented Business Questions
 
