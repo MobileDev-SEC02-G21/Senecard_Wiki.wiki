@@ -118,6 +118,16 @@
 | **Storage Type** |  |
 | **Stored Data Type** | User Document |
 
+**Scenario 5**
+
+| **Event Description** | The store owner wants to see his restaurant's profile but has no Internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will still show the restaurant's profile using locally saved data from the last time it was loaded. |
+| **Possible Antipatterns** | #4 Lost content, #2 Stuck progress bar, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** |  |
+| **Stored Data Type** | Image files, Restaurant data |
+
 ## Local Storage Strategy
 
 ## Multi-Threading/Concurrency Strategy
