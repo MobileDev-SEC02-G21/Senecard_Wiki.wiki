@@ -36,7 +36,7 @@
 | **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | N/A |
-| **Stored Data Type** | User Document |
+| **Stored Data Type** | N/A |
 | **Rationale** | This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services. |
 
 **Scenario 2**
@@ -47,7 +47,7 @@
 | **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | N/A |
-| **Stored Data Type** | User Document, Store Document |
+| **Stored Data Type** | N/A |
 | **Rationale** | This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services. |
 
 **Scenario 3**
