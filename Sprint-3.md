@@ -78,6 +78,28 @@
 | **Storage Type** |  |
 | **Stored Data Type** | User Document |
 
+**Scenario 6**
+
+| **Event Description** | The business owner wants to see their advertisements of the store but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will still show the advertisements lists but using old locally saved data. |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** |  |
+| **Stored Data Type** | Advertisement Document |
+| **Rationale** | Given that the advertisement list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the business owner when there is no connectivity. |
+
+**Scenario 7**
+
+| **Event Description** | The business owner wants to see their advertisements of the store for the first time but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
+| **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #6 Generic fallback |
+| **Storage Type** | App's stored files with texts |
+| **Stored Data Type** | Strings and XML |
+| **Rationale** | In this case, a message will be shown to the business owner given that there is no locally saved data, which makes it impossible to show content, however, a friendly message with a solution will be showcased. |
+
 ### Flutter
 
 **Scenario 1**
