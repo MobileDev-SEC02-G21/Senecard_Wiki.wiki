@@ -26,6 +26,22 @@
 
 ### Kotlin
 
+| **Event Description** | The user wants to log in but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that to log in they must connect to the internet. |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
+| **Caching/Retrieving Strategy** | #2 Network only |
+| **Storage Type** | N/A |
+| **Stored Data Type** | User Document |
+
+| **Event Description** | The user wants to register but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that to register they must connect to the internet. |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
+| **Caching/Retrieving Strategy** | #2 Network only |
+| **Storage Type** | N/A |
+| **Stored Data Type** | User Document, Store Document |
+
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the restaurant lists but using old locally saved data. |
