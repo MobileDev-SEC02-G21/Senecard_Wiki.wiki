@@ -14,7 +14,7 @@
 
 * Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores.
 
-## List of all the implemented Business Questions
+## List of all the implemented Business Questions for Sprint 3
 
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
