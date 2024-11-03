@@ -26,6 +26,8 @@
 
 ### Kotlin
 
+**Scenario 1**
+
 | **Event Description** | The user wants to log in but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that to log in they must connect to the internet. |
@@ -33,6 +35,8 @@
 | **Caching/Retrieving Strategy** | #2 Network only |
 | **Storage Type** | N/A |
 | **Stored Data Type** | User Document |
+
+**Scenario 2**
 
 | **Event Description** | The user wants to register but has no internet connection. |
 |:---------------------:|-|
@@ -42,6 +46,8 @@
 | **Storage Type** | N/A |
 | **Stored Data Type** | User Document, Store Document |
 
+**Scenario 3**
+
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the restaurant lists but using old locally saved data. |
@@ -50,6 +56,8 @@
 | **Storage Type** | Firebase cache |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document |
 
+**Scenario 4**
+
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app.|
@@ -57,6 +65,8 @@
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | App's stored files with texts and icons. |
 | **Stored Data Type** | Strings and XML |
+
+**Scenario 5**
 
 | **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
 |:---------------------:|-|
@@ -68,6 +78,8 @@
 
 ### Flutter
 
+**Scenario 1**
+
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the restaurant lists but using old locally saved data. |
@@ -75,6 +87,8 @@
 | **Caching/Retrieving Strategy** | #3 Network falling back to cache |
 | **Storage Type** |  |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
+
+**Scenario 2**
 
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection. |
 |:---------------------:|-|
@@ -84,6 +98,8 @@
 | **Storage Type** | App's stored files with texts and icons. |
 | **Stored Data Type** | Strings and XML |
 
+**Scenario 3**
+
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection, a generic fallback is shown but then the device recovers connection. |
 |:---------------------:|-|
 | **System Response** | The system will reload the screen when detecting connectivity. |
@@ -91,6 +107,8 @@
 | **Caching/Retrieving Strategy** | #2 Network only |
 | **Storage Type** | Firestore NoSQL Document DB, Firebase Storage file system |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document, Image files |
+
+**Scenario 4**
 
 | **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
 |:---------------------:|-|
