@@ -128,6 +128,16 @@
 | **Storage Type** |  |
 | **Stored Data Type** | Image files, Restaurant data |
 
+**Scenario 6**
+
+| **Event Description** | The store owner wants to edit the restaurant's profile but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that the owner needs connection to edit the profile. |
+| **Possible Antipatterns** | #4 Lost content, #3 Non-informative message |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** | N/A |
+| **Stored Data Type** | N/A |
+
 ## Local Storage Strategy
 
 ## Multi-Threading/Concurrency Strategy
