@@ -50,8 +50,6 @@
 | **Storage Type** |  |
 | **Stored Data Type** | User Document |
 
----
-
 ### Flutter
 
 | **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
