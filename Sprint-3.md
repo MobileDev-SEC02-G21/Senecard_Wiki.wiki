@@ -52,17 +52,18 @@
 
 **Scenario 3**
 
-| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list in the homescreen but has no internet connection. |
+| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend/complete list and detail but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the restaurant lists but using old locally saved data. |
 | **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
 | **Caching/Retrieving Strategy** | #3 Network falling back to cache |
 | **Storage Type** | Firebase cache |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document |
+| **Rationale** | Given that the advertisement list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the business owner when there is no connectivity. |
 
 **Scenario 4**
 
-| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend list for the first time but has no internet connection. |
+| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend/complete list and detail for the first time but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app.|
 | **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
