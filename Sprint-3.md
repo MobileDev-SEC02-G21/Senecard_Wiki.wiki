@@ -37,6 +37,7 @@
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | N/A |
 | **Stored Data Type** | User Document |
+| **Rationale** | This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services. |
 
 **Scenario 2**
 
@@ -47,6 +48,7 @@
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | N/A |
 | **Stored Data Type** | User Document, Store Document |
+| **Rationale** | This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services. |
 
 **Scenario 3**
 
@@ -77,6 +79,7 @@
 | **Caching/Retrieving Strategy** | #3 Network falling back to cache |
 | **Storage Type** |  |
 | **Stored Data Type** | User Document |
+| **Rationale** | Given that the qr code list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the uniandes member when there is no connectivity.  |
 
 **Scenario 6**
 
