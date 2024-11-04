@@ -231,6 +231,31 @@
 
 ### Flutter
 
+The QR code storage implementation in our Flutter app uses SharedPreferences as its core storage solution. SharedPreferences is a lightweight, key-value storage system that's perfect for small pieces of data that need to persist across app sessions. In our case, we're storing just the user ID that's needed to generate the QR code, making SharedPreferences an ideal choice over more complex storage solutions.
+
+Our implementation follows a singleton pattern through the QRStorageService class. This means there's only ever one instance of the storage service running in the app, preventing any potential conflicts when accessing the stored data. The service provides three main operations: storing a user ID, retrieving it, and clearing it when needed (like during a refresh operation).
+It is implemented in the QrPageViewModel, which acts as a link between the storage service and the UI. When a user first opens the QR screen, the view model checks if we already have a stored user ID. If it is, then it can generate the QR code immediately, even if the user is offline. If we don't have a stored ID, we first check for an internet connection. This network check is crucial - we want to ensure the first QR generation happens with valid network connectivity to maintain security.
+One key implementation is its offline-first approach. Once the user ID is generated and stored, the app can display the QR code anytime, regardless of network connectivity. This is particularly useful in places with spotty internet connection, like some areas of the university campus. Users can still access their QR codes purchase purposes, even if they're temporarily offline.
+Error handling is another key aspect of our implementation. The system gracefully handles various scenarios: no internet during first generation, storage failures, and refresh attempts while offline. Users receive clear, meaningful messages about what's happening and why certain actions might not be available.
+The whole system is also memory-efficient. SharedPreferences keeps the data in memory for quick access while also persisting it to disk, and we're only storing a simple string (the user ID). This minimal storage footprint means our QR functionality adds negligible overhead to the app's overall resource usage.
+This storage solution has proven particularly effective for our use case because:
+
+- It provides instant access to the QR code after initial generation
+- It works reliably offline once the initial setup is complete
+- It persists app restarts and even phone reboots
+- It's secure enough for our purposes while being simple to implement and maintain
+- It integrates smoothly with our app's state management through the ViewModel pattern
+
+The implementation might seem simple at first glance, but it elegantly solves several complex problems: offline access, data persistence, and state management, all while maintaining a smooth user experience.
+
+<img width="552" alt="image" src="https://github.com/user-attachments/assets/3c8ce3e5-4d9b-4c18-9f28-1accae2cf6df">
+<img width="549" alt="image" src="https://github.com/user-attachments/assets/76f4ec49-c331-43e8-86f3-d6d54cd72a95">
+<img width="639" alt="image" src="https://github.com/user-attachments/assets/293ff8d5-e028-4d1c-a5b2-377c48da364f">
+<img width="649" alt="image" src="https://github.com/user-attachments/assets/a861003a-8a63-4041-85fd-5a0a6e01ee22">
+<img width="647" alt="image" src="https://github.com/user-attachments/assets/93c49cad-8869-4cfa-96c9-c179a1306cee">
+
+
+
 ## Multi-Threading/Concurrency Strategy
 
 ### Kotlin
@@ -243,6 +268,7 @@ In this app, only Dispatchers.Default is used, as coroutines handle compute-heav
 
 
 ### Flutter
+
 
 The Flutter application uses Futures as its multithreading/concurrency strategy. Futures allow the app to continue its main process while another process happens simultaneously.
 
