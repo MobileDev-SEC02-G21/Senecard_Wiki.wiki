@@ -84,25 +84,27 @@
 
 **Scenario 6**
 
-| **Event Description** | The business owner wants to see their advertisements of the store but has no internet connection. |
-|:---------------------:|-|
-| **System Response** | The system will still show the advertisements lists but using old locally saved data. |
-| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
+| **Event Description** | The business owner wants to see their store’s advertisements but has no internet connection. |
+|:---------------------:|:-------------------------------------------------------------------------------------------------:|
+| **System Response** | The system will display the advertisements list using previously cached data. |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable functionality after connection recovery |
 | **Caching/Retrieving Strategy** | #3 Network falling back to cache |
-| **Storage Type** |  |
+| **Storage Type** | Local database |
 | **Stored Data Type** | Advertisement Document |
-| **Rationale** | Given that the advertisement list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the business owner when there is no connectivity. |
+| **Rationale** | Given that advertisements typically don’t change rapidly, it’s logical to display cached data, allowing business owners to view advertisements even when offline. |
+
 
 **Scenario 7**
 
-| **Event Description** | The business owner wants to see their advertisements of the store for the first time but has no internet connection. |
-|:---------------------:|-|
-| **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app. |
+| **Event Description** | The business owner wants to view their store’s advertisements for the first time but has no internet connection. |
+|:---------------------:|:--------------------------------------------------------------------------------------------------:|
+| **System Response** | The system will show a message indicating that the user should connect to the internet to load content initially. |
 | **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
-| **Storage Type** | App's stored files with texts |
+| **Storage Type** | App’s stored files |
 | **Stored Data Type** | Strings and XML |
-| **Rationale** | In this case, a message will be shown to the business owner given that there is no locally saved data, which makes it impossible to show content, however, a friendly message with a solution will be showcased. |
+| **Rationale** | Since no cached data is available, a message will guide the business owner to connect to the internet to load content, ensuring a friendly experience despite the lack of connectivity. |
+
 
 ### Flutter
 
