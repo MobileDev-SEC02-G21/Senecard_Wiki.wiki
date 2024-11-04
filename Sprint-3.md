@@ -291,6 +291,71 @@ This strategy ensures business owners have access to essential cached data while
 This strategy offers a stable and predictable experience by giving business owners access to cached data while restricting network-dependent functions in offline scenarios.
 
 ### Flutter
+#### Community Caching
+Our application implements a robust caching strategy through the CacheService class, focusing on maintaining data availability during offline scenarios and optimizing the user experience. The implementation primarily handles two main data types: Stores and Advertisements.
+
+The CacheService class (cache_service.dart) serves as the central component for all caching operations, implementing:
+- Singleton pattern to ensure a single cache instance across the application
+- SharedPreferences for persistent local storage
+- Standardized cache keys and duration settings
+- Error handling and logging mechanisms
+
+**Storage implementation**
+<img width="515" alt="image" src="https://github.com/user-attachments/assets/c36a22c1-1085-45ec-8937-5c1d1d1bda74">
+
+**Offline Data Persistence**
+
+The application maintains offline accessibility through:
+
+- Automatic caching of stores and advertisements data.
+- Regular cache updates every hour.
+- Preservation of data structure integrity during storage and retrieval.
+
+**Connectivity Management**
+The system includes comprehensive connectivity handling:
+
+- Real-time connectivity monitoring via ConnectivityService
+- Automatic fallback to cached data during offline scenarios
+- Smart data refresh when connectivity is restored
+
+**Viewmodel integration**
+The MainPageViewModel integrates caching through:
+
+- Automatic cache updates during data fetches.
+- Seamless switching between live and cached data.
+- Periodic background cache refreshes.
+
+
+**Offline Experience**
+
+1. Data Availability
+
+The application ensures continuous data access by:
+
+- Maintaining a local copy of critical data.
+- Implementing automatic cache updates.
+- Providing fallback mechanisms for offline scenarios.
+
+2. Feature Restrictions
+
+During offline mode:
+
+- Network-dependent features are gracefully disabled.
+- Users receive clear feedback about connectivity status.
+
+**Performance Optimizations**
+
+1. Cache Management
+
+- Regular cleanup of outdated cache entries.
+- Efficient data serialization and deserialization.
+- Minimal memory footprint through selective caching.
+
+2. Data Synchronization
+
+- Background synchronization when connectivity is restored.
+- Intelligent update scheduling to minimize network usage.
+- Conflict resolution for data consistency.
 
 ## Ethics Video
 
