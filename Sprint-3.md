@@ -212,7 +212,7 @@ Displaying Cached Information Offline: In cases where connectivity is lost, the 
 
 Access Restriction for Online-Dependent Features: For functionalities that require internet (like the QR scanner or updates to profile details), the app performs a quick connectivity check before proceeding. If there’s no connection, the app prevents access to these features and displays a “No Connection” message. This informs the user that they’ll need to reconnect to use these online-dependent functionalities, ensuring clarity and avoiding frustration from attempting actions that won’t succeed offline.
 
-This strategy offers a stable and predictable experience by giving business owners access to cached data while restricting network-dependent functions in offline scenarios. In future updates, we’ll further refine this functionality with performance optimizations to make the app faster and more efficient.
+This strategy offers a stable and predictable experience by giving business owners access to cached data while restricting network-dependent functions in offline scenarios.
 
 ### Flutter
 
