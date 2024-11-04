@@ -105,6 +105,26 @@
 | **Stored Data Type** | Strings and XML |
 | **Rationale** | Since no cached data is available, a message will guide the business owner to connect to the internet to load content, ensuring a friendly experience despite the lack of connectivity. |
 
+**Scenario 8**
+| **Event Description** | The business owner attempts to scan a QR code but has no internet connection. |
+|:---------------------:|:--------------------------------------------------------------------------------------------------:|
+| **System Response** | The system will prevent the scan from proceeding and display a popup message informing the user that an internet connection is required to use the QR scanner. |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non-informative message, #5 Unavailable functionality after connection recovery |
+| **Caching/Retrieving Strategy** | No caching applicable for QR scanning due to real-time server dependency |
+| **Storage Type** | Not applicable |
+| **Stored Data Type** | None |
+| **Rationale** | The QR scanner requires real-time server validation, so without connectivity, the app cannot complete the scan. Displaying a clear message prevents user frustration and sets the expectation that scanning is only available online. |
+
+**Scenario 9**
+| **Event Description** | The business owner attempts to view the landing page but has no internet connection. |
+|:---------------------:|:--------------------------------------------------------------------------------------------------:|
+| **System Response** | The system will display the cached version of the landing page, allowing access to stored information, but features requiring a connection (e.g., live updates) will not be available. |
+| **Possible Antipatterns** | #2 Stuck progress notification, #3 Non-informative message, #5 Unavailable functionality after connection recovery |
+| **Caching/Retrieving Strategy** | #3 Network falling back to cache |
+| **Storage Type** | User Document, Store Document |
+| **Stored Data Type** | Cached landing page content (static elements, images, announcements) |
+| **Rationale** | Since the landing page contains static information that can be cached, offline access to this view allows users to continue navigating without requiring a connection. The system informs users if certain live features are unavailable offline. |
+
 
 ### Flutter
 
