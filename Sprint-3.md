@@ -12,7 +12,9 @@
 
 * Uses the phone's camera of business owner as a sensor for the QR scanner functionality.
 
-* Displays advertisements information for the business owner of their store.
+* Displays advertisements information for the business owner of their store and edit
+
+* Business Owner profile view and edit
 
 * Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores.
 
