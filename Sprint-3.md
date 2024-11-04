@@ -6,7 +6,7 @@
 
 * Displays stores/advertisements information for the uniandes member and display in color or grayscale based on whether the store is open or closed at the current time.
 
-* Display the loyalty cards information for the uniandes member depending of their purchases with the app.
+* Display the loyalty cards information for the uniandes member depending of their purchases with the app (only kotlin).
 
 * Implements a QR code generator to improve user interaction and facilitate access to uniandes member information.
 
@@ -14,7 +14,7 @@
 
 * Business owner Displays advertisements information of their store and edit functionality
 
-* Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores.
+* Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores (only kotlin).
 
 ## List of all the implemented Business Questions for Sprint 3
 
@@ -23,6 +23,7 @@
 | BQ1 (JUAN) | 4 | What is the average number of people who shop in the stores on each day of the week? | This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
 | BQ2 (ALEJANDRO) | 4 | What are the most popular loyalty programs among users? | This BQ helps us identify which loyalty programs are most valued by users, allowing us to focus on the most effective advertisements so that each owner can take correctives if they want to do better. |
 | BQ3 (JEFFERSON) | 3 | What is the average number of effective app entries triggered by notifications of new discounts and promotions? | By analyzing how often users open the app after receiving a notification about new discounts or promotions, we can understand how well these notifications capture users' attention and prompt them to interact with the app. A high average could indicate that notifications are well-targeted and relevant, motivating users to explore deals and engage with the app regularly. Conversely, a low average might suggest the need for more personalized or compelling notifications to enhance their impact and increase user retention. |
+| BQ4 (Julian)| 2 | What is the average QR code access time? | It's important that users have access to the QR feature of the application quickly enough or else they will become annoyed by it. So this question allows the team to know if the qr render time is within the estimated times |
 
 ## List of all the implemented Eventual Connectivity Strategies
 
