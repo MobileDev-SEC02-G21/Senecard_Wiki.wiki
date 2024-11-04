@@ -202,15 +202,17 @@ The Flutter application uses Futures as its multithreading/concurrency strategy.
 
 ### kotlin
 
-To enhance the experience for business owners using our app, we’ve implemented a comprehensive caching strategy across all views. This feature focuses on ensuring offline accessibility, allowing users to view key data and navigate within the app even when they lose internet connection.
+To enhance the experience for business owners using our app, we’ve implemented a comprehensive caching strategy across all current views. This feature focuses on ensuring offline accessibility, allowing users to view key data and navigate within the app even when they lose internet connection.
 
 Here’s how the caching strategy works:
 
-Data Caching Across Views: Each time a business owner accesses a view (like the Advertisements or Profile sections), the app saves essential information locally on the device. This includes details such as profile information, advertisement images, and text. With this setup, if a user loses connection, the app can still show previously accessed data, allowing for a continuous browsing experience without needing to reconnect.
+Data Caching Across Views: Each time a business owner accesses a view (such as the Advertisements section), the app saves essential information locally on the device. This includes details such as advertisement images and content. With this setup, if a user loses connection, the app can still display previously accessed data, allowing for a continuous browsing experience without needing to reconnect.
 
-Displaying Cached Information Offline: In cases where connectivity is lost, the app will load the cached data for any view that the user previously accessed. This allows business owners to review important information, like their profile details and current advertisements, even in offline mode. Cached data provides a reliable fallback, keeping the experience as consistent as possible.
+Displaying Cached Information Offline: In cases where connectivity is lost, the app will load the cached data for any view that the user previously accessed. This allows business owners to review important information, like their current advertisements, even in offline mode. Cached data provides a reliable fallback, keeping the experience as consistent as possible.
 
-Access Restriction for Online-Dependent Features: For functionalities that require internet (like the QR scanner or updates to profile details), the app performs a quick connectivity check before proceeding. If there’s no connection, the app prevents access to these features and displays a “No Connection” message. This informs the user that they’ll need to reconnect to use these online-dependent functionalities, ensuring clarity and avoiding frustration from attempting actions that won’t succeed offline.
+Access Restriction for Online-Dependent Features: For functionalities that require internet (like the QR scanner), the app performs a quick connectivity check before proceeding. If there’s no connection, the app prevents access to these features and displays a “No Connection” message. This informs the user that they’ll need to reconnect to use these online-dependent functionalities, ensuring clarity and avoiding frustration from attempting actions that won’t succeed offline.
+
+This strategy ensures business owners have access to essential cached data while guiding them with prompts when they attempt online-only features in offline scenarios. Future updates will introduce additional optimizations to make the app faster and more efficient.t they’ll need to reconnect to use these online-dependent functionalities, ensuring clarity and avoiding frustration from attempting actions that won’t succeed offline.
 
 This strategy offers a stable and predictable experience by giving business owners access to cached data while restricting network-dependent functions in offline scenarios.
 
