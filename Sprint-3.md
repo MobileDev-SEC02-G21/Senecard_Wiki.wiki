@@ -301,6 +301,7 @@ The CacheService class (cache_service.dart) serves as the central component for 
 - Error handling and logging mechanisms
 
 **Storage implementation**
+
 <img width="515" alt="image" src="https://github.com/user-attachments/assets/c36a22c1-1085-45ec-8937-5c1d1d1bda74">
 
 **Offline Data Persistence**
