@@ -89,10 +89,9 @@
 | **System Response** | The system will display the advertisements list using previously cached data. |
 | **Possible Antipatterns** | #2 Stuck progress notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable functionality after connection recovery |
 | **Caching/Retrieving Strategy** | #3 Network falling back to cache |
-| **Storage Type** | Local database |
-| **Stored Data Type** | Advertisement Document |
+| **Storage Type** | Advertisement Document |
+| **Stored Data Type** | Advertisement details, images |
 | **Rationale** | Given that advertisements typically don’t change rapidly, it’s logical to display cached data, allowing business owners to view advertisements even when offline. |
-
 
 **Scenario 7**
 
@@ -101,8 +100,8 @@
 | **System Response** | The system will show a message indicating that the user should connect to the internet to load content initially. |
 | **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
-| **Storage Type** | App’s stored files |
-| **Stored Data Type** | Strings and XML |
+| **Storage Type** | Not Applicable |
+| **Stored Data Type** | None |
 | **Rationale** | Since no cached data is available, a message will guide the business owner to connect to the internet to load content, ensuring a friendly experience despite the lack of connectivity. |
 
 **Scenario 8**
@@ -115,6 +114,7 @@
 | **Stored Data Type** | None |
 | **Rationale** | The QR scanner requires real-time server validation, so without connectivity, the app cannot complete the scan. Displaying a clear message prevents user frustration and sets the expectation that scanning is only available online. |
 
+
 **Scenario 9**
 | **Event Description** | The business owner attempts to view the landing page but has no internet connection. |
 |:---------------------:|:--------------------------------------------------------------------------------------------------:|
@@ -125,6 +125,15 @@
 | **Stored Data Type** | Cached landing page content (static elements, images, announcements) |
 | **Rationale** | Since the landing page contains static information that can be cached, offline access to this view allows users to continue navigating without requiring a connection. The system informs users if certain live features are unavailable offline. |
 
+**Scenario 10**
+| **Event Description** | The business owner attempts to edit an advertisement but has no internet connection. |
+|:---------------------:|:--------------------------------------------------------------------------------------------------:|
+| **System Response** | The system will prevent editing from proceeding and display a popup message informing the user that an internet connection is required to edit advertisements. |
+| **Possible Antipatterns** | #3 Non-informative message, #5 Unavailable functionality after connection recovery |
+| **Caching/Retrieving Strategy** | No caching applicable for editing due to real-time server dependency |
+| **Storage Type** | Not applicable |
+| **Stored Data Type** | None |
+| **Rationale** | Editing advertisements requires an active internet connection to sync changes with the server. Displaying a message clarifies the need for connectivity and prevents confusion when attempting to edit offline. |
 
 ### Flutter
 
