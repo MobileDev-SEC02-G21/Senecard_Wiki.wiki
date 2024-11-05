@@ -53,24 +53,25 @@
 
 **Scenario 3**
 
-| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend/complete list and detail but has no internet connection. |
+| **Event Description** | The uniandes member wants to see the stores and advertisements recommendend/complete list and detail but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the restaurant lists but using old locally saved data. |
 | **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification, #5 Unavailable Functionality after Connection Recovery |
 | **Caching/Retrieving Strategy** | #3 Network falling back to cache |
 | **Storage Type** | Firebase cache |
 | **Stored Data Type** | Restaurant Documents, Advertisement Document, User Document |
-| **Rationale** | Given that the advertisement list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the business owner when there is no connectivity. |
+| **Rationale** | Given that the the stores and advertisements recommendend/complete list and detail list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the business owner when there is no connectivity. |
 
 **Scenario 4**
 
-| **Event Description** | The uniandes member wants to see the restaurant and advertisements recommendend/complete list and detail for the first time but has no internet connection. |
+| **Event Description** | The uniandes member wants to see the stores and advertisements recommendend/complete list and detail for the first time but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app.|
 | **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
 | **Caching/Retrieving Strategy** | #6 Generic fallback |
 | **Storage Type** | App's stored files with texts and icons. |
 | **Stored Data Type** | Strings and XML |
+| **Rationale** | View for first time the the stores and advertisements recommendend/complete list and detail requires an active internet connection to sync changes with the server. Displaying a message clarifies the need for connectivity and prevents confusion when attempting to view offline. |
 
 **Scenario 5**
 
@@ -134,7 +135,7 @@
 | **Caching/Retrieving Strategy** | No caching applicable for editing due to real-time server dependency |
 | **Storage Type** | Not applicable |
 | **Stored Data Type** | None |
-| **Rationale** | Editing advertisements requires an active internet connection to sync changes with the server. Displaying a message clarifies the need for connectivity and prevents confusion when attempting to edit offline. |
+| **Rationale** | View for first time the advertisements requires an active internet connection to sync changes with the server. Displaying a message clarifies the need for connectivity and prevents confusion when attempting to view offline. |
 
 ### Flutter
 
