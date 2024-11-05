@@ -64,17 +64,6 @@
 
 **Scenario 4**
 
-| **Event Description** | The uniandes member wants to see the stores and advertisements recommendend/complete list and detail for the first time but has no internet connection. |
-|:---------------------:|-|
-| **System Response** | The system will show a message indicating that the user should connect to the internet to initiate their experience with the app.|
-| **Possible Antipatterns** | #2 Stuck progress bar, #4 Lost content, #3 Non-informative message |
-| **Caching/Retrieving Strategy** | #6 Generic fallback |
-| **Storage Type** | App's stored files with texts and icons. |
-| **Stored Data Type** | Strings and XML |
-| **Rationale** | View for first time the the stores and advertisements recommendend/complete list and detail requires an active internet connection to sync changes with the server. Displaying a message clarifies the need for connectivity and prevents confusion when attempting to view offline. |
-
-**Scenario 5**
-
 | **Event Description** | The uniandes member wants to see their QR Code but has no internet connection. |
 |:---------------------:|-|
 | **System Response** | The system will still show the QR Code using locally saved data. |
@@ -84,7 +73,7 @@
 | **Stored Data Type** | User Document |
 | **Rationale** | Given that the qr code list is unlikely to change and the information rarely expires, it is logical to show this public-locally saved data for the uniandes member when there is no connectivity.  |
 
-**Scenario 6**
+**Scenario 5**
 
 | **Event Description** | The business owner wants to see their store’s advertisements but has no internet connection. |
 |:---------------------:|:-------------------------------------------------------------------------------------------------:|
@@ -95,7 +84,7 @@
 | **Stored Data Type** | Advertisement details, images |
 | **Rationale** | Given that advertisements typically don’t change rapidly, it’s logical to display cached data, allowing business owners to view advertisements even when offline. |
 
-**Scenario 7**
+**Scenario 6**
 
 | **Event Description** | The business owner wants to view their store’s advertisements for the first time but has no internet connection. |
 |:---------------------:|:--------------------------------------------------------------------------------------------------:|
@@ -106,7 +95,8 @@
 | **Stored Data Type** | None |
 | **Rationale** | Since no cached data is available, a message will guide the business owner to connect to the internet to load content, ensuring a friendly experience despite the lack of connectivity. |
 
-**Scenario 8**
+**Scenario 7**
+
 | **Event Description** | The business owner attempts to scan a QR code but has no internet connection. |
 |:---------------------:|:--------------------------------------------------------------------------------------------------:|
 | **System Response** | The system will prevent the scan from proceeding and display a popup message informing the user that an internet connection is required to use the QR scanner. |
@@ -116,8 +106,8 @@
 | **Stored Data Type** | None |
 | **Rationale** | The QR scanner requires real-time server validation, so without connectivity, the app cannot complete the scan. Displaying a clear message prevents user frustration and sets the expectation that scanning is only available online. |
 
+**Scenario 8**
 
-**Scenario 9**
 | **Event Description** | The business owner attempts to view the landing page but has no internet connection. |
 |:---------------------:|:--------------------------------------------------------------------------------------------------:|
 | **System Response** | The system will display the cached version of the landing page, allowing access to stored information, but features requiring a connection (e.g., live updates) will not be available. |
@@ -127,7 +117,8 @@
 | **Stored Data Type** | Cached landing page content (static elements, images, announcements) |
 | **Rationale** | Since the landing page contains static information that can be cached, offline access to this view allows users to continue navigating without requiring a connection. The system informs users if certain live features are unavailable offline. |
 
-**Scenario 10**
+**Scenario 9**
+
 | **Event Description** | The business owner attempts to edit an advertisement but has no internet connection. |
 |:---------------------:|:--------------------------------------------------------------------------------------------------:|
 | **System Response** | The system will prevent editing from proceeding and display a popup message informing the user that an internet connection is required to edit advertisements. |
