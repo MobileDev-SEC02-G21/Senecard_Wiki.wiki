@@ -266,6 +266,54 @@
 
 ### Kotlin
 
+# Analysis of the QR Code Implementation in the Application
+The QR code storage implementation in the Android application is structured across several classes, each with a specific purpose that integrates to provide robust and efficient functionality. Below are the key components of the code analyzed in detail:
+
+# 1. Overall Structure
+The code is organized into multiple classes:
+
+ActivityQRCodeUniandesMember: This is the main activity that handles the user interface for generating and displaying the QR code.
+ViewModelQRCodeUniandesMember: This class manages the business logic and data interaction, acting as an intermediary between the user interface and data storage.
+ViewModelQRCodeUniandesMemberFactory: This class is responsible for creating instances of the ViewModel, allowing for the necessary context injection.
+# 2. Use of SharedPreferences
+User ID storage is managed through SharedPreferences, allowing the data to persist even if the application is closed or the device is rebooted. This choice is appropriate since the user ID is a small piece of data that does not require a more complex storage system:
+
+Advantages:
+Simplicity: SharedPreferences is easy to implement and use.
+Persistence: It ensures that data remains accessible across application sessions.
+The saveUserId method stores the user ID in SharedPreferences, while getUserId retrieves it when there is no Internet connection.
+
+# 3. QR Code Generation and Handling
+The ViewModelQRCodeUniandesMember class is responsible for generating the QR code using the ZXing library. The generateQRCode method creates the QR code from the user ID:
+
+Error Handling: Exception handling is implemented to manage failures during QR code generation, notifying the user of any errors via a LiveData object that is observed in the activity.
+
+Caching: Once the QR code is generated, it is saved in the cache using the saveQRCodeToCache method, which converts the bitmap to a Base64 format for storage in SharedPreferences. This allows the QR code to be available even without an Internet connection.
+
+# 4. Connectivity Check
+The ActivityQRCodeUniandesMember class includes an isInternetAvailable method that checks for an active Internet connection before attempting to generate the QR code. This method uses ConnectivityManager to determine network status:
+
+Importance: This approach ensures that the initial QR code generation is performed with valid data, which enhances both security and user experience.
+# 5. Data Flow and Observers
+The MVVM design pattern is applied correctly, where the activity observes changes in the ViewModel:
+
+qrCodeBitmap: A LiveData object that notifies the user interface when the QR code has been generated and is ready to be displayed.
+error: A LiveData object that informs the user interface of any errors that occur during generation.
+This separation of concerns maintains a clear distinction between presentation logic and business logic.
+
+# 6. User Experience and Error Handling
+The implementation prioritizes user experience:
+
+Toast Notifications: These are used to inform users about the status of operations, such as if the user ID cannot be retrieved.
+Scenario Handling: It manages various scenarios, such as lack of Internet connectivity and QR code generation failures, ensuring that users understand what is happening.
+# 7. Conclusion and Final Considerations
+The QR code storage implementation in this Android application is a solid example of applying software design principles such as MVVM, separation of concerns, and efficient data and connectivity management.
+
+Some final considerations include:
+
+Scalability: While this solution is adequate for storing a single user ID, if more data needs to be stored in the future, it may be beneficial to consider a local database like Room.
+Security: While SharedPreferences is convenient, it is essential to implement additional measures to secure sensitive data, such as user IDs, against unauthorized access.
+In summary, this implementation effectively utilizes SharedPreferences and the MVVM pattern to create a smooth and reliable user experience, ensuring that users can access their QR codes efficiently, even when offline.
 ### Flutter
 
 The QR code storage implementation in our Flutter app uses SharedPreferences as its core storage solution. SharedPreferences is a lightweight, key-value storage system that's perfect for small pieces of data that need to persist across app sessions. In our case, we're storing just the user ID that's needed to generate the QR code, making SharedPreferences an ideal choice over more complex storage solutions. Our QR code system employs a "Network only, then Cache" storage strategy. This means that the first time a user needs their QR code, the app requires an internet connection to validate and generate it, storing the user ID in SharedPreferences only after successful network validation.
