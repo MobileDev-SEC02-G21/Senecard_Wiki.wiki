@@ -322,8 +322,7 @@ Future<void> _signInUser(BuildContext context) async {
    - With `connectivity_plus`, the app monitors network status and prevents actions like login from failing silently due to lack of internet. This approach supports eventual connectivity by ensuring the app only attempts network tasks when connectivity is available, thus enhancing reliability and user experience.
 
 
-In mobile applications, it’s common for users to have unstable or intermittent connections. The `connectivity_plus` package lets your app check the network status in real-time, allowing you to handle internet-dependent features more gracefully. By integrating these checks, you ensure that login attempts (or other network actions) are only made when the conditions are favorable, thus aligning with the principles of eventual connectivity and improving robustness.
-
+In mobile applications, it’s common for users to have unstable or intermittent connections. The `connectivity_plus` package lets your app check the network status in real-time, allowing you to handle internet-dependent features more gracefully.
 
 
 ## Local Storage Strategy
