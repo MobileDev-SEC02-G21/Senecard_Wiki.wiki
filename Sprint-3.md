@@ -308,13 +308,13 @@ In this app, only Dispatchers.Default is used, as coroutines handle compute-heav
 
 
 
-### Concurrency Strategy Using `Future` in Flutter
+### Concurrency Strategy Using `Future` 
 
 Handling asynchronous operations is crucial in mobile app development, especially in apps that rely on network connections for key functions like authentication and data synchronization with cloud databases (such as Firebase in this case). Flutter provides the `Future` type, which enables tasks to be executed asynchronously without blocking the user interface (UI), thereby enhancing the overall user experience.
 
-#### What is a `Future`, and Why is it Essential in Flutter?
+#### What is a `Future`, and Why is a good concurrency strategy ?
 
-A `Future` in Dart (the language of Flutter) is a promise that a value or error will be obtained at some point in the future. `Future` is fundamental in Flutter because it allows tasks to be executed in parallel without interrupting the UI’s execution. Instead of pausing the app to wait for a slow operation (such as fetching data from the network), Flutter continues running other tasks while the asynchronous operation completes in the background.
+A `Future` in Dart is a promise that a value or error will be obtained at some point in the future. `Future` is fundamental in Flutter because it allows tasks to be executed in parallel without interrupting the UI’s execution. Instead of pausing the app to wait for a slow operation (such as fetching data from the network), Flutter continues running other tasks while the asynchronous operation completes in the background.
 
 By implementing `Future` in an app, the user experience is kept smooth, particularly during long or uncertain tasks (for example, waiting for a Firebase response).
 
