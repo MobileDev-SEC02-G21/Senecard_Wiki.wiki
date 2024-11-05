@@ -264,9 +264,65 @@
 | **Stored Data Type** | N/A |
 | **Rationale** | 	This strategy is appropriate because a user shouldn’t be able to register the Schedule of his store without accessing the authentication services. |
 
-**example of eventual Conectivity in flutter by Andres Guerrero **
+### Using `connectivity_plus` for Eventual Connectivity in the login (on flutter) by Andres Guerrero
+
+The app incorporates the `connectivity_plus` package to detect internet availability, ensuring that actions requiring a network connection, such as signing in, are attempted only when there is a stable connection. Eventual connectivity is essential in mobile apps as users may have fluctuating internet access, and managing this gracefully improves user experience.
 
 ![WhatsApp Image 2024-11-04 at 11 46 00 PM](https://github.com/user-attachments/assets/0642f6ec-05c4-4dd2-aab7-49d731e890ed)
+
+#### Example of Eventual conectivuty in `_signInUser` Method with Connectivity Check (login By Andres Guerrero)
+
+```dart
+Future<void> _signInUser(BuildContext context) async {
+    if (_formKey.currentState?.validate() ?? false) {
+        // Check internet connection
+        var connectivityResult = await Connectivity().checkConnectivity();
+        if (connectivityResult == ConnectivityResult.none) {
+            // Show connection error dialog if there is no internet
+            showErrorConectionDialog(context);
+            return;
+        }
+
+        final email = emailController.text;
+        final password = passwordController.text;
+
+        // Show loading popup
+        showLoadingDialog(context);
+
+        try {
+            // Attempt to sign in using Firebase Auth
+            final user = await _firebaseAuthService.signInWithEmailAndPassword(email, password, context);
+
+            if (user != null) {
+                SnackbarHelper.showSnackBar("Logged In Successfully");
+                emailController.clear();
+                passwordController.clear();
+            } else {
+                showErrorDialog(context);
+            }
+        } catch (e) {
+            // Show sign-in error dialog
+            showErrorDialog(context);
+        }
+    }
+}
+```
+
+#### Step-by-Step Breakdown
+
+1. **Connection Check with `connectivity_plus`**:
+   - Before attempting login, `_signInUser` uses `connectivity_plus` to check the internet connection status. The line `await Connectivity().checkConnectivity()` returns the current connectivity state.
+   - If there’s no connection (`ConnectivityResult.none`), the method calls `showErrorConectionDialog`, a function that notifies the user that they need internet access to proceed. This avoids unnecessary sign-in attempts that would fail without a connection.
+
+2. **User Login Attempt**:
+   - Once connectivity is confirmed, the method proceeds with the login attempt using Firebase Authentication (`signInWithEmailAndPassword`). The use of `Future` allows this network-dependent task to run asynchronously, keeping the app responsive.
+   - If the sign-in is successful, the method provides feedback by clearing the input fields and showing a success message. Otherwise, it shows an error dialog.
+
+3. **Eventual Connectivity Advantage**:
+   - With `connectivity_plus`, the app monitors network status and prevents actions like login from failing silently due to lack of internet. This approach supports eventual connectivity by ensuring the app only attempts network tasks when connectivity is available, thus enhancing reliability and user experience.
+
+
+In mobile applications, it’s common for users to have unstable or intermittent connections. The `connectivity_plus` package lets your app check the network status in real-time, allowing you to handle internet-dependent features more gracefully. By integrating these checks, you ensure that login attempts (or other network actions) are only made when the conditions are favorable, thus aligning with the principles of eventual connectivity and improving robustness.
 
 
 
