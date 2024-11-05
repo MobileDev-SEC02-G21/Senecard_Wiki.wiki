@@ -264,6 +264,12 @@
 | **Stored Data Type** | N/A |
 | **Rationale** | 	This strategy is appropriate because a user shouldn’t be able to register the Schedule of his store without accessing the authentication services. |
 
+**example of eventual Conectivity in flutter by Andres Guerrero **
+
+![WhatsApp Image 2024-11-04 at 11 46 00 PM](https://github.com/user-attachments/assets/0642f6ec-05c4-4dd2-aab7-49d731e890ed)
+
+
+
 ## Local Storage Strategy
 
 ### Kotlin
