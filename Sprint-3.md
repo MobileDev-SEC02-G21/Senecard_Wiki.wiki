@@ -399,6 +399,60 @@ By implementing `Future` in an app, the user experience is kept smooth, particul
    - The app can manage multiple network requests and Firebase queries concurrently. This reduces the perceived wait time for the user and improves overall efficiency, as processing cycles aren’t wasted waiting for a single response before executing other tasks.
 
 
+![WhatsApp Image 2024-11-04 at 11 49 03 PM](https://github.com/user-attachments/assets/fd562e6a-66f6-4b08-87f0-ac3dc85a25bd)
+
+### Example in code of `_selectTime` and `_saveSchedule` Methods with `Future` for Concurrency on registerownerStoreHorario_screen.dart
+
+In Flutter, `Future` is an essential tool for handling asynchronous tasks, enabling concurrent operations without blocking the main UI thread. The following methods, `_selectTime` and `_saveSchedule`, both use `Future` to ensure that time-intensive tasks can run in the background while maintaining a smooth, responsive user interface.
+
+#### 1. `_selectTime` Method
+
+```dart
+Future<void> _selectTime(BuildContext context, String day, bool isOpening) async {
+    final TimeOfDay? picked = await showTimePicker(
+      context: context,
+      initialTime: isOpening ? _openingTimes[day]! : _closingTimes[day]!,
+    );
+
+    if (picked != null) {
+      setState(() {
+        if (isOpening) {
+          _openingTimes[day] = picked;
+        } else {
+          _closingTimes[day] = picked;
+        }
+      });
+    }
+}
+```
+
+- **Purpose**: The `_selectTime` method allows the user to pick opening and closing hours for each day.
+- **Role of `Future`**: This method uses a `Future` to handle the time selection dialog (`showTimePicker`) asynchronously. When the user interacts with the time picker, `await` pauses the function’s execution, waiting for the user’s input. Meanwhile, other parts of the UI remain responsive. The `Future<void>` return type is used because the function performs a task without returning a value, focusing solely on updating the app’s state.
+- **Concurrency Benefit**: By using a `Future`, the time selection occurs concurrently with other app processes, preventing UI blocking. This ensures that the app remains responsive, even as the user interacts with time selection.
+
+#### 2. `_saveSchedule` Method
+
+```dart
+Future<void> _saveSchedule() async {
+    Map<String, List<int>> schedule = {};
+
+    _openingTimes.forEach((day, openingTime) {
+      final closingTime = _closingTimes[day];
+      schedule[day.toLowerCase()] = [
+        openingTime!.hour,
+        closingTime!.hour,
+      ];
+    });
+    showLoadingDialog(context);
+    // The rest of the method for saving data follows...
+}
+```
+
+- **Purpose**: The `_saveSchedule` method compiles the selected opening and closing hours and saves them to Firebase.
+- **Role of `Future`**: Here, `Future` is used to handle potentially time-consuming actions, such as fetching or saving data to Firebase. By declaring this method as `async`, we can use `await` for network-dependent actions, like saving data, without freezing the UI. 
+- **Concurrency Benefit**: The use of `Future` allows `_saveSchedule` to handle database interactions in the background. This enables the app to show a loading dialog while waiting for Firebase responses. When data saving is complete, the dialog closes, and the user receives feedback. Concurrency here ensures that the app is not blocked during database operations, providing a smoother experience.
+
+
 ## Caching Strategy
 
 ### kotlin
