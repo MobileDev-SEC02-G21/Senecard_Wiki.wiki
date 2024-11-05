@@ -315,6 +315,16 @@ Some final considerations include:
 Scalability: While this solution is adequate for storing a single user ID, if more data needs to be stored in the future, it may be beneficial to consider a local database like Room.
 Security: While SharedPreferences is convenient, it is essential to implement additional measures to secure sensitive data, such as user IDs, against unauthorized access.
 In summary, this implementation effectively utilizes SharedPreferences and the MVVM pattern to create a smooth and reliable user experience, ensuring that users can access their QR codes efficiently, even when offline.
+
+![image](https://github.com/user-attachments/assets/5d9952c8-6832-4a04-b2dd-43ae9d72ba80)
+![image](https://github.com/user-attachments/assets/3cc5333f-3d65-4514-8c75-351d8c49f6e4)
+![image](https://github.com/user-attachments/assets/8fa39aad-0899-435a-bc2f-7fbeb7b17d90)
+![image](https://github.com/user-attachments/assets/3348b317-ff8d-4944-8746-bced7a3f9888)
+![image](https://github.com/user-attachments/assets/1463d470-c474-4c4b-b414-e8a4b21274ff)
+![image](https://github.com/user-attachments/assets/88b4420b-ec1d-4b7b-9cf1-1f1e980e996f)
+
+
+
 ### Flutter
 
 The QR code storage implementation in our Flutter app uses SharedPreferences as its core storage solution. SharedPreferences is a lightweight, key-value storage system that's perfect for small pieces of data that need to persist across app sessions. In our case, we're storing just the user ID that's needed to generate the QR code, making SharedPreferences an ideal choice over more complex storage solutions. Our QR code system employs a "Network only, then Cache" storage strategy. This means that the first time a user needs their QR code, the app requires an internet connection to validate and generate it, storing the user ID in SharedPreferences only after successful network validation.
