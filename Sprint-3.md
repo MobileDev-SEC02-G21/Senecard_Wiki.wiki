@@ -352,4 +352,4 @@ During offline mode:
 
 ## Ethics Video
 
-The video was uploaded in the next link: [Ethics Video Link][(www.google.com)](https://youtu.be/RnY-BbiTF-c?si=YADFFGrqxNWfb9z0)
+The video was uploaded in the next link: [Ethics Video Link](https://youtu.be/RnY-BbiTF-c?si=YADFFGrqxNWfb9z0)
