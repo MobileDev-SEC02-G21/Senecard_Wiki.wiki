@@ -237,6 +237,8 @@
 | **Storage Type** | N/A |
 | **Stored Data Type** | N/A |
 | **Rationale** | 	This strategy is appropriate because a user shouldn’t be able to register without accessing the authentication services. |
+
+
 **Scenario 11** Andres Guerrero
 
 | **Event Description** | The user wants to register his store but has no internet connection. |
@@ -247,6 +249,8 @@
 | **Storage Type** | N/A |
 | **Stored Data Type** | N/A |
 | **Rationale** | 	This strategy is appropriate because a user shouldn’t be able to register his store without accessing the authentication services. |
+
+
 **Scenario 12** Andres Guerrero
 
 | **Event Description** | The user wants to register the Schedule of his store but has no internet connection. |
@@ -303,7 +307,31 @@ In this app, only Dispatchers.Default is used, as coroutines handle compute-heav
 ### Flutter
 
 
-The Flutter application uses Futures as its multithreading/concurrency strategy. Futures allow the app to continue its main process while another process happens simultaneously.
+
+### Concurrency Strategy Using `Future` in Flutter
+
+Handling asynchronous operations is crucial in mobile app development, especially in apps that rely on network connections for key functions like authentication and data synchronization with cloud databases (such as Firebase in this case). Flutter provides the `Future` type, which enables tasks to be executed asynchronously without blocking the user interface (UI), thereby enhancing the overall user experience.
+
+#### What is a `Future`, and Why is it Essential in Flutter?
+
+A `Future` in Dart (the language of Flutter) is a promise that a value or error will be obtained at some point in the future. `Future` is fundamental in Flutter because it allows tasks to be executed in parallel without interrupting the UI’s execution. Instead of pausing the app to wait for a slow operation (such as fetching data from the network), Flutter continues running other tasks while the asynchronous operation completes in the background.
+
+By implementing `Future` in an app, the user experience is kept smooth, particularly during long or uncertain tasks (for example, waiting for a Firebase response).
+
+#### Key Reasons for Using `Future` in the Concurrency Strategy of this Application
+
+1. **Smooth Interaction with the UI**:
+   - One of the biggest advantages of `Future` is that it allows resource-intensive tasks to run in the background while the UI remains interactive. In other words, login, authentication, and Firestore synchronization can all take place without causing the UI to freeze.
+
+2. **Efficient Handling of Network-Dependent Operations**:
+   - Authentication and data queries in Firebase are network-dependent and may have unpredictable response times. Using `Future`, these tasks run in parallel with the user’s interaction and only complete when a result is available, whether successful or not.
+
+3. **Scalability and Maintenance**:
+   - By implementing `Future`, more asynchronous tasks can be added in the future without the need to restructure the app. Additionally, Flutter enables error handling within `Future`, which is essential for the stability and error management capability of the app in a real-world environment.
+
+4. **Performance Optimization**:
+   - The app can manage multiple network requests and Firebase queries concurrently. This reduces the perceived wait time for the user and improves overall efficiency, as processing cycles aren’t wasted waiting for a single response before executing other tasks.
+
 
 ## Caching Strategy
 
