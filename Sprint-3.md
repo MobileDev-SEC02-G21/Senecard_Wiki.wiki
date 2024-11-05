@@ -216,6 +216,47 @@
 | **Storage Type** | Firebase cache |
 | **Stored Data Type** | Advertisement Document |
 
+**Scenario 9** Andres Guerrero
+
+| **Event Description** | The user wants to log in but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that to log in they must connect to the internet ("No Se pudo completar la acción, porque no existe conexión a internet,\n conectesé e intenté de nuevo." |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification |
+| **Caching/Retrieving Strategy** | #6 Generic fallback |
+| **Storage Type** | N/A |
+| **Stored Data Type** | N/A |
+| **Rationale** | This strategy is appropriate because a user shouldn't be able to log in without accessing the authentication services. |
+
+**Scenario 10** Andres Guerrero
+
+| **Event Description** | The user wants to register but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that to log in they must connect to the internet. |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification |
+| **Caching/Retrieving Strategy** | #6 Generic fallback |
+| **Storage Type** | N/A |
+| **Stored Data Type** | N/A |
+| **Rationale** | 	This strategy is appropriate because a user shouldn’t be able to register without accessing the authentication services. |
+**Scenario 11** Andres Guerrero
+
+| **Event Description** | The user wants to register his store but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that to log in they must connect to the internet. |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification |
+| **Caching/Retrieving Strategy** | #6 Generic fallback |
+| **Storage Type** | N/A |
+| **Stored Data Type** | N/A |
+| **Rationale** | 	This strategy is appropriate because a user shouldn’t be able to register his store without accessing the authentication services. |
+**Scenario 12** Andres Guerrero
+
+| **Event Description** | The user wants to register the Schedule of his store but has no internet connection. |
+|:---------------------:|-|
+| **System Response** | The system will show a message indicating that to log in they must connect to the internet. |
+| **Possible Antipatterns** | #2 Stuck Progress Notification, #3 Non-informative message, #4 Non-existent response notification |
+| **Caching/Retrieving Strategy** | #6 Generic fallback |
+| **Storage Type** | N/A |
+| **Stored Data Type** | N/A |
+| **Rationale** | 	This strategy is appropriate because a user shouldn’t be able to register the Schedule of his store without accessing the authentication services. |
 
 ## Local Storage Strategy
 
