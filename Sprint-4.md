@@ -1,4 +1,9 @@
 # Value Proposition Justification
+Senecard offers a comprehensive platform that bridges the gap between local businesses and the Universidad de Los Andes community, addressing visibility challenges for merchants and access issues for students and faculty. Through its implemented features—such as virtual loyalty cards, QR-based discount validation, and an accessible store catalog—the app enhances the shopping experience for users while promoting customer retention for merchants.
+
+The app's freemium revenue model, which includes subscription-based premium features and transaction-based fees, ensures scalability and profitability by monetizing both user engagement and commercial activity. Implemented business questions, like tracking user engagement and discount redemption rates, provide actionable insights for merchants to refine their promotional strategies. Collected data further supports personalized marketing and enhances the user experience by tailoring recommendations and offers.
+
+Ultimately, Senecard delivers value by fostering a more interconnected commercial ecosystem, offering students and faculty affordable and convenient shopping options while enabling local businesses to expand their customer base and grow sustainably.
 
 # Micro-Optimizations
 
