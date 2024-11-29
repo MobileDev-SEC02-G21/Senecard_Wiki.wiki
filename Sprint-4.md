@@ -7,8 +7,10 @@
 ### QR Scanner Business Owner (Juan Serrano)
 
 One of the most critical features of our app is the QR scanner. However, it has historically required the most refactoring to ensure it remains efficient and doesn't cause the app to crash due to performance issues. Despite the extensive revisions made, the QR scanner still presents some challenges in this latest version.
+![image](https://github.com/user-attachments/assets/cdc5b352-d785-4fbf-a064-3a445c7edff6)
 
-![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
+
+
 
 As shown in the image, there is a noticeable CPU spike when the QR scanner functionality is in use. This spike occurs during the sequence of opening the scanner, processing the input, and transitioning to the success view. Once the success view is reached, the app proceeds to update the database. While database updates used to cause efficiency problems, these were resolved during Sprint 3, and the performance in this area is now much more stable.
 
@@ -51,6 +53,9 @@ With the main performance bottleneck identified, we can now explore potential mi
   Add checks to confirm whether dialogs are showing before attempting to dismiss them, reducing unnecessary UI operations and ensuring stability.
 
 ---
+final state of performance
+![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
+As shown in the picture, the performance has improved significantly, particularly because we no longer see the spike to 100% CPU usage that was a major concern in the original version. This improvement confirms that the QR scanner is no longer the most resource-intensive component of the business owner views. 
 
 # New Features
 
