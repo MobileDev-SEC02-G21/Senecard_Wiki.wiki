@@ -8,7 +8,7 @@ As shown in the image, there is a noticeable CPU spike when the QR scanner funct
 
 With the main performance bottleneck identified, we can now explore potential micro-optimizations to enhance the QR scanner's performance.
 
-## **1. Dialog Lazy Initialization**
+### **1. Dialog Lazy Initialization**
 - **Problem**:  
   Dialogs (`loadingDialog`, `informationDialog`, and `errorDialog`) are eagerly created during `onCreate()`, consuming memory even if they are never used.
   
@@ -16,7 +16,7 @@ With the main performance bottleneck identified, we can now explore potential mi
   Use lazy initialization to create dialogs only when they are accessed for the first time. This reduces memory usage and avoids unnecessary initialization.
 
 
-## **2. Cache Camera Initialization**
+### **2. Cache Camera Initialization**
 - **Problem**:  
   The `initializeCamera()` method may be called multiple times if permissions are repeatedly requested or the lifecycle methods are triggered, leading to redundant operations.
 
@@ -25,7 +25,7 @@ With the main performance bottleneck identified, we can now explore potential mi
 
 
 
-## **3. Optimize Repeating Tasks with Lifecycle Awareness**
+### **3. Optimize Repeating Tasks with Lifecycle Awareness**
 - **Problem**:  
   The `startRepeatingConnectionCheck()` loop continues running even when the activity is paused, leading to unnecessary resource consumption.
 
@@ -33,7 +33,7 @@ With the main performance bottleneck identified, we can now explore potential mi
   Use `lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED)` to ensure the loop runs only when the activity is in the foreground, pausing automatically when the activity is inactive.
 
 
-## **4. Minimize UI Updates in Dialog Management**
+### **4. Minimize UI Updates in Dialog Management**
 - **Problem**:  
   Dismissing dialogs in `onPause()` without checking their visibility can result in redundant operations or potential errors.
 
