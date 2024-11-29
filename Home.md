@@ -19,3 +19,5 @@ Here in this wiki you will find the deliverables for the Mobiles Development cou
 [Sprint 2](https://github.com/MobileDev-SEC02-G21/Senecard_Wiki/wiki/Sprint-2)
 
 [Sprint 3](https://github.com/MobileDev-SEC02-G21/Senecard_Wiki/wiki/Sprint-3)
+
+[Sprint 4](https://github.com/MobileDev-SEC02-G21/Senecard_Wiki/wiki/Sprint-4)
