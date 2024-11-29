@@ -1,47 +1,61 @@
-# Microptimizations
-## Kotlin QR SCanner Business Owner (Juan Serrano):
+# Micro-Optimizations
+
+## Kotlin
+
+### QR Scanner Business Owner (Juan Serrano)
 
 One of the most critical features of our app is the QR scanner. However, it has historically required the most refactoring to ensure it remains efficient and doesn't cause the app to crash due to performance issues. Despite the extensive revisions made, the QR scanner still presents some challenges in this latest version.
+
 ![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
+
 As shown in the image, there is a noticeable CPU spike when the QR scanner functionality is in use. This spike occurs during the sequence of opening the scanner, processing the input, and transitioning to the success view. Once the success view is reached, the app proceeds to update the database. While database updates used to cause efficiency problems, these were resolved during Sprint 3, and the performance in this area is now much more stable.
 
 With the main performance bottleneck identified, we can now explore potential micro-optimizations to enhance the QR scanner's performance.
 
-### **1. Dialog Lazy Initialization**
+---
+
+### 1. Dialog Lazy Initialization
 - **Problem**:  
-  Dialogs (`loadingDialog`, `informationDialog`, and `errorDialog`) are eagerly created during `onCreate()`, consuming memory even if they are never used.
+  Dialogs (loadingDialog, informationDialog, and errorDialog) are eagerly created during onCreate(), consuming memory even if they are never used.
   
 - **Solution**:  
   Use lazy initialization to create dialogs only when they are accessed for the first time. This reduces memory usage and avoids unnecessary initialization.
 
+---
 
-### **2. Cache Camera Initialization**
+### 2. Cache Camera Initialization
 - **Problem**:  
-  The `initializeCamera()` method may be called multiple times if permissions are repeatedly requested or the lifecycle methods are triggered, leading to redundant operations.
+  The initializeCamera() method may be called multiple times if permissions are repeatedly requested or the lifecycle methods are triggered, leading to redundant operations.
 
 - **Solution**:  
-  Introduce a flag (`isCameraInitialized`) to track if the camera is already initialized, ensuring the method executes only once.
+  Introduce a flag (isCameraInitialized) to track if the camera is already initialized, ensuring the method executes only once.
 
+---
 
-
-### **3. Optimize Repeating Tasks with Lifecycle Awareness**
+### 3. Optimize Repeating Tasks with Lifecycle Awareness
 - **Problem**:  
-  The `startRepeatingConnectionCheck()` loop continues running even when the activity is paused, leading to unnecessary resource consumption.
+  The startRepeatingConnectionCheck() loop continues running even when the activity is paused, leading to unnecessary resource consumption.
 
 - **Solution**:  
-  Use `lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED)` to ensure the loop runs only when the activity is in the foreground, pausing automatically when the activity is inactive.
+  Use lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) to ensure the loop runs only when the activity is in the foreground, pausing automatically when the activity is inactive.
 
+---
 
-### **4. Minimize UI Updates in Dialog Management**
+### 4. Minimize UI Updates in Dialog Management
 - **Problem**:  
-  Dismissing dialogs in `onPause()` without checking their visibility can result in redundant operations or potential errors.
+  Dismissing dialogs in onPause() without checking their visibility can result in redundant operations or potential errors.
 
 - **Solution**:  
   Add checks to confirm whether dialogs are showing before attempting to dismiss them, reducing unnecessary UI operations and ensuring stability.
 
+---
 
 # New Features
+
 ## Kotlin
 
+---
+
 # Business Questions
+
 ## Kotlin
