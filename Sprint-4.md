@@ -71,4 +71,7 @@ We as a group decided to implement the functionality and views required for Edit
 
 # Business Questions
 
-## Kotlin
+## Juan Serrano
+BQ15 (Type 4):
+Question: What is the optimal size of loyalty cards (e.g., 5 stamps, 10 stamps) for maximizing user engagement across different store categories?
+Explanation: This question analyzes which loyalty card configurations encourage the highest participation and redemption rates based on the category of the store. Understanding these trends allows businesses to tailor their loyalty programs to align with user preferences and behaviors, increasing the effectiveness of the loyalty system and driving repeat visits to their stores.
