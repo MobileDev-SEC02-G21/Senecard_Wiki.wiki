@@ -64,7 +64,8 @@ As shown in the picture, the performance has improved significantly, particularl
 
 # New Features
 
-## Kotlin
+## Business Owner
+We as a group decided to implement the functionality and views required for Edit Business Owner profile and will be using local storage for the eventual connectivity strategy
 
 ---
 
