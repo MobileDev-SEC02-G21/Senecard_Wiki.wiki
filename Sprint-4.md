@@ -1,6 +1,5 @@
 # Microptimizations
-## Kotlin
-Juan Serrano:
+## Kotlin QR SCanner Business Owner (Juan Serrano):
 
 One of the most critical features of our app is the QR scanner. However, it has historically required the most refactoring to ensure it remains efficient and doesn't cause the app to crash due to performance issues. Despite the extensive revisions made, the QR scanner still presents some challenges in this latest version.
 ![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
