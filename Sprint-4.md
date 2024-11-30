@@ -54,6 +54,14 @@
 |:---------:|:----:|----------|-------------|
 | BQ1 (JUAN) | 4 | What is the optimal size of loyalty cards (e.g., 5 stamps, 10 stamps) for maximizing user engagement across different store categories? | This question analyzes which loyalty card configurations encourage the highest participation and redemption rates based on the category of the store. Understanding these trends allows businesses to tailor their loyalty programs to align with user preferences and behaviors, increasing the effectiveness of the loyalty system and driving repeat visits to their stores. |
 
+# Value Proposition Justification
+
+Senecard offers a comprehensive platform that bridges the gap between local businesses and the Universidad de Los Andes community, addressing visibility challenges for merchants and access issues for students and faculty. Through its implemented features—such as virtual loyalty cards, QR-based discount validation, and an accessible store catalog—the app enhances the shopping experience for users while promoting customer retention for merchants.
+
+The app's freemium revenue model, which includes subscription-based premium features and transaction-based fees, ensures scalability and profitability by monetizing both user engagement and commercial activity. Implemented business questions, like tracking user engagement and discount redemption rates, provide actionable insights for merchants to refine their promotional strategies. Collected data further supports personalized marketing and enhances the user experience by tailoring recommendations and offers.
+
+Ultimately, Senecard delivers value by fostering a more interconnected commercial ecosystem, offering students and faculty affordable and convenient shopping options while enabling local businesses to expand their customer base and grow sustainably.
+
 # Micro-Optimizations
 
 ## Kotlin
@@ -111,10 +119,3 @@ final state of performance
 ![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
 As shown in the picture, the performance has improved significantly, particularly because we no longer see the spike to 100% CPU usage that was a major concern in the original version. This improvement confirms that the QR scanner is no longer the most resource-intensive component of the business owner views. 
 
-# Value Proposition Justification
-
-Senecard offers a comprehensive platform that bridges the gap between local businesses and the Universidad de Los Andes community, addressing visibility challenges for merchants and access issues for students and faculty. Through its implemented features—such as virtual loyalty cards, QR-based discount validation, and an accessible store catalog—the app enhances the shopping experience for users while promoting customer retention for merchants.
-
-The app's freemium revenue model, which includes subscription-based premium features and transaction-based fees, ensures scalability and profitability by monetizing both user engagement and commercial activity. Implemented business questions, like tracking user engagement and discount redemption rates, provide actionable insights for merchants to refine their promotional strategies. Collected data further supports personalized marketing and enhances the user experience by tailoring recommendations and offers.
-
-Ultimately, Senecard delivers value by fostering a more interconnected commercial ecosystem, offering students and faculty affordable and convenient shopping options while enabling local businesses to expand their customer base and grow sustainably.
