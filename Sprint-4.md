@@ -69,10 +69,8 @@ Ultimately, Senecard delivers value by fostering a more interconnected commercia
 ### QR Scanner Business Owner (Juan Serrano)
 
 One of the most critical features of our app is the QR scanner. However, it has historically required the most refactoring to ensure it remains efficient and doesn't cause the app to crash due to performance issues. Despite the extensive revisions made, the QR scanner still presents some challenges in this latest version.
+
 ![image](https://github.com/user-attachments/assets/cdc5b352-d785-4fbf-a064-3a445c7edff6)
-
-
-
 
 As shown in the image, there is a noticeable CPU spike when the QR scanner functionality is in use. This spike occurs during the sequence of opening the scanner, processing the input, and transitioning to the success view. Once the success view is reached, the app proceeds to update the database. While database updates used to cause efficiency problems, these were resolved during Sprint 3, and the performance in this area is now much more stable.
 
@@ -80,7 +78,8 @@ With the main performance bottleneck identified, we can now explore potential mi
 
 ---
 
-#### 1. Dialog Lazy Initialization
+**1. Dialog Lazy Initialization**
+
 - **Problem**:  
   Dialogs (loadingDialog, informationDialog, and errorDialog) are eagerly created during onCreate(), consuming memory even if they are never used.
   
@@ -89,7 +88,8 @@ With the main performance bottleneck identified, we can now explore potential mi
 
 ---
 
-#### 2. Cache Camera Initialization
+**2. Cache Camera Initialization**
+
 - **Problem**:  
   The initializeCamera() method may be called multiple times if permissions are repeatedly requested or the lifecycle methods are triggered, leading to redundant operations.
 
@@ -98,7 +98,8 @@ With the main performance bottleneck identified, we can now explore potential mi
 
 ---
 
-#### 3. Optimize Repeating Tasks with Lifecycle Awareness
+**3. Optimize Repeating Tasks with Lifecycle Awareness**
+
 - **Problem**:  
   The startRepeatingConnectionCheck() loop continues running even when the activity is paused, leading to unnecessary resource consumption.
 
@@ -107,7 +108,8 @@ With the main performance bottleneck identified, we can now explore potential mi
 
 ---
 
-#### 4. Minimize UI Updates in Dialog Management
+**4. Minimize UI Updates in Dialog Management**
+
 - **Problem**:  
   Dismissing dialogs in onPause() without checking their visibility can result in redundant operations or potential errors.
 
@@ -115,6 +117,7 @@ With the main performance bottleneck identified, we can now explore potential mi
   Add checks to confirm whether dialogs are showing before attempting to dismiss them, reducing unnecessary UI operations and ensuring stability.
 
 ---
+
 final state of performance
 ![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
 As shown in the picture, the performance has improved significantly, particularly because we no longer see the spike to 100% CPU usage that was a major concern in the original version. This improvement confirms that the QR scanner is no longer the most resource-intensive component of the business owner views. 
