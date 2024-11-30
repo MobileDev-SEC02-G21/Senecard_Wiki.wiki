@@ -76,49 +76,22 @@ As shown in the image, there is a noticeable CPU spike when the QR scanner funct
 
 With the main performance bottleneck identified, we can now explore potential micro-optimizations to enhance the QR scanner's performance:
 
----
+| Situtation | Problem | Proposed solution |
+|:----------:|:-------:|:-----------------:|
+| Dialog Lazy Initialization | Dialogs (loadingDialog, informationDialog, and errorDialog) are eagerly created during onCreate(), consuming memory even if they are never used. | Use lazy initialization to create dialogs only when they are accessed for the first time. This reduces memory usage and avoids unnecessary initialization. |
+| Cache Camera Initialization | The initializeCamera() method may be called multiple times if permissions are repeatedly requested or the lifecycle methods are triggered, leading to redundant operations. | Introduce a flag (isCameraInitialized) to track if the camera is already initialized, ensuring the method executes only once. |
+| Optimize Repeating Tasks with Lifecycle Awareness | The startRepeatingConnectionCheck() loop continues running even when the activity is paused, leading to unnecessary resource consumption. | Use lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) to ensure the loop runs only when the activity is in the foreground, pausing automatically when the activity is inactive. |
+| Minimize UI Updates in Dialog Management | Dismissing dialogs in onPause() without checking their visibility can result in redundant operations or potential errors. | Add checks to confirm whether dialogs are showing before attempting to dismiss them, reducing unnecessary UI operations and ensuring stability.
 
-**1. Dialog Lazy Initialization**
+**final state of performance**
 
-- **Problem**:  
-  Dialogs (loadingDialog, informationDialog, and errorDialog) are eagerly created during onCreate(), consuming memory even if they are never used.
-  
-- **Solution**:  
-  Use lazy initialization to create dialogs only when they are accessed for the first time. This reduces memory usage and avoids unnecessary initialization.
-
----
-
-**2. Cache Camera Initialization**
-
-- **Problem**:  
-  The initializeCamera() method may be called multiple times if permissions are repeatedly requested or the lifecycle methods are triggered, leading to redundant operations.
-
-- **Solution**:  
-  Introduce a flag (isCameraInitialized) to track if the camera is already initialized, ensuring the method executes only once.
-
----
-
-**3. Optimize Repeating Tasks with Lifecycle Awareness**
-
-- **Problem**:  
-  The startRepeatingConnectionCheck() loop continues running even when the activity is paused, leading to unnecessary resource consumption.
-
-- **Solution**:  
-  Use lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) to ensure the loop runs only when the activity is in the foreground, pausing automatically when the activity is inactive.
-
----
-
-**4. Minimize UI Updates in Dialog Management**
-
-- **Problem**:  
-  Dismissing dialogs in onPause() without checking their visibility can result in redundant operations or potential errors.
-
-- **Solution**:  
-  Add checks to confirm whether dialogs are showing before attempting to dismiss them, reducing unnecessary UI operations and ensuring stability.
-
----
-
-final state of performance
 ![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
+
 As shown in the picture, the performance has improved significantly, particularly because we no longer see the spike to 100% CPU usage that was a major concern in the original version. This improvement confirms that the QR scanner is no longer the most resource-intensive component of the business owner views. 
+
+## Flutter
+
+# Video Ethics
+
+# Video Bono
 
