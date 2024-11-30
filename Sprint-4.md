@@ -20,11 +20,22 @@
 
 **Sprint 4**
 
-*
+* Finish the implement the manage of user (create, read, update, delete) with the view profile section.
 
 *
 
 ## List of all the implemented Business Questions
+
+**Sprint 2**
+
+| BQ Number | Type | Question | Explanation |
+|:---------:|:----:|----------|-------------|
+| BQ1 (JEFFERSON) | 2 | What is the average QR code access time? | It's important that users have access to the QR feature of the application quickly enough or else they will become annoyed by it. |
+| BQ2 (ALEJANDRO) | 4 | What are the most and the least consulted stores in the app? | The information provided by this question is valuable for the businesses that are associated with the application. |
+| BQ3 (ANDRES GUERRERO) | 5 | What is  the average app usage time? | The reason behind doing this question is to determine if the app is working correctly and if the user is satisfied with it.  This is a Type 5 question because it includes components of both Type 1 and Type 2 questions. |
+| BQ4 (JUAN) | 4 | What is the distribution of the clicked advertisements and which are the most clicked? |This question focuses on analyzing user interaction with advertisements in the app, particularly how often they are clicked. The distribution of clicks across different ads will help businesses understand which ads are performing better in terms of user engagement. Note: This is a new business question we formulated to tackle a new indetified need. |
+| BQ5 (ANDRES GARCIA) | 1 | Which are the schedules of opening and closing of the stores of the app|Questions that seek descriptive data or basic information. In this case, it involves obtaining information about operating hours, which is essential for understanding the business's functionality and how it relates to the users of the application. |
+| BQ6 (JULIAN) | 4 | Which are the stores have the best ranking in the app and which is the distribution of the store ranking | To identify the stores with the best ranking in the app and their distribution, we will analyze user ratings and reviews. This will help us determine the top-performing stores based on customer satisfaction and loyalty. Understanding the ranking distribution will reveal how many stores fall into different performance categories, guiding marketing strategies and supporting improvements for lower-ranked stores. |
 
 **Sprint 3**
 
@@ -37,6 +48,11 @@
 | BQ5 (ANDRES GARCIA)| 4 | What is the frequency of discount cards according to their types?| It is crucial for the business to understand which types of discount cards are most effective, as this knowledge will allow them to target their application marketing towards businesses that operate within the same market segment, thereby generating increased profits. |
 | BQ6 (ANDRES GUERRERO)| 3 | Which core functionalities are not being used?| The metrics provided by this question allow us to recognize which features of the application are not used and eliminate or improve them to make them more attractive to users. |
 
+**Sprint 4**
+
+| BQ Number | Type | Question | Explanation |
+|:---------:|:----:|----------|-------------|
+| BQ1 (JUAN) | 4 | What is the optimal size of loyalty cards (e.g., 5 stamps, 10 stamps) for maximizing user engagement across different store categories? | This question analyzes which loyalty card configurations encourage the highest participation and redemption rates based on the category of the store. Understanding these trends allows businesses to tailor their loyalty programs to align with user preferences and behaviors, increasing the effectiveness of the loyalty system and driving repeat visits to their stores. |
 
 # Value Proposition Justification
 Senecard offers a comprehensive platform that bridges the gap between local businesses and the Universidad de Los Andes community, addressing visibility challenges for merchants and access issues for students and faculty. Through its implemented features—such as virtual loyalty cards, QR-based discount validation, and an accessible store catalog—the app enhances the shopping experience for users while promoting customer retention for merchants.
@@ -101,17 +117,3 @@ With the main performance bottleneck identified, we can now explore potential mi
 final state of performance
 ![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
 As shown in the picture, the performance has improved significantly, particularly because we no longer see the spike to 100% CPU usage that was a major concern in the original version. This improvement confirms that the QR scanner is no longer the most resource-intensive component of the business owner views. 
-
-# New Features
-
-## Business Owner
-We as a group decided to implement the functionality and views required for Edit Business Owner profile and will be using local storage for the eventual connectivity strategy
-
----
-
-# Business Questions
-
-## Juan Serrano
-BQ15 (Type 4):
-Question: What is the optimal size of loyalty cards (e.g., 5 stamps, 10 stamps) for maximizing user engagement across different store categories?
-Explanation: This question analyzes which loyalty card configurations encourage the highest participation and redemption rates based on the category of the store. Understanding these trends allows businesses to tailor their loyalty programs to align with user preferences and behaviors, increasing the effectiveness of the loyalty system and driving repeat visits to their stores.
