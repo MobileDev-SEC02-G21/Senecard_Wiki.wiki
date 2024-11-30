@@ -1,5 +1,7 @@
 ## List of all the implemented Features
 
+**Sprint 2 and 3 (are the same)**
+
 * Implements Firebase authentication with email/password providers for secure access.
 
 * Implements two different roles, uniandes member and business owner.
@@ -16,16 +18,24 @@
 
 * Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores (only kotlin).
 
+**Sprint 4**
+
+*
+
+*
+
 ## List of all the implemented Business Questions
+
+**Sprint 3**
 
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
 | BQ1 (JUAN) | 4 | What is the average number of people who shop in the stores on each day of the week? | This information is important because, in businesses like restaurants, reducing waste is essential to maximizing profits. By providing this insight, we can encourage them to maintain their presence on our app. |
 | BQ2 (ALEJANDRO) | 4 | What are the most popular loyalty programs among users? | This BQ helps us identify which loyalty programs are most valued by users, allowing us to focus on the most effective advertisements so that each owner can take correctives if they want to do better. |
 | BQ3 (JEFFERSON) | 3 | What is the average number of effective app entries triggered by notifications of new discounts and promotions? | By analyzing how often users open the app after receiving a notification about new discounts or promotions, we can understand how well these notifications capture users' attention and prompt them to interact with the app. A high average could indicate that notifications are well-targeted and relevant, motivating users to explore deals and engage with the app regularly. Conversely, a low average might suggest the need for more personalized or compelling notifications to enhance their impact and increase user retention. |
-| BQ4 (Julian)| 2 | What is the average QR code access time? | It's important that users have access to the QR feature of the application quickly enough or else they will become annoyed by it. So this question allows the team to know if the qr render time is within the estimated times, and take action to improve the user qr experience if needed. |
-| BQ5 (Andres Garcia)| 4 | What is the frequency of discount cards according to their types?| It is crucial for the business to understand which types of discount cards are most effective, as this knowledge will allow them to target their application marketing towards businesses that operate within the same market segment, thereby generating increased profits. |
-| BQ6 (Andres Guerero)| 3 | Which core functionalities are not being used?| The metrics provided by this question allow us to recognize which features of the application are not used and eliminate or improve them to make them more attractive to users. |
+| BQ4 (JULIAN)| 2 | What is the average QR code access time? | It's important that users have access to the QR feature of the application quickly enough or else they will become annoyed by it. So this question allows the team to know if the qr render time is within the estimated times, and take action to improve the user qr experience if needed. |
+| BQ5 (ANDRES GARCIA)| 4 | What is the frequency of discount cards according to their types?| It is crucial for the business to understand which types of discount cards are most effective, as this knowledge will allow them to target their application marketing towards businesses that operate within the same market segment, thereby generating increased profits. |
+| BQ6 (ANDRES GUERRERO)| 3 | Which core functionalities are not being used?| The metrics provided by this question allow us to recognize which features of the application are not used and eliminate or improve them to make them more attractive to users. |
 
 
 # Value Proposition Justification
