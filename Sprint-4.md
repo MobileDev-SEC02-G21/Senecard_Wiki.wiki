@@ -1,3 +1,23 @@
+## List of all the implemented Features
+
+* Implements Firebase authentication with email/password providers for secure access.
+
+* Implements two different roles, uniandes member and business owner.
+
+* Displays stores/advertisements information for the uniandes member and display in color or grayscale based on whether the store is open or closed at the current time.
+
+* Display the loyalty cards information for the uniandes member depending of their purchases with the app (only kotlin).
+
+* Implements a QR code generator to improve user interaction and facilitate access to uniandes member information.
+
+* Uses the phone's camera of business owner as a sensor for the QR scanner functionality.
+
+* Business owner Displays advertisements information of their store and edit functionality
+
+* Uses Firebase Cloud Messaging (FCM) to send real-time push notifications to keep uniandes member informed about new advertisements of their relevant stores (only kotlin).
+
+
+
 # Value Proposition Justification
 Senecard offers a comprehensive platform that bridges the gap between local businesses and the Universidad de Los Andes community, addressing visibility challenges for merchants and access issues for students and faculty. Through its implemented features—such as virtual loyalty cards, QR-based discount validation, and an accessible store catalog—the app enhances the shopping experience for users while promoting customer retention for merchants.
 
