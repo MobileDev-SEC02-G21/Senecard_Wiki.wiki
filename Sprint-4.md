@@ -1,4 +1,4 @@
-# List of all the implemented Features
+# List of All the Implemented Features
 
 **Sprint 2 and 3 (are the same)**
 
@@ -24,7 +24,7 @@
 
 *
 
-# List of all the implemented Business Questions
+# List of All the Implemented Business Questions
 
 **Sprint 2**
 
