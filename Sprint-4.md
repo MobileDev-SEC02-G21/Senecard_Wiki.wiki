@@ -83,7 +83,7 @@ With the main performance bottleneck identified, we can now explore potential mi
 | Optimize Repeating Tasks with Lifecycle Awareness | The startRepeatingConnectionCheck() loop continues running even when the activity is paused, leading to unnecessary resource consumption. | Use lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) to ensure the loop runs only when the activity is in the foreground, pausing automatically when the activity is inactive. |
 | Minimize UI Updates in Dialog Management | Dismissing dialogs in onPause() without checking their visibility can result in redundant operations or potential errors. | Add checks to confirm whether dialogs are showing before attempting to dismiss them, reducing unnecessary UI operations and ensuring stability.
 
-**final state of performance**
+**Final State of Performance**
 
 ![image](https://github.com/user-attachments/assets/bcd7fa99-3a71-46cd-85ff-cda30d1d0020)
 
