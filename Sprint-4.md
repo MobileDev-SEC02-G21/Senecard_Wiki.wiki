@@ -92,7 +92,34 @@ As shown in the picture, the performance has improved significantly, particularl
 
 ## Flutter
 
+# List of the implemented Eventual Connectivity Strategies
+
+## Kotlin
+
+## Flutter
+
+# Local Storage Strategy
+
+## Kotlin
+
+## Flutter
+
+# Multi-Threading/Concurrency Strategy
+
+## Kotlin
+
+## Flutter
+
+# Caching Strategy
+
+## Kotlin
+
+## Flutter
+
 # Video Ethics
+
+The video was uploaded in the next link: [Ethics Video Link](www.google.com)
 
 # Video Bono
 
+The video was uploaded in the next link: [Bono Video Link](www.google.com)
