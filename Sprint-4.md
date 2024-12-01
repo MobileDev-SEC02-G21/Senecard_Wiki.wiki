@@ -22,7 +22,7 @@
 
 * Finish the implement the manage of user (create, read, update, delete) with the view profile section.
 
-*
+* A settings feature that allows users to customize their experience with options to change the language, manage notifications, and toggle between light and dark themes.
 
 # List of All the Implemented Business Questions
 
