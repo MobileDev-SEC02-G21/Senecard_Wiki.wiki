@@ -53,8 +53,7 @@
 | BQ Number | Type | Question | Explanation |
 |:---------:|:----:|----------|-------------|
 | BQ1 (JUAN) | 4 | What is the optimal size of loyalty cards (e.g., 5 stamps, 10 stamps) for maximizing user engagement across different store categories? | This question analyzes which loyalty card configurations encourage the highest participation and redemption rates based on the category of the store. Understanding these trends allows businesses to tailor their loyalty programs to align with user preferences and behaviors, increasing the effectiveness of the loyalty system and driving repeat visits to their stores. |
-| BQ4 (JEFFERSON) | 1 | What is the average time taken to load advertisements and store information? | 
-The average load time for advertisements and store information is crucial for app performance. Faster load times ensure smooth user experience and efficient resource use, while slow loading can signal inefficiencies and negatively impact performance. |
+| BQ4 (JEFFERSON) | 1 | What is the average time taken to load advertisements and store information? | The average load time for advertisements and store information is crucial for app performance. Faster load times ensure smooth user experience and efficient resource use, while slow loading can signal inefficiencies and negatively impact performance. |
 
 # Value Proposition Justification
 
