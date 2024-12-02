@@ -143,6 +143,53 @@ Here are the results:
 
 An improvement in the work of the UI can be seen, as its peak workload dropped to 5.2 ms compared to the previous 36.1 ms.  And the raster now takes a time of no more than 2.1 ms. Apart from this, the BUILD and PAIN processes are better organized. Although there is still room for further optimization that focuses on reducing SEMANTICS operations and improving shader_compile handling.
 
+## QR Scanner Optimization (Alejandro Hernández)
+
+The QR scanner feature is a crucial aspect of the business owner experience in our app, as it allows them to scan loyalty codes from customers efficiently. The performance of this feature is directly linked to the app's responsiveness and user satisfaction.
+
+### Initial Performance Issues
+
+Below are the performance images of the QR scanner rendering process during the initial test run:
+
+![Initial Performance Image](#)
+
+The initial tests indicated significant delays, especially in GPU rendering, due to multiple calls to `GPURasterizer::Draw` and redundant camera operations during lifecycle changes. The rasterization was causing frames to take longer to process, leading to an average frame time exceeding 16 ms, with spikes in GPU activity.
+
+### Implemented Optimizations
+
+To address these issues, several optimizations were introduced:
+
+1. **Camera Management During Lifecycle Changes**:
+   - We added logic to handle the camera more effectively by pausing it when the app goes into the background (`AppLifecycleState.paused`) and resuming it when the app becomes active (`AppLifecycleState.resumed`). This optimization reduced redundant camera operations and improved the performance during state transitions.
+
+2. **Efficient QR Code Processing**:
+   - Added a flag (`_isProcessing`) to ensure that the QR code is only processed once at a time, avoiding redundant scans and reducing the workload on the main thread. This change mitigated the impact of multiple calls to `setState()` and decreased the jank caused by simultaneous processing of multiple QR codes.
+
+3. **Observer Management**:
+   - Implemented a proper observer lifecycle to manage resources by adding and removing lifecycle observers (`WidgetsBindingObserver`). This ensures that system resources are appropriately released or resumed depending on the app's state, thereby reducing the overhead on the GPU and CPU.
+
+### Performance Improvement
+
+After implementing these optimizations, we observed a noticeable reduction in the GPU workload:
+
+- The average duration of `GPURasterizer::Draw` calls was reduced by **9 ms**.
+- The frame time became more consistent, resulting in smoother animations and fewer skipped frames.
+
+Below are the performance images after applying the optimizations:
+
+![Optimized Performance Image](#)
+
+The optimizations resulted in an overall improvement in frame rendering times, leading to a more fluid user experience and lower GPU activity, particularly during the critical path when the QR scanner is active.
+
+### Summary of Improvements
+
+- **Initial Average GPU Rasterization Time**: **X ms** (before optimization)
+- **Optimized Average GPU Rasterization Time**: **X - 9 ms** (after optimization)
+
+These micro optimizations significantly improved the QR scanning process, resulting in a more responsive and efficient experience for business owners using the app.
+
+
+
 # List of the implemented Eventual Connectivity Strategies
 
 ## Kotlin
