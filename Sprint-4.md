@@ -92,6 +92,25 @@ As shown in the picture, the performance has improved significantly, particularl
 
 ## Flutter
 
+## Custommer QR Rendering (Julián Rivera)
+
+One of the most critical features of our app is the QR code for the custommer. Due to this fact, the performance of this feature directly impacts the user experience and the overall performance of the app.
+
+These are the performance images of the first QR rendering process just before opening the app.
+
+![Captura de pantalla 2024-11-30 103329](https://github.com/user-attachments/assets/21dfd083-4a1d-48d0-8143-082481e726ab)
+![Captura de pantalla 2024-11-30 103401](https://github.com/user-attachments/assets/500659bb-c631-40d0-a08a-e8df647b3445)
+
+The compilation time of the shaders (first visual elements rendered) is 49.3 ms. Heavy GPU activity can be observed due to GPURastreizer::Draw and drawing related processes.
+
+To reduce the rendering time of the first QR the team implemented a feature that allows the application to reuse a previously rendered QR widget, so that the application does not have to render a new widget every time the QR is accessed. In addition, local storage usage was optimized to eliminate unnecessary checks and processes.
+
+![Captura de pantalla 2024-12-01 205555](https://github.com/user-attachments/assets/2ea2de62-6f16-4afc-9f8d-77828546fdd9)
+
+After this micro optimization the shader compilation time had a reduction of 14.8 ms, so the peak time for this process is known to be 34.5 ms.
+
+## Customer Store List page -  change from online to offline (Julián Rivera)
+
 # List of the implemented Eventual Connectivity Strategies
 
 ## Kotlin
