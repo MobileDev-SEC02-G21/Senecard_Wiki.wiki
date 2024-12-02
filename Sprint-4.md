@@ -24,6 +24,8 @@
 
 * A settings feature that allows users to customize their experience with options to change the language, manage notifications, and toggle between light and dark themes.
 
+* Password recovery via email sends a reset link to the user's registered email for secure access restoration.
+
 # List of All the Implemented Business Questions
 
 **Sprint 2**
