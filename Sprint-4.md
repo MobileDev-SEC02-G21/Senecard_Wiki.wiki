@@ -107,9 +107,41 @@ To reduce the rendering time of the first QR the team implemented a feature that
 
 ![Captura de pantalla 2024-12-01 205555](https://github.com/user-attachments/assets/2ea2de62-6f16-4afc-9f8d-77828546fdd9)
 
-After this micro optimization the shader compilation time had a reduction of 14.8 ms, so the peak time for this process is known to be 34.5 ms.
+After this micro optimization the shader compilation time had a reduction of 14.8 ms, so the peak time for this process is now 34.5 ms.
 
 ## Customer Store List page -  change from online to offline (Julián Rivera)
+
+Another key functionality of the application is the ability given to the user to see the available stores even if he/she loses the internet connection. This is why detailed reviews have been made of the performance of the process of switching from online to offline mode when the user is browsing the list of stores.
+
+The following images show the results obtained after the first inspections.
+
+
+![Captura de pantalla 2024-12-01 210155](https://github.com/user-attachments/assets/ced65f83-523f-46d8-8ebf-6290d61cf9bf)
+
+![Captura de pantalla 2024-12-01 210207](https://github.com/user-attachments/assets/15820e0b-70a8-4b0c-87e4-454e36f8e79e)
+
+![Captura de pantalla 2024-12-01 210218](https://github.com/user-attachments/assets/1f95645a-618e-4f40-85a9-d37c36befdf2)
+
+![Captura de pantalla 2024-12-01 210228](https://github.com/user-attachments/assets/92e4b70b-3204-4397-92d6-1a77a9a120eb)
+
+The images show how the change of state caused a repainting of the view, resulting in multiple PAINT and SEMANTICS processes, and high BUILD and LAYOUT work. This caused spikes in UI of 36.1 ms and Raster of 2.6 ms. In addition, VsyncProcessCallback takes considerable time, and the SurfaceFrame and GPUDirectContext processes are continuous, as well as the BUILD process is followed by LAYOUT and PAINT without any optimization.
+
+These results suggest that the main problem seems to be how the application handles the change of state when the connection is lost.
+
+To address this issue, the application was updated to reduce unnecessary updates and better handle the change of status between online and offline mode. 
+
+Here are the results:
+
+![Captura de pantalla 2024-12-01 211158](https://github.com/user-attachments/assets/94a784b0-4e8f-4861-93c5-0359155a0578)
+
+![Captura de pantalla 2024-12-01 211206](https://github.com/user-attachments/assets/1003fbd7-daef-46d4-9226-45e1e5ac087f)
+
+![Captura de pantalla 2024-12-01 211216](https://github.com/user-attachments/assets/1a95cfb9-14e9-4ba3-8bc2-c57857331507)
+
+![Captura de pantalla 2024-12-01 211227](https://github.com/user-attachments/assets/0591661e-9c2e-4ccf-a040-4985793f7858)
+
+
+An improvement in the work of the UI can be seen, as its peak workload dropped to 5.2 ms compared to the previous 36.1 ms.  And the raster now takes a time of no more than 2.1 ms. Apart from this, the BUILD and PAIN processes are better organized. Although there is still room for further optimization that focuses on reducing SEMANTICS operations and improving shader_compile handling.
 
 # List of the implemented Eventual Connectivity Strategies
 
