@@ -200,6 +200,16 @@ These micro optimizations significantly improved the QR scanning process, result
 
 ## Kotlin
 
+We use SharedPreferences. It in Android is a key-value storage system that allows you to save simple data like app settings. To save settings such as language, theme, and notification options, you can create a SharedPreferences object, then use methods like putString() for storing the language preference, putBoolean() for the theme (light or dark) and notification options (enabled or disabled), and apply() to commit these changes. When the app is reopened, you can retrieve the saved settings using methods like getString() or getBoolean(). This allows the app to persist user preferences even after the app is closed or the device is restarted. SharedPreferences is ideal for storing lightweight, non-sensitive information, such as user preferences.
+
+First, we initialize the sharedPreferences into ViewModel class of ActivitySettings.
+
+![image](https://github.com/user-attachments/assets/73b92586-2c54-4090-a7e5-2290cdb9a50a)
+
+And with the instance of sharedPreferences we can save the settings chosen by the user.
+
+![image](https://github.com/user-attachments/assets/d2d54b13-8cf8-47a1-ac7f-9ed1f92beaf1)
+
 ## Flutter
 
 # Multi-Threading/Concurrency Strategy
