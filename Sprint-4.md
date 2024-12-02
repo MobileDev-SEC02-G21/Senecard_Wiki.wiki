@@ -151,7 +151,7 @@ The QR scanner feature is a crucial aspect of the business owner experience in o
 
 Below are the performance images of the QR scanner rendering process during the initial test run:
 
-![Initial Performance Image](#)
+![image](https://github.com/user-attachments/assets/95d95e07-05f8-4e8b-b560-0b89e122851e)
 
 The initial tests indicated significant delays, especially in GPU rendering, due to multiple calls to `GPURasterizer::Draw` and redundant camera operations during lifecycle changes. The rasterization was causing frames to take longer to process, leading to an average frame time exceeding 16 ms, with spikes in GPU activity.
 
@@ -177,14 +177,14 @@ After implementing these optimizations, we observed a noticeable reduction in th
 
 Below are the performance images after applying the optimizations:
 
-![Optimized Performance Image](#)
+![image](https://github.com/user-attachments/assets/adda077e-c470-4e36-950f-4f058d751676)
 
 The optimizations resulted in an overall improvement in frame rendering times, leading to a more fluid user experience and lower GPU activity, particularly during the critical path when the QR scanner is active.
 
 ### Summary of Improvements
 
-- **Initial Average GPU Rasterization Time**: **X ms** (before optimization)
-- **Optimized Average GPU Rasterization Time**: **X - 9 ms** (after optimization)
+- **Initial Average GPU Rasterization Time**: 23ms (before optimization)
+- **Optimized Average GPU Rasterization Time**: 14ms (after optimization)
 
 These micro optimizations significantly improved the QR scanning process, resulting in a more responsive and efficient experience for business owners using the app.
 
