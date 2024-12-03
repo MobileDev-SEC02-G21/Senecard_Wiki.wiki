@@ -95,7 +95,7 @@ With the main performance bottleneck identified, we can now explore potential mi
 
 As shown in the picture, the performance has improved significantly, particularly because we no longer see the spike to 100% CPU usage that was a major concern in the original version. This improvement confirms that the QR scanner is no longer the most resource-intensive component of the business owner views. 
 
-### Load of LoyaltyCards
+### Load of LoyaltyCards uniandes member (Andres Garcia)
 The performance profiling analysis reveals significant insights into the behavior of LoyaltyCardsActivity and its impact on CPU and thread utilization. The top graph in the profiler highlights fluctuations in CPU usage, with peaks corresponding to periods of high workload. These peaks likely stem from operations such as database queries, data processing, and UI rendering, particularly during user interactions. Intervals with lower activity suggest periods of reduced demand on the processor, possibly when the app is waiting for user input or performing lightweight tasks.
 
 The profiler captures user interactions with LoyaltyCardsActivity, which seem to trigger events that increase CPU usage. These actions might involve querying a database or API to fetch loyalty card data, followed by processing and updating the UI to reflect changes. Inefficient handling of these tasks could lead to spikes in CPU usage, indicating potential areas for optimization.
