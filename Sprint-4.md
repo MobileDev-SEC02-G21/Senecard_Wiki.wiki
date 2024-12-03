@@ -315,6 +315,36 @@ Overall, the **LruCache** plays a critical role in ensuring that the password re
 
 
 ## Flutter
+### **BusinessInfoPage Cache Documentation**
+
+### **Purpose of the Cache**
+The caching mechanism in the `BusinessInfoPage` leverages the `flutter_cache_manager` library to optimize performance and ensure data availability. By caching business information locally, the app minimizes redundant network requests to Firebase Firestore. This approach enhances user experience by delivering data faster and ensuring it is available even when the user is offline or experiencing low connectivity.
+
+### **How the Cache Works**
+When the `BusinessInfoPage` is initialized, the `BusinessInfoViewModel` interacts with the `BusinessInfoCacheService` to attempt retrieving cached data. If valid data is found in the cache, it is displayed immediately, providing a seamless experience for the user. At the same time, the app fetches the most recent data from Firestore to ensure the information displayed is up-to-date. Once the new data is fetched, it replaces the older cached data to maintain consistency.
+
+In cases where the user has no internet connectivity, the app ensures they can still access the last cached version of the business information. This is particularly beneficial in scenarios where immediate access to data is critical, and network connectivity is unpredictable. By managing cache expiration, the system ensures that outdated information is not persistently displayed, maintaining a balance between performance and reliability.
+
+### **Benefits of the Cache**
+The caching system significantly improves the performance of the application by reducing the time it takes to retrieve business data. This is achieved by avoiding repetitive calls to Firestore, which can be time-consuming and resource-intensive. Moreover, the ability to access cached data enhances the user experience by providing continuity of service even in offline mode. Users do not have to wait for data to load repeatedly when revisiting the same page, which creates a smoother and faster navigation experience. From a resource management perspective, caching reduces the load on the Firestore server, making the application more scalable and efficient.
+
+### **Technical Details**
+The `BusinessInfoPage` view initializes the caching workflow by invoking methods in the `BusinessInfoViewModel`. This view model, in turn, relies on the `BusinessInfoCacheService` to handle the actual caching operations. The `flutter_cache_manager` library is used to manage storing and retrieving data in the form of serialized JSON. The cache service includes mechanisms for serializing business information into JSON, storing it in the cache, and deserializing it back into usable objects when needed. Additionally, the cache service enforces a default expiration time of seven days, ensuring that stale data is purged automatically.
+
+### **Code Walkthrough**
+The caching workflow starts in the `fetchStoreData` method of the `BusinessInfoViewModel`. This method attempts to load cached business data using the `BusinessInfoCacheService`. If cached data exists, it is immediately displayed. Simultaneously, the method queries Firestore for the latest data. Once the new data is fetched, it is saved back into the cache for future use. This dual approach ensures that users receive the most recent information without significant delays, while still benefiting from offline access when needed.
+
+The `BusinessInfoCacheService` handles the core cache management logic. Data is serialized into JSON format and stored in the cache using the `flutter_cache_manager`. When retrieving data, the service checks if the cache entry is valid and has not expired. If valid data exists, it is deserialized back into a usable format and returned to the view model. If the cache entry has expired, it is removed to prevent outdated data from being used.
+
+Below is an example of how data is saved to the cache:
+
+![](https://github.com/MobileDev-SEC02-G21/Senecard_Wiki/blob/main/WhatsApp%20Image%202024-12-02%20at%2011.11.14%20PM.jpeg)
+Similarly, data is retrieved from the cache as follows:
+
+![](https://github.com/MobileDev-SEC02-G21/Senecard_Wiki/blob/main/WhatsApp%20Image%202024-12-02%20at%2011.12.05%20PM.jpeg)
+This implementation ensures efficient data management, improves system performance, and provides a robust solution for offline support.
+
+
 
 # Video Ethics
 
