@@ -59,6 +59,7 @@
 | BQ3 (Andres Garcia) | 1 | What is the average daily usage of the password recovery functionality?| The goal is to assess whether the current password recovery system is being used excessively in relation to the number of active users in the application. This evaluation will help determine if there is a need to provide alternative ways for users to access their accounts, or if there are signs of potential malicious activity, such as repeated requests to the database and email server. |
 | BQ4 (Alejandro Hernández) | 4 | What percentage of users have activated their loyalty cards for at least one store?| The goal is to evaluate the adoption rate of loyalty cards among users. This information will help determine whether the loyalty program is effectively engaging users or if adjustments are needed to increase participation. By analyzing the percentage of users who have activated at least one loyalty card, we can gain insights into user behavior and preferences.  |
 | BQ5 (Julián Rivera) | 3 | How frequently (how much) are users switching between language options in the app?| Understanding how often users change language settings helps us evaluate if this feature is genuinely useful or needs improvement. This insight will guide our decisions on whether to enhance the language switching interface or focus development efforts on other areas that might provide more value to our users.  |
+| BQ6 (Andres Guerrero) | 4 | What are the days of the week with the most purchases?|You can know the sales information for each day of each business, in order to offer businesses information on the days with the most sales and thus they can generate strategies to sell on the days with less sales. |
 
 # Value Proposition Justification
 
@@ -242,13 +243,10 @@ The application adds an additional layer of context by recording the user's appr
 
 
 ## Flutter
-### **Eventual Connectivity**
 
 Eventual connectivity is a fundamental technique for managing scenarios where Internet access may be intermittent or unavailable. In this project, it is implemented to ensure that operations dependent on Internet access, such as sending password reset emails, only execute when a connection is active. This improves user experience and prevents unnecessary errors.
 
----
 
-### **Implementation in the Project**
 
 #### **What is it?**
 Eventual connectivity allows verifying the Internet connection status before making requests to remote services. In this project, we use the `connectivity_plus` package to detect if an active connection is available.
