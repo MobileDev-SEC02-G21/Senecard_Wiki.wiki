@@ -58,6 +58,7 @@
 | BQ2 (JEFFERSON) | 1 | What is the average time taken to load the recommended advertisements and stores for the users? | The average load time for advertisements and store information is crucial for app performance. Faster load times ensure smooth user experience and efficient resource use, while slow loading can signal inefficiencies and negatively impact performance. |
 | BQ3 (Andres Garcia) | 1 | What is the average daily usage of the password recovery functionality?| The goal is to assess whether the current password recovery system is being used excessively in relation to the number of active users in the application. This evaluation will help determine if there is a need to provide alternative ways for users to access their accounts, or if there are signs of potential malicious activity, such as repeated requests to the database and email server. |
 | BQ4 (Alejandro Hernández) | 4 | What percentage of users have activated their loyalty cards for at least one store?| The goal is to evaluate the adoption rate of loyalty cards among users. This information will help determine whether the loyalty program is effectively engaging users or if adjustments are needed to increase participation. By analyzing the percentage of users who have activated at least one loyalty card, we can gain insights into user behavior and preferences.  |
+| BQ5 (Julián Rivera) | 3 | How frequently (how much) are users switching between language options in the app?| Understanding how often users change language settings helps us evaluate if this feature is genuinely useful or needs improvement. This insight will guide our decisions on whether to enhance the language switching interface or focus development efforts on other areas that might provide more value to our users.  |
 
 # Value Proposition Justification
 
@@ -234,6 +235,30 @@ And with the instance of sharedPreferences we can save the settings chosen by th
 ![image](https://github.com/user-attachments/assets/d2d54b13-8cf8-47a1-ac7f-9ed1f92beaf1)
 
 ## Flutter
+
+We manage user preferences (settings) through the UserPreferencesService class, which uses SharedPreferences to persist settings data locally. This service handles three main settings:
+
+*Language Preference*: Stores the user's preferred language code (e.g., 'en' for English, 'es' for Spanish)
+
+- Key: 'seleceted_language'
+- Default: 'en'
+
+*Dark Theme Setting:* Stores a boolean indicating if dark mode is enabled.
+
+- Key: 'dark_theme_enabled'
+- Default: false
+
+*Notifications Setting:* Stores whether the user wants to receive notifications.
+
+- Key: 'notifications_enabled'
+- Default: true
+
+The service follows a singleton pattern to ensure consistent access to preferences across the app. Each setting has corresponding getter and setter methods that handle the async nature of SharedPreferences operations. For example:
+
+![image](https://github.com/user-attachments/assets/4bb98ee3-b5ab-4420-b326-dd6f519ba334)
+
+When settings are updated, the changes are immediately persisted to local storage and reflected in the UI through state management (Provider pattern).
+
 
 # Multi-Threading/Concurrency Strategy
 
