@@ -122,7 +122,7 @@ Overall, the optimized ActivityLoyaltyCards class is now more modular, responsiv
 
 ## Flutter
 
-## Custommer QR Rendering (Julián Rivera)
+## Custommer QR Rendering 
 
 One of the most critical features of our app is the QR code for the custommer. Due to this fact, the performance of this feature directly impacts the user experience and the overall performance of the app.
 
@@ -139,7 +139,7 @@ To reduce the rendering time of the first QR the team implemented a feature that
 
 After this micro optimization the shader compilation time had a reduction of 14.8 ms, so the peak time for this process is now 34.5 ms.
 
-## Customer Store List page -  change from online to offline (Julián Rivera)
+## Customer Store List page -  change from online to offline 
 
 Another key functionality of the application is the ability given to the user to see the available stores even if he/she loses the internet connection. This is why detailed reviews have been made of the performance of the process of switching from online to offline mode when the user is browsing the list of stores.
 
@@ -173,7 +173,7 @@ Here are the results:
 
 An improvement in the work of the UI can be seen, as its peak workload dropped to 5.2 ms compared to the previous 36.1 ms.  And the raster now takes a time of no more than 2.1 ms. Apart from this, the BUILD and PAIN processes are better organized. Although there is still room for further optimization that focuses on reducing SEMANTICS operations and improving shader_compile handling.
 
-## QR Scanner Optimization (Alejandro Hernández)
+## QR Scanner Optimization 
 
 The QR scanner feature is a crucial aspect of the business owner experience in our app, as it allows them to scan loyalty codes from customers efficiently. The performance of this feature is directly linked to the app's responsiveness and user satisfaction.
 
@@ -318,8 +318,8 @@ Overall, the **LruCache** plays a critical role in ensuring that the password re
 
 # Video Ethics
 
-The video was uploaded in the next link: [Ethics Video Link](https://youtu.be/9mhOzG32wzQ)
+The video was uploaded in the next link: [Ethics Video Link](https://youtu.be/gjd6guN-1J8)
 
 # Video Bono
 
-The video was uploaded in the next link: [Bono Video Link](www.google.com)
+The video was uploaded in the next link: [Bono Video Link](https://youtu.be/UI8brYoZE6E)
