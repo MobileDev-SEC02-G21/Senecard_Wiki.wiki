@@ -95,6 +95,31 @@ With the main performance bottleneck identified, we can now explore potential mi
 
 As shown in the picture, the performance has improved significantly, particularly because we no longer see the spike to 100% CPU usage that was a major concern in the original version. This improvement confirms that the QR scanner is no longer the most resource-intensive component of the business owner views. 
 
+### Load of LoyaltyCards
+The performance profiling analysis reveals significant insights into the behavior of LoyaltyCardsActivity and its impact on CPU and thread utilization. The top graph in the profiler highlights fluctuations in CPU usage, with peaks corresponding to periods of high workload. These peaks likely stem from operations such as database queries, data processing, and UI rendering, particularly during user interactions. Intervals with lower activity suggest periods of reduced demand on the processor, possibly when the app is waiting for user input or performing lightweight tasks.
+
+The profiler captures user interactions with LoyaltyCardsActivity, which seem to trigger events that increase CPU usage. These actions might involve querying a database or API to fetch loyalty card data, followed by processing and updating the UI to reflect changes. Inefficient handling of these tasks could lead to spikes in CPU usage, indicating potential areas for optimization.
+
+Thread activity further emphasizes these inefficiencies. The main thread, responsible for user interface and logic execution, shows frequent active intervals. This pattern suggests repetitive tasks or operations that could be optimized to reduce overhead. Additionally, the render threads indicate continuous rendering activity, pointing to potential graphical bottlenecks. This activity may arise from unoptimized animations, redundant updates to views, or excessive graphical operations.
+
+Two primary hotspots emerge from the analysis. The first is LoyaltyCardsActivity, where unoptimized database queries or inefficient logic for handling UI updates likely contribute to high CPU usage. The second involves render threads, where continuous activity may result from unnecessary animations or excessive overdraw, impacting rendering performance. Addressing these areas through better database optimization, caching strategies, and UI update mechanisms can improve overall performance and reduce resource consumption.
+![image](https://github.com/user-attachments/assets/1c3ffe00-4a2f-4b90-984c-bf8faa9e3dad)
+The optimization process for ActivityLoyaltyCards focused on improving code organization, enhancing efficiency, and ensuring better handling of operations while maintaining the functionality of the displayLoyaltyCards method. The improvements are structured around key areas: separation of responsibilities, optimized local data handling, and a clean design to enhance maintainability.
+
+The code now separates responsibilities into smaller, focused methods. For example, initializeViews centralizes the initialization of all views, improving readability and making it easier to modify or expand the code in the future. Similarly, the handleEmptyLocalData method consolidates logic for handling scenarios when local data is missing or mismatched with the current user, reducing redundancy and improving clarity.
+
+Operations related to data persistence and retrieval, such as saving and loading loyalty cards from preferences, are now performed using Dispatchers.IO. This ensures that these potentially blocking operations are moved off the main thread, enhancing app responsiveness. These methods have also been encapsulated, providing a cleaner interface for managing local storage logic.
+
+To streamline the flow of local data handling, the logic has been consolidated into the loadLocalData method. This method efficiently determines whether local data is valid for the current user and invokes appropriate actions, such as displaying data or showing error messages. The separation of this logic improves maintainability and reduces complexity in the main data loading workflow.
+
+The handling of empty states has been improved through the handleEmptyLocalData method. This method now clearly differentiates between missing data and mismatched data, providing relevant feedback to the user while ensuring the UI reflects the current state. This approach enhances both the user experience and the maintainability of the codebase.
+
+Toast messages have been centralized into the showToast method, reducing repetition and ensuring consistency across the application. This change simplifies future modifications to how messages are displayed and ensures all messages adhere to the same formatting and behavior.
+
+Overall, the optimized ActivityLoyaltyCards class is now more modular, responsive, and easier to maintain. The improvements address potential performance bottlenecks while ensuring that the code remains clean and extensible.
+![image](https://github.com/user-attachments/assets/da88375a-5ae0-4034-af56-c1d8bf729b1c)
+
+
 ## Flutter
 
 ## Custommer QR Rendering (Julián Rivera)
