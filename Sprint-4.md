@@ -391,6 +391,10 @@ When settings are updated, the changes are immediately persisted to local storag
 
 ## Kotlin
 
+The Kotlin app relies on a single concurrency strategy: coroutines. Coroutines allow code to run concurrently without blocking the main thread, making it possible to handle tasks in the background seamlessly. Coroutines aren’t bound to any specific thread, giving developers the flexibility to run them on different threads as needed to optimize performance. In Android/Kotlin, coroutines can be assigned to one of three main dispatchers: the Main thread, which manages the UI and user interactions; the IO thread, optimized for tasks like network requests and disk data operations; and the Default thread, designed for CPU-intensive, long-running operations.
+
+In this app, only Dispatchers.Default is used, as coroutines handle compute-heavy tasks that require considerable processing power. This approach helps ensure that long-running tasks are handled efficiently without overloading the main thread. The viewModelScope object is also used here, binding all coroutines to the lifecycle of the view model, so they are automatically canceled when the view model is cleared. This keeps the app’s resource use efficient while allowing concurrent task execution for better performance.
+
 ## Flutter
 
 We use Dart's asynchronous features to handle various tasks concurrently in the EditProfilePage class, ensuring a responsive user experience even while performing potentially slow operations. For example, the fetchStoreData method is called when the page is loaded, and it is awaited to avoid blocking the UI thread. This allows the rest of the application to remain responsive while data is fetched from the backend.
