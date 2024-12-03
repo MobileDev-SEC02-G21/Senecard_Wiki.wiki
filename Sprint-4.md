@@ -224,7 +224,15 @@ And with the instance of sharedPreferences we can save the settings chosen by th
 # Caching Strategy
 
 ## Kotlin
+In the provided code, **LruCache** is used to manage the frequency of requests for the password recovery system, particularly the requests for sending a password reset email. The main purpose of implementing this cache is to assess whether the system is being used excessively in relation to the number of active users. This helps in determining if there is a need for alternative methods for users to recover their accounts or if there are signs of malicious activity, such as repeated requests that could overload the database or email server.
 
+The cache is used to store the timestamp of the last password reset email request. By doing so, it helps track how frequently users are requesting password resets. This stored timestamp is then compared with the current time to ensure that the system only allows one request within a defined time period (e.g., 30 seconds). This mechanism prevents users from repeatedly triggering the email request, which could be seen as excessive usage or an attempt to spam the system.
+
+By storing the last request time in the cache, the system avoids the need to constantly query a database or the email server for this information, thus reducing unnecessary load on the backend. This also improves the performance of the application by minimizing redundant operations. The cache helps manage system resources efficiently, ensuring that only legitimate, non-excessive requests are processed, which in turn improves both the user experience and system performance.
+
+The use of the cache is also crucial in preventing abuse of the password recovery functionality. Without it, malicious users might attempt to flood the system with repeated requests, which could potentially lead to system instability or vulnerabilities. By limiting the frequency of requests, the cache helps mitigate these risks and ensures the system remains secure. Additionally, the cache provides feedback to users about how long they need to wait before they can make another request, which enhances the user experience by reducing frustration.
+
+Overall, the **LruCache** plays a critical role in ensuring that the password recovery system is not misused or overloaded. It helps monitor usage patterns, prevent malicious activities, and maintain optimal system performance. By controlling the rate of requests, the cache contributes to assessing whether alternative recovery methods are necessary and if there are signs of potential attacks or misuse. Thus, it supports the goal of managing the system efficiently while safeguarding against possible threats.
 ![image](https://github.com/user-attachments/assets/7ab94514-4f8e-4e15-b66c-a56dc240fa56)
 ![image](https://github.com/user-attachments/assets/9b168533-5af5-4a2b-97f4-48961a9a726e)
 
