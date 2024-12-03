@@ -56,6 +56,7 @@
 |:---------:|:----:|----------|-------------|
 | BQ1 (JUAN) | 4 | What is the optimal size of loyalty cards (e.g., 5 stamps, 10 stamps) for maximizing user engagement across different store categories? | This question analyzes which loyalty card configurations encourage the highest participation and redemption rates based on the category of the store. Understanding these trends allows businesses to tailor their loyalty programs to align with user preferences and behaviors, increasing the effectiveness of the loyalty system and driving repeat visits to their stores. |
 | BQ2 (JEFFERSON) | 1 | What is the average time taken to load the recommended advertisements and stores for the users? | The average load time for advertisements and store information is crucial for app performance. Faster load times ensure smooth user experience and efficient resource use, while slow loading can signal inefficiencies and negatively impact performance. |
+| BQ3 (Andres Garcia) | 1 | What is the average daily usage of the password recovery functionality?| The goal is to assess whether the current password recovery system is being used excessively in relation to the number of active users in the application. This evaluation will help determine if there is a need to provide alternative ways for users to access their accounts, or if there are signs of potential malicious activity, such as repeated requests to the database and email server. |
 
 # Value Proposition Justification
 
