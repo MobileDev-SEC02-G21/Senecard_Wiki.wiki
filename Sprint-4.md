@@ -225,6 +225,10 @@ And with the instance of sharedPreferences we can save the settings chosen by th
 
 ## Kotlin
 
+![image](https://github.com/user-attachments/assets/7ab94514-4f8e-4e15-b66c-a56dc240fa56)
+![image](https://github.com/user-attachments/assets/9b168533-5af5-4a2b-97f4-48961a9a726e)
+
+
 ## Flutter
 
 # Video Ethics
