@@ -241,6 +241,14 @@ And with the instance of sharedPreferences we can save the settings chosen by th
 
 ## Flutter
 
+We use Dart's asynchronous features to handle various tasks concurrently in the EditProfilePage class, ensuring a responsive user experience even while performing potentially slow operations. For example, the fetchStoreData method is called when the page is loaded, and it is awaited to avoid blocking the UI thread. This allows the rest of the application to remain responsive while data is fetched from the backend.
+
+Additionally, the use of the Connectivity plugin to listen for changes in internet connectivity is implemented using a StreamSubscription. This allows the application to react in real-time to changes in network status without blocking the UI.
+
+The _saveChanges, _deleteBusiness, and _pickImage methods also utilize asynchronous functions (async/await) to manage tasks such as accessing device storage or performing network operations without freezing the application. The usage of Future in these methods allows us to execute operations asynchronously and handle their completion in a non-blocking way. For instance, when updating business information, a Future is used to wait for the backend update request to complete while allowing the user to continue interacting with the UI.
+
+This concurrent handling ensures that users can continue interacting with the UI seamlessly while waiting for these operations to complete, providing a smoother and more efficient user experience. Overall, concurrency is leveraged here to maintain app performance, reduce UI latency, and improve the overall responsiveness of the Edit Profile functionality.
+
 # Caching Strategy
 
 ## Kotlin
