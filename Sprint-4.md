@@ -219,7 +219,6 @@ The optimizations resulted in an overall improvement in frame rendering times, l
 These micro optimizations significantly improved the QR scanning process, resulting in a more responsive and efficient experience for business owners using the app.
 
 
-
 # List of the implemented Eventual Connectivity Strategies
 
 ## Kotlin
@@ -242,8 +241,113 @@ The application adds an additional layer of context by recording the user's appr
 * Auditability and Security: Logging the user’s address and timestamp for each request in Firestore provides valuable data for auditing and improving the system's security against suspicious access attempts.
 
 
-
 ## Flutter
+### **Eventual Connectivity**
+
+Eventual connectivity is a fundamental technique for managing scenarios where Internet access may be intermittent or unavailable. In this project, it is implemented to ensure that operations dependent on Internet access, such as sending password reset emails, only execute when a connection is active. This improves user experience and prevents unnecessary errors.
+
+---
+
+### **Implementation in the Project**
+
+#### **What is it?**
+Eventual connectivity allows verifying the Internet connection status before making requests to remote services. In this project, we use the `connectivity_plus` package to detect if an active connection is available.
+
+#### **Where is it used?**
+This functionality is implemented in the password reset screen (`ForgotPassPage`), specifically in the `_resetPassword` function.
+
+1. **Connection Verification:**
+   Before sending the password reset request, the `_checkConnectivity` function is called to determine if the device has Internet access.
+
+   ```dart
+   Future<bool> _checkConnectivity() async {
+     var connectivityResult = await Connectivity().checkConnectivity();
+     return connectivityResult != ConnectivityResult.none;
+   }
+   ```
+
+2. **Flow Condition in the Application:**
+   If no connection is available, the operation is halted, and the user is notified with a dialog:
+
+   ```dart
+   bool hasInternet = await _checkConnectivity();
+   if (!hasInternet) {
+     setState(() {
+       isLoading = false;
+     });
+     showErrorConectionDialog(context);
+     return;
+   }
+   ```
+
+3. **Notification Dialog:**
+   If no connection is detected, a user-friendly error dialog is displayed:
+
+   ```dart
+   void showErrorConectionDialog(BuildContext context) {
+     showDialog(
+       context: context,
+       barrierDismissible: true,
+       builder: (BuildContext context) {
+         return Dialog(
+           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+           child: Padding(
+             padding: const EdgeInsets.all(20.0),
+             child: Column(
+               mainAxisSize: MainAxisSize.min,
+               children: [
+                 const Icon(Icons.error, color: Colors.red, size: 60),
+                 const SizedBox(height: 20),
+                 const Text(
+                   "Error",
+                   style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.red),
+                 ),
+                 const SizedBox(height: 10),
+                 const Text(
+                   "No internet connection. Please connect and try again.",
+                   style: TextStyle(fontSize: 14),
+                   textAlign: TextAlign.center,
+                 ),
+                 const SizedBox(height: 20),
+                 ElevatedButton(
+                   onPressed: () {
+                     Navigator.of(context).pop();
+                   },
+                   style: ElevatedButton.styleFrom(
+                     backgroundColor: Colors.orange,
+                     shape: RoundedRectangleBorder(
+                       borderRadius: BorderRadius.circular(8),
+                     ),
+                   ),
+                   child: const Text("Accept", style: TextStyle(color: Colors.white)),
+                 ),
+               ],
+             ),
+           ),
+         );
+       },
+     );
+   }
+   ```
+
+---
+
+### **Benefits**
+
+1. **Enhanced User Experience:**
+   - Users are notified of connectivity issues with clear messages instead of unexpected failures.
+
+2. **Error Prevention:**
+   - Failed server requests are avoided when there is no Internet connection, reducing technical problems.
+
+3. **Improved Robustness:**
+   - The application is prepared for environments with limited or unstable connectivity, ensuring correct functionality in various scenarios.
+
+4. **Flexibility:**
+   - This approach can be extended to other Internet-dependent operations in the application.
+
+
+
 
 # Local Storage Strategy
 
