@@ -318,7 +318,7 @@ Overall, the **LruCache** plays a critical role in ensuring that the password re
 
 # Video Ethics
 
-The video was uploaded in the next link: [Ethics Video Link](www.google.com)
+The video was uploaded in the next link: [Ethics Video Link](https://youtu.be/9mhOzG32wzQ)
 
 # Video Bono
 
