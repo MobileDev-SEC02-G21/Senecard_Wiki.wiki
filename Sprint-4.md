@@ -196,6 +196,25 @@ These micro optimizations significantly improved the QR scanning process, result
 # List of the implemented Eventual Connectivity Strategies
 
 ## Kotlin
+**Location Utilization for Enhanced Functionality**
+The application adds an additional layer of context by recording the user's approximate address whenever they request password recovery. This is implemented as follows:
+
+* Location Permissions: Before accessing the user’s location, the checkLocationPermission() method ensures that the necessary permissions are granted. If not, the user is prompted to grant these permissions.
+
+* Geocoding Coordinates: Using FusedLocationProviderClient and Geocoder, the app converts location coordinates into a human-readable address, which is then logged in Firestore along with a timestamp.
+
+* User Privacy: If permissions are not granted, the app appropriately notifies the user and allows them to proceed with other functionalities, ensuring a smooth user experience.
+
+**Rationale Behind the Design**
+* Reliability: The use of eventual connectivity ensures that critical operations do not solely depend on stable network conditions. This enhances the user experience, especially in scenarios with limited connectivity.
+
+* Scalability: The modular design, including the use of ViewModel and a factory class (ViewModelSignInForgotPasswordFactory), allows for easy adaptation to future requirements or new features.
+
+* Improved User Experience: Clear messaging and mechanisms, such as controlling the frequency of email requests, help manage user expectations, reducing potential frustrations.
+
+* Auditability and Security: Logging the user’s address and timestamp for each request in Firestore provides valuable data for auditing and improving the system's security against suspicious access attempts.
+
+
 
 ## Flutter
 
